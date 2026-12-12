@@ -574,10 +574,117 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .short-frame{max-height:unset}
 }
 
+
+/* Novelas IA — colorful category chips and interactive featured demo */
+.novel-hub{padding:78px 0;background:#f7f7f5;border-block:1px solid #e5e7e9}
+.novel-hub-head{display:flex;align-items:center;justify-content:space-between;gap:28px;margin-bottom:28px}
+.novel-hub-head h2{font:800 clamp(30px,3.5vw,42px)/1.08 Roboto,Arial,sans-serif;letter-spacing:-.055em;color:#25272b;margin:13px 0 10px}
+.novel-hub-head h2 em{font-style:normal;color:#8b6bd5}
+.novel-hub-head p{max-width:650px;font-size:12px;line-height:1.75;color:#6b7077;margin:0}
+.novel-hub-stamp{width:92px;height:92px;flex:none;border-radius:19px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(145deg,#8d6cde,#c9b6ff);color:#fff;box-shadow:0 7px 20px #8d6cde30;transform:rotate(4deg)}
+.novel-hub-stamp span{font-size:17px}
+.novel-hub-stamp b{font-size:16px;font-weight:900;letter-spacing:-.05em}
+.novel-hub-stamp small{font-size:6px;letter-spacing:.2em}
+.novel-category-bar{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 22px}
+.novel-category{display:inline-flex;align-items:center;gap:7px;padding:10px 14px;border:1px solid #e1e3e7;border-radius:8px;background:#fff;color:#565b63;font:700 10px Roboto,Arial,sans-serif;transition:transform .16s,box-shadow .16s,border-color .16s}
+.novel-category span{font-size:12px}
+.novel-category:hover{transform:translateY(-2px);box-shadow:0 4px 10px #20212410}
+.novel-category.active{background:#282a30;color:#fff;border-color:#282a30;box-shadow:0 3px 9px #20212418}
+.novel-category.romance:not(.active){background:#fff4f7;color:#b84f79;border-color:#f0cfdb}
+.novel-category.drama:not(.active){background:#f5f0ff;color:#7956bf;border-color:#dfd2f8}
+.novel-category.suspense:not(.active){background:#fff5e9;color:#bc762e;border-color:#f1d7b8}
+.novel-category.fantasy:not(.active){background:#edf9f5;color:#398b74;border-color:#cde9df}
+.novel-category.scifi:not(.active){background:#eef5ff;color:#4779bb;border-color:#d0e1f8}
+.novel-category.action:not(.active){background:#fff0ee;color:#bb5d4f;border-color:#f1d0cb}
+.novel-showcase{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;overflow:hidden;border:1px solid #e3e4e8;border-radius:13px;background:#fff;box-shadow:0 3px 12px #20212409}
+.novel-cover{position:relative;min-height:400px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:23px;color:#fff;background:radial-gradient(circle at 50% 38%,#5a4690 0%,#282543 35%,#151824 70%,#10141d 100%)}
+.novel-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#ffffff09,transparent 40%,#0004);pointer-events:none}
+.novel-cover-orbit{position:absolute;width:280px;height:280px;border:1px solid #d8c5ff38;border-radius:50%;left:50%;top:49%;transform:translate(-50%,-50%);box-shadow:0 0 0 28px #d8c5ff08,0 0 0 65px #d8c5ff05}
+.novel-cover-orbit:before,.novel-cover-orbit:after{content:"";position:absolute;border:1px solid #e4d8ff25;border-radius:50%;inset:30px;transform:rotate(30deg) scaleX(.66)}
+.novel-cover-orbit:after{inset:55px;transform:rotate(-37deg) scaleX(.78)}
+.novel-cover-top,.novel-cover-bottom{z-index:1;display:flex;justify-content:space-between;gap:12px;color:#d5c9f6;font-size:7px;font-weight:700;letter-spacing:.16em}
+.novel-cover-center{z-index:1;position:relative;text-align:center}
+.novel-cover-center small{font-size:7px;letter-spacing:.18em;color:#d5c9f6}
+.novel-cover-center h3{font:900 clamp(36px,4.4vw,55px)/.95 Roboto,Arial,sans-serif;letter-spacing:-.075em;color:#fff;margin:19px 0 15px;text-shadow:0 4px 18px #0005}
+.novel-cover-center h3 em{font-style:normal;color:#e8d9ff}
+.novel-cover-rule{display:block;width:42px;height:2px;margin:0 auto;background:#d7c4ff}
+.novel-cover-center p{font-size:7px;letter-spacing:.2em;color:#d2c7e9;margin:15px 0 0}
+.novel-story{padding:29px 30px;display:flex;flex-direction:column;justify-content:center}
+.novel-story-label{display:flex;align-items:center;gap:8px;color:#8d6bd1;font-size:8px;font-weight:900;letter-spacing:.13em}
+.live-dot{width:7px;height:7px;border-radius:50%;background:#8ac7a6;box-shadow:0 0 0 4px #8ac7a625}
+.novel-story h3{font:800 29px Roboto,Arial,sans-serif;letter-spacing:-.05em;color:#24262b;margin:15px 0 8px}
+.novel-logline{font-size:12px;line-height:1.7;color:#676c74;margin:0 0 17px;max-width:550px}
+.novel-tags{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:21px}
+.genre-tag{font-size:8px;font-weight:800;letter-spacing:.04em;border-radius:5px;padding:7px 9px}
+.tag-romance{background:#fff0f5;color:#bb527b}
+.tag-drama{background:#f3edff;color:#7959ba}
+.tag-suspense{background:#fff2e3;color:#b77734}
+.tag-format{background:#f1f2f4;color:#6b7078}
+.novel-tabs{display:flex;gap:5px;border-bottom:1px solid #e7e8eb;margin-bottom:13px}
+.novel-tab{border:0;border-bottom:2px solid transparent;background:transparent;padding:10px 13px 9px;color:#797e85;font-size:10px;font-weight:700}
+.novel-tab.active{color:#7153b6;border-bottom-color:#8c6bd4}
+.novel-tab-content{min-height:104px}
+.novel-tab-content p{font-size:11px;line-height:1.75;color:#656a72;margin:0}
+.novel-character-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+.novel-character{padding:10px 11px;border:1px solid #eceaf2;border-radius:8px;background:#faf9fd}
+.novel-character b{display:block;color:#37313e;font-size:10px;margin-bottom:4px}
+.novel-character span{display:block;font-size:9px;line-height:1.5;color:#77717e}
+.novel-episode-list{display:grid;gap:7px}
+.novel-episode{display:grid;grid-template-columns:26px 1fr;gap:9px;align-items:center;padding:7px 9px;border-radius:7px;background:#f7f6fa}
+.novel-episode b{width:24px;height:24px;display:grid;place-items:center;border-radius:6px;background:#eee7fb;color:#7759b6;font-size:9px}
+.novel-episode span{font-size:9px;color:#5f6069}
+.novel-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.novel-primary{background:#8564cf;border:1px solid #7655c0;color:#fff;border-radius:8px;box-shadow:0 2px 0 #6c4db3}
+.novel-primary:hover{background:#7654c2;color:#fff}
+.novel-secondary{background:#fff;border:1px solid #e1e2e7;color:#575b63;border-radius:8px}
+.novel-demo-note{font-size:8px;line-height:1.6;color:#92969d;margin-top:13px}
+.novel-empty{padding:43px 20px;text-align:center;border:1px dashed #d9dbe1;border-radius:12px;background:#fff}
+.novel-empty>span{font-size:25px;color:#9476d4}
+.novel-empty>b{display:block;color:#34363b;font-size:15px;margin:9px 0 5px}
+.novel-empty p{font-size:11px;color:#777c83;margin:0 0 16px}
+.novel-bottom-note{display:flex;align-items:center;gap:9px;margin-top:17px;color:#7a7f87;font-size:9px}
+.novel-bottom-note span{color:#9372d2}
+.novel-detail-modal{display:none;position:fixed;z-index:90;inset:0;background:#12131ad9;backdrop-filter:blur(9px);place-items:center;padding:18px}
+.novel-detail-modal.show{display:grid}
+.novel-detail-box{position:relative;width:min(570px,100%);border-radius:14px;background:#fff;padding:30px;box-shadow:0 20px 70px #0004}
+.novel-detail-close{position:absolute;right:13px;top:13px;width:32px;height:32px;border:1px solid #e5e5e8;border-radius:8px;background:#fff;color:#41444a;font-size:20px}
+.novel-detail-eyebrow{font-size:8px;letter-spacing:.14em;color:#8b6bd1;font-weight:900}
+.novel-detail-box h3{font:800 30px Roboto,Arial,sans-serif;letter-spacing:-.05em;color:#23252a;margin:13px 0}
+.novel-detail-box>p{font-size:12px;line-height:1.75;color:#696e76}
+.novel-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:21px 0}
+.novel-detail-grid>div{padding:12px;background:#f7f6fa;border:1px solid #eceaf2;border-radius:8px}
+.novel-detail-grid small{display:block;color:#8c6bd0;font-size:7px;font-weight:900;letter-spacing:.12em;margin-bottom:6px}
+.novel-detail-grid b{font-size:10px;color:#35373d}
+@media(max-width:740px){
+ .novel-hub{padding:59px 0}
+ .novel-hub-head{align-items:flex-start}
+ .novel-hub-head h2{font-size:32px}
+ .novel-hub-stamp{width:66px;height:66px;border-radius:14px}
+ .novel-hub-stamp b{font-size:12px}.novel-hub-stamp small{font-size:5px}
+ .novel-category-bar{flex-wrap:nowrap;overflow-x:auto;padding-bottom:7px}
+ .novel-category{flex:none;padding:9px 11px}
+ .novel-showcase{grid-template-columns:1fr}
+ .novel-cover{min-height:315px}
+ .novel-cover-center h3{font-size:45px}
+ .novel-story{padding:23px 19px}
+ .novel-story h3{font-size:25px}
+ .novel-tab-content{min-height:120px}
+ .novel-detail-box{padding:24px 18px}
+}
+@media(max-width:430px){
+ .novel-hub-head h2{font-size:28px}
+ .novel-hub-stamp{display:none}
+ .novel-cover{min-height:290px}
+ .novel-story{padding:20px 15px}
+ .novel-tabs{gap:0}
+ .novel-tab{padding-inline:10px}
+ .novel-character-list{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
-<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
+<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#novelas-ia">Novelas IA</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
 <section class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div><h1>Ideas que se convierten<br><em>en historias visuales.</em></h1><p class="hero-copy">Películas, series, animaciones y producciones para marcas. Explora estilos, mira nuestras muestras y configura el proyecto que tienes en mente.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar trabajos <span>↗</span></button><button class="btn outline" onclick="go('cotizar')">Solicitar cotización</button></div><div class="hero-tags"><span>Animación 3D</span><span>2.5D</span><span>Anime</span><span>Cine realista</span><span>Publicidad</span></div></div><div class="hero-showreel"><div class="showreel-frame"><div class="showreel-chip"><i></i> CINEIA · SHOWREEL</div><div class="showreel-copy"><small>CREATIVIDAD + TECNOLOGÍA</small><b>Tu próximo<br>universo comienza aquí.</b><button onclick="go('portafolio')" aria-label="Explorar trabajos">▶</button></div></div><div class="showreel-caption"><span>PORTAFOLIO AUDIOVISUAL</span><span>01 — 06</span></div></div></div></section>
 <div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>HISTORIAS QUE DEJAN HUELLA.</span></strong><div class="strip-divider"></div><p>Combinamos tecnología, dirección creativa y narrativa audiovisual para transformar conceptos en experiencias que se ven y se sienten como cine.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
@@ -628,6 +735,85 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <div class="shorts-footer"><span>¿Quieres una producción con este lenguaje visual?</span><a href="#cotizar">Cuéntanos tu idea ↗</a></div>
  </div>
 </section>
+
+
+<section class="novel-hub" id="novelas-ia">
+ <div class="wrap">
+  <div class="novel-hub-head">
+   <div>
+    <div class="eyebrow">NUEVA CATEGORÍA · HISTORIAS GENERADAS CON IA</div>
+    <h2>Novelas IA: historias que <em>te atrapan.</em></h2>
+    <p>Explora universos, géneros y personajes. Desarrollamos novelas audiovisuales desde la idea inicial hasta sus capítulos, con una identidad visual propia.</p>
+   </div>
+   <div class="novel-hub-stamp"><span>✦</span><b>CINEIA</b><small>STORY UNIVERSE</small></div>
+  </div>
+  <div class="novel-category-bar" role="group" aria-label="Filtrar novelas por género">
+   <button class="novel-category active" data-novel-filter="all"><span>✦</span> Todas</button>
+   <button class="novel-category romance" data-novel-filter="romance"><span>♥</span> Romance</button>
+   <button class="novel-category drama" data-novel-filter="drama"><span>◈</span> Drama</button>
+   <button class="novel-category suspense" data-novel-filter="suspenso"><span>◉</span> Suspenso</button>
+   <button class="novel-category fantasy" data-novel-filter="fantasia"><span>✧</span> Fantasía</button>
+   <button class="novel-category scifi" data-novel-filter="scifi"><span>⌁</span> Ciencia ficción</button>
+   <button class="novel-category action" data-novel-filter="accion"><span>✦</span> Acción</button>
+  </div>
+  <div class="novel-showcase" id="novelShowcase">
+   <div class="novel-cover">
+    <div class="novel-cover-orbit"></div>
+    <div class="novel-cover-top"><span>CINEIA ORIGINALS</span><span>001 / DEMO</span></div>
+    <div class="novel-cover-center">
+     <small>UNA HISTORIA SOBRE LO QUE NO SE OLVIDA</small>
+     <h3>EL ÚLTIMO<br><em>RECUERDO</em></h3>
+     <span class="novel-cover-rule"></span>
+     <p>CUANDO EL PASADO VUELVE A LLAMAR</p>
+    </div>
+    <div class="novel-cover-bottom"><span>NOVELA IA</span><span>PROYECTO DE PRUEBA</span></div>
+   </div>
+   <div class="novel-story">
+    <div class="novel-story-label"><span class="live-dot"></span> PROYECTO DEMOSTRATIVO · NOVELA IA</div>
+    <h3>El último recuerdo</h3>
+    <p class="novel-logline">Al recibir una carta escrita con su propia letra, una mujer descubre que alguien ha estado reescribiendo los recuerdos de su familia.</p>
+    <div class="novel-tags">
+     <span class="genre-tag tag-romance">Romance</span>
+     <span class="genre-tag tag-drama">Drama</span>
+     <span class="genre-tag tag-suspense">Suspenso</span>
+     <span class="genre-tag tag-format">Miniserie · 6 episodios</span>
+    </div>
+    <div class="novel-tabs" role="tablist" aria-label="Detalles de la novela">
+     <button class="novel-tab active" data-novel-tab="sinopsis" role="tab" aria-selected="true">Sinopsis</button>
+     <button class="novel-tab" data-novel-tab="personajes" role="tab" aria-selected="false">Personajes</button>
+     <button class="novel-tab" data-novel-tab="episodios" role="tab" aria-selected="false">Episodios</button>
+    </div>
+    <div class="novel-tab-content" id="novelTabContent" role="tabpanel">
+     <p>Clara regresa al pueblo donde creció para vender la casa de su madre. Entre fotografías, cintas y cartas, encuentra una confesión que no debería existir. Cada pista abre una versión distinta de su infancia… y una pregunta: ¿qué pasa cuando el recuerdo más querido también es el más peligroso?</p>
+    </div>
+    <div class="novel-actions">
+     <button class="btn novel-primary" id="novelQuote">Quiero crear mi novela ↗</button>
+     <button class="btn novel-secondary" id="novelBrief">Ver ficha del proyecto</button>
+    </div>
+    <small class="novel-demo-note">Historia ficticia creada para mostrar cómo podría presentarse una novela de CINEIA. No corresponde a una producción publicada.</small>
+   </div>
+  </div>
+  <div class="novel-empty" id="novelEmpty" hidden>
+   <span>✧</span><b>Estamos preparando historias de esta categoría.</b><p>¿Tienes una idea para este género? Podemos desarrollarla contigo.</p><button class="btn novel-primary" id="novelEmptyQuote">Proponer una historia ↗</button>
+  </div>
+  <div class="novel-bottom-note"><span>✦</span> Una novela puede combinar varios géneros. Selecciona el universo que imaginas y cotiza tu proyecto.</div>
+ </div>
+</section>
+<div class="novel-detail-modal" id="novelDetailModal" aria-hidden="true">
+ <div class="novel-detail-box" role="dialog" aria-modal="true" aria-labelledby="novelDetailTitle">
+  <button class="novel-detail-close" id="novelDetailClose" aria-label="Cerrar">×</button>
+  <div class="novel-detail-eyebrow">CINEIA ORIGINALS · PROYECTO DE PRUEBA</div>
+  <h3 id="novelDetailTitle">El último recuerdo</h3>
+  <p>Formato de demostración: miniserie de seis episodios, con desarrollo de guion, diseño de personajes, dirección visual, escenas generadas con IA, narración y edición.</p>
+  <div class="novel-detail-grid">
+   <div><small>GÉNEROS</small><b>Drama · Romance · Suspenso</b></div>
+   <div><small>FORMATO</small><b>Miniserie · 6 episodios</b></div>
+   <div><small>ESTADO</small><b>Concepto demostrativo</b></div>
+   <div><small>PRODUCCIÓN</small><b>Personalizable</b></div>
+  </div>
+  <button class="btn novel-primary" id="novelModalQuote">Cotizar una novela IA ↗</button>
+ </div>
+</div>
 
 <section class="voices" id="voces"><div class="wrap voice-layout"><div class="voice-copy"><div class="eyebrow gold-eye">02 / DISEÑO SONORO</div><h2>Una historia también se <em>escucha.</em></h2><p>La voz correcta transforma una escena. Elige la intención narrativa que mejor acompaña tu proyecto.</p><button class="btn outline" onclick="setVoice('Quiero escuchar opciones')">Elegir narración ↗</button></div><div class="voice-list">
 <div class="voice"><span class="voice-num">01</span><div class="voice-name"><b>Voz cinematográfica masculina</b><small>Grave, profunda y envolvente</small></div><div class="wave"><i style="height:15px"></i><i style="height:27px"></i><i style="height:12px"></i><i style="height:24px"></i><i style="height:30px"></i><i style="height:18px"></i><i style="height:27px"></i><i style="height:13px"></i><i style="height:25px"></i><i style="height:18px"></i><i style="height:28px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
@@ -726,6 +912,42 @@ function applyPortfolioSearch(){
  const count=document.getElementById("resultCount");
  if(count)count.textContent=visible+" resultados";
 }
+
+
+const novelTabContent=document.getElementById("novelTabContent");
+const novelTabData={
+ sinopsis:'<p>Clara regresa al pueblo donde creció para vender la casa de su madre. Entre fotografías, cintas y cartas, encuentra una confesión que no debería existir. Cada pista abre una versión distinta de su infancia… y una pregunta: ¿qué pasa cuando el recuerdo más querido también es el más peligroso?</p>',
+ personajes:'<div class="novel-character-list"><div class="novel-character"><b>Clara · Protagonista</b><span>Vuelve a casa buscando cerrar una etapa y descubre que su historia fue alterada.</span></div><div class="novel-character"><b>Mateo · El regreso</b><span>Un antiguo amor que conoce más de lo que se atreve a contar.</span></div><div class="novel-character"><b>Elena · La madre</b><span>Dejó cartas y señales que conducen al secreto familiar.</span></div><div class="novel-character"><b>Tomás · El testigo</b><span>Guarda la última pieza de una memoria compartida.</span></div></div>',
+ episodios:'<div class="novel-episode-list"><div class="novel-episode"><b>01</b><span>La carta que no debía llegar</span></div><div class="novel-episode"><b>02</b><span>Fotografías de otra vida</span></div><div class="novel-episode"><b>03</b><span>El nombre borrado</span></div><div class="novel-episode"><b>04</b><span>Una promesa en silencio</span></div><div class="novel-episode"><b>05</b><span>La memoria prestada</span></div><div class="novel-episode"><b>06</b><span>El último recuerdo</span></div></div>'
+};
+document.querySelectorAll("[data-novel-tab]").forEach(tab=>tab.addEventListener("click",()=>{
+ document.querySelectorAll("[data-novel-tab]").forEach(t=>{t.classList.remove("active");t.setAttribute("aria-selected","false")});
+ tab.classList.add("active");tab.setAttribute("aria-selected","true");
+ novelTabContent.innerHTML=novelTabData[tab.dataset.novelTab]||novelTabData.sinopsis;
+}));
+const novelDemoCard=document.getElementById("novelShowcase");
+const novelEmpty=document.getElementById("novelEmpty");
+document.querySelectorAll("[data-novel-filter]").forEach(btn=>btn.addEventListener("click",()=>{
+ document.querySelectorAll("[data-novel-filter]").forEach(b=>b.classList.remove("active"));
+ btn.classList.add("active");
+ const genre=btn.dataset.novelFilter;
+ const available=genre==="all"||["romance","drama","suspenso"].includes(genre);
+ novelDemoCard.hidden=!available;
+ novelEmpty.hidden=available;
+ if(!available)novelEmpty.querySelector("b").textContent="Próximamente: "+btn.textContent.trim()+".";
+}));
+function quoteNovel(){
+ const novelChoice=[...document.querySelectorAll("#productionChoices .choice")].find(b=>b.textContent.trim().toLowerCase()==="novela");
+ if(novelChoice)novelChoice.click();
+ go("cotizar");
+}
+document.getElementById("novelQuote").onclick=quoteNovel;
+document.getElementById("novelEmptyQuote").onclick=quoteNovel;
+const novelModal=document.getElementById("novelDetailModal");
+document.getElementById("novelBrief").onclick=()=>{novelModal.classList.add("show");novelModal.setAttribute("aria-hidden","false")};
+document.getElementById("novelDetailClose").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")};
+novelModal.addEventListener("click",e=>{if(e.target===novelModal){novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")}});
+document.getElementById("novelModalQuote").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true");quoteNovel()};
 
 const WA_NUMBER=""; // Configurar el WhatsApp oficial de CINEIA en formato internacional, solo dígitos.
 const styles={
