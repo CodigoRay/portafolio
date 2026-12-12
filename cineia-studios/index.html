@@ -651,6 +651,37 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 .novel-detail-eyebrow{font-size:8px;letter-spacing:.14em;color:#8b6bd1;font-weight:900}
 .novel-detail-box h3{font:800 30px Roboto,Arial,sans-serif;letter-spacing:-.05em;color:#23252a;margin:13px 0}
 .novel-detail-box>p{font-size:12px;line-height:1.75;color:#696e76}
+.novel-teaser-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin:39px 0 17px}
+.novel-teaser-heading h3{font:800 25px/1.12 Roboto,Arial,sans-serif;letter-spacing:-.045em;color:#282a30;margin:8px 0}
+.novel-teaser-heading h3 em{font-style:normal;color:#8d6bd1}
+.novel-teaser-heading p{font-size:10px;line-height:1.7;color:#777d85;margin:0;max-width:620px}
+.novel-teaser-count{display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;width:54px;height:54px;border-radius:12px;background:#eee8fb;color:#7959ba;font-size:21px;font-weight:900}
+.novel-teaser-count small{font-size:6px;letter-spacing:.12em}
+.novel-teaser-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.novel-teaser[hidden]{display:none!important}
+.novel-teaser{overflow:hidden;border:1px solid #e3e5e9;border-radius:11px;background:#fff;box-shadow:0 3px 12px #20212408;min-width:0}
+.novel-teaser-visual{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111827}
+.novel-teaser-visual canvas{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1);transition:transform 10s linear}
+.novel-teaser-visual.playing canvas{transform:scale(1.17)}
+.novel-teaser-duration{position:absolute;right:9px;top:9px;padding:5px 7px;border-radius:5px;background:#111b;color:#fff;font-size:8px;font-weight:800;letter-spacing:.08em}
+.novel-teaser-caption{position:absolute;left:12px;right:12px;bottom:12px;text-align:center;color:#fff;font-size:10px;font-weight:900;letter-spacing:.12em;text-shadow:0 2px 9px #000;transition:opacity .2s}
+.novel-teaser-body{padding:13px}
+.novel-teaser-tags{display:flex;align-items:center;gap:5px;flex-wrap:wrap;min-height:22px}
+.novel-teaser-tags .genre-tag{font-size:7px;padding:5px 7px}
+.novel-teaser-demo{margin-left:auto;color:#9877d5;font-size:6px;font-weight:900;letter-spacing:.12em}
+.novel-teaser h4{margin:10px 0 5px;color:#292b31;font-size:13px;font-weight:800;letter-spacing:-.025em}
+.novel-teaser-body>p{min-height:48px;margin:0;color:#777c84;font-size:9px;line-height:1.6}
+.novel-teaser-controls{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-top:11px}
+.novel-teaser-play{border:0;border-radius:6px;padding:9px 11px;background:#292b31;color:white;font-size:8px;font-weight:800;cursor:pointer;transition:background .18s,transform .18s}
+.novel-teaser-play:hover{background:#8060c4;transform:translateY(-1px)}
+.novel-teaser-play:focus-visible{outline:3px solid #bba5ec;outline-offset:2px}
+.novel-teaser-controls>span{color:#92969d;font-size:7px}
+.novel-teaser-progress{height:3px;margin-top:10px;overflow:hidden;border-radius:4px;background:#eeeef1}
+.novel-teaser-progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#8b6bd1,#ef9bb8)}
+.tag-scifi{background:#edf4ff;color:#4779bb}.tag-action{background:#fff1ed;color:#ba624e}.tag-fantasy{background:#edf8f1;color:#43866b}.tag-adventure{background:#f2f4e8;color:#788844}
+@media(max-width:900px){.novel-teaser-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:740px){.novel-teaser-heading{align-items:flex-start;margin-top:31px}.novel-teaser-heading h3{font-size:22px}.novel-teaser-grid{gap:10px}.novel-teaser-body{padding:11px}.novel-teaser h4{font-size:12px}.novel-teaser-body>p{font-size:8px}}
+@media(max-width:430px){.novel-teaser-grid{grid-template-columns:1fr}.novel-teaser-visual{aspect-ratio:16/8.5}.novel-teaser-body>p{min-height:0}.novel-teaser-heading p{max-width:280px}}
 .novel-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:21px 0}
 .novel-detail-grid>div{padding:12px;background:#f7f6fa;border:1px solid #eceaf2;border-radius:8px}
 .novel-detail-grid small{display:block;color:#8c6bd0;font-size:7px;font-weight:900;letter-spacing:.12em;margin-bottom:6px}
@@ -796,6 +827,13 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <div class="novel-empty" id="novelEmpty" hidden>
    <span>✧</span><b>Estamos preparando historias de esta categoría.</b><p>¿Tienes una idea para este género? Podemos desarrollarla contigo.</p><button class="btn novel-primary" id="novelEmptyQuote">Proponer una historia ↗</button>
   </div>
+  <div class="novel-teaser-heading"><div><div class="eyebrow">AVANCES DE PRUEBA · 10 SEGUNDOS</div><h3>Pequeñas historias. <em>Grandes universos.</em></h3><p>Cuatro conceptos originales en formato de microavance animado. Pulsa reproducir para ver cada muestra completa.</p></div><span class="novel-teaser-count">4<small>DEMO CLIPS</small></span></div>
+  <div class="novel-teaser-grid" id="novelTeaserGrid">
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="romance drama" data-scene="rain"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de Cartas bajo la lluvia"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">A VECES, EL DESTINO</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-romance">Romance</span><span class="genre-tag tag-drama">Drama</span><span class="novel-teaser-demo">DEMO</span></div><h4>Cartas bajo la lluvia</h4><p>Dos desconocidos reciben la misma carta y descubren que sus vidas llevan años cruzándose.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="suspenso drama" data-scene="house"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de La casa de los ecos"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">ALGUIEN SIGUE LLAMANDO</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-suspense">Suspenso</span><span class="genre-tag tag-drama">Drama</span><span class="novel-teaser-demo">DEMO</span></div><h4>La casa de los ecos</h4><p>Una llamada desde una casa abandonada revela una voz que conoce todos sus secretos.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="scifi accion" data-scene="space"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de Órbita 9"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">NO ESTAMOS SOLOS</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-scifi">Ciencia ficción</span><span class="genre-tag tag-action">Aventura</span><span class="novel-teaser-demo">DEMO</span></div><h4>Órbita 9</h4><p>La última estación humana recibe una señal que viene de un lugar imposible del universo.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="fantasia aventura" data-scene="forest"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de El bosque de cristal"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">LA MAGIA DESPIERTA</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-fantasy">Fantasía</span><span class="genre-tag tag-adventure">Aventura</span><span class="novel-teaser-demo">DEMO</span></div><h4>El bosque de cristal</h4><p>Un bosque secreto aparece cuando alguien está a punto de perder la esperanza.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
+  </div>
   <div class="novel-bottom-note"><span>✦</span> Una novela puede combinar varios géneros. Selecciona el universo que imaginas y cotiza tu proyecto.</div>
  </div>
 </section>
@@ -931,10 +969,16 @@ document.querySelectorAll("[data-novel-filter]").forEach(btn=>btn.addEventListen
  document.querySelectorAll("[data-novel-filter]").forEach(b=>b.classList.remove("active"));
  btn.classList.add("active");
  const genre=btn.dataset.novelFilter;
- const available=genre==="all"||["romance","drama","suspenso"].includes(genre);
- novelDemoCard.hidden=!available;
- novelEmpty.hidden=available;
- if(!available)novelEmpty.querySelector("b").textContent="Próximamente: "+btn.textContent.trim()+".";
+ const mainAvailable=genre==="all"||["romance","drama","suspenso"].includes(genre);
+ novelDemoCard.hidden=!mainAvailable;
+ let count=0;
+ document.querySelectorAll("[data-novel-teaser]").forEach(card=>{
+  const show=genre==="all"||card.dataset.novelGenre.split(/\\s+/).includes(genre);
+  card.hidden=!show;if(show)count++;
+ });
+ const any=mainAvailable||count>0;
+ novelEmpty.hidden=any;
+ if(!any)novelEmpty.querySelector("b").textContent="Próximamente: "+btn.textContent.trim()+".";
 }));
 function quoteNovel(){
  const novelChoice=[...document.querySelectorAll("#productionChoices .choice")].find(b=>b.textContent.trim().toLowerCase()==="novela");
@@ -948,6 +992,62 @@ document.getElementById("novelBrief").onclick=()=>{novelModal.classList.add("sho
 document.getElementById("novelDetailClose").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")};
 novelModal.addEventListener("click",e=>{if(e.target===novelModal){novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")}});
 document.getElementById("novelModalQuote").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true");quoteNovel()};
+
+const novelScenes={
+ rain:{caption:["A VECES, EL DESTINO","LLEGA EN UN SOBRE","Y CAMBIA DOS VIDAS."]},
+ house:{caption:["NADIE HA VUELTO A ESA CASA","PERO ALGUIEN SIGUE LLAMANDO","¿VAS A RESPONDER?"]},
+ space:{caption:["UNA SEÑAL DESCONOCIDA","HA DESPERTADO LA ÓRBITA 9","NO ESTAMOS SOLOS."]},
+ forest:{caption:["EL BOSQUE SOLO APARECE","CUANDO LA ESPERANZA SE APAGA","Y LA MAGIA DESPIERTA."]}
+};
+function paintNovelPoster(canvas,scene){
+ const c=canvas.getContext("2d"),w=canvas.width,h=canvas.height;
+ const palettes={rain:["#101a30","#75516c"],house:["#080d17","#303449"],space:["#050b20","#1d4770"],forest:["#071c20","#38776c"]};
+ const g=c.createLinearGradient(0,0,w,h);g.addColorStop(0,palettes[scene][0]);g.addColorStop(1,palettes[scene][1]);c.fillStyle=g;c.fillRect(0,0,w,h);
+ const glow=(x,y,r,col)=>{const q=c.createRadialGradient(x,y,2,x,y,r);q.addColorStop(0,col);q.addColorStop(1,"transparent");c.fillStyle=q;c.fillRect(x-r,y-r,r*2,r*2)};
+ if(scene==="rain"){
+  glow(470,100,200,"#df829e88");glow(130,130,130,"#638ec477");
+  for(let i=0;i<19;i++){let x=i*37,hh=65+(i*31%105);c.fillStyle=i%2?"#111d31":"#202c42";c.fillRect(x,230-hh,28,130+hh);for(let j=0;j<4;j++){c.fillStyle="#f7c1ce77";c.fillRect(x+5+(j%2)*12,240-hh+j*18,5,7)}}
+  c.fillStyle="#141725";c.beginPath();c.ellipse(286,300,22,58,0,0,7);c.ellipse(354,300,20,58,0,0,7);c.fill();
+  c.fillStyle="#101321";c.beginPath();c.arc(286,235,14,0,7);c.arc(354,235,14,0,7);c.fill();
+  c.strokeStyle="#efbfd2";c.lineWidth=4;c.beginPath();c.moveTo(265,218);c.quadraticCurveTo(320,155,376,218);c.stroke();
+  c.strokeStyle="#b4d5ef88";for(let i=0;i<70;i++){let x=i*43%w,y=i*67%h;c.beginPath();c.moveTo(x,y);c.lineTo(x-8,y+18);c.stroke()}
+ }else if(scene==="house"){
+  glow(425,175,150,"#e4a65e88");c.fillStyle="#090e19";c.beginPath();c.moveTo(100,250);c.lineTo(320,75);c.lineTo(540,250);c.closePath();c.fill();c.fillRect(145,240,350,120);
+  c.fillStyle="#1c2434";c.fillRect(280,260,78,100);c.fillStyle="#ffe5ab";c.fillRect(400,215,63,55);glow(430,240,76,"#ffc66e99");
+  for(let i=0;i<5;i++){c.fillStyle="#0a101a";c.beginPath();c.moveTo(i*145-10,290);c.lineTo(i*145+45,125);c.lineTo(i*145+95,290);c.closePath();c.fill()}
+ }else if(scene==="space"){
+  for(let i=0;i<115;i++){c.fillStyle=i%3?"#dbe8ff99":"#fff";c.fillRect(i*137%w,i*71%h,2+(i%3),2+(i%3))}
+  glow(430,170,180,"#5a8edb88");let p=c.createRadialGradient(400,130,8,430,170,130);p.addColorStop(0,"#e2f0ff");p.addColorStop(.5,"#5276b8");p.addColorStop(1,"#14244c");c.fillStyle=p;c.beginPath();c.arc(430,170,105,0,7);c.fill();
+  c.strokeStyle="#a7c9f5aa";c.lineWidth=11;c.beginPath();c.ellipse(430,170,160,42,-.2,0,7);c.stroke();
+  c.fillStyle="#e4f2ff";c.fillRect(130,128,75,18);c.fillStyle="#65c6e5";c.fillRect(112,119,22,36);c.fillRect(202,119,22,36);glow(170,137,45,"#68c7f077");
+ }else{
+  glow(320,185,185,"#69d8b088");for(let i=0;i<15;i++){let x=i*47-4,hh=100+i*19%95;c.fillStyle=i%2?"#0b292b":"#17423d";c.beginPath();c.moveTo(x,360);c.lineTo(x+22,360-hh);c.lineTo(x+47,360);c.closePath();c.fill()}
+  c.shadowColor="#94ffe6";c.shadowBlur=35;c.fillStyle="#91ebdc";c.beginPath();c.moveTo(320,80);c.lineTo(350,185);c.lineTo(337,275);c.lineTo(320,300);c.lineTo(302,275);c.lineTo(290,185);c.closePath();c.fill();c.shadowBlur=0;
+  c.fillStyle="#ecfff8";c.beginPath();c.moveTo(320,105);c.lineTo(331,190);c.lineTo(320,260);c.lineTo(309,190);c.closePath();c.fill();
+ }
+ const shade=c.createLinearGradient(0,220,0,h);shade.addColorStop(0,"#080e1800");shade.addColorStop(1,"#070b16d9");c.fillStyle=shade;c.fillRect(0,210,w,150);
+ c.fillStyle="#ffffffbb";c.font="700 12px Arial";c.fillText("CINEIA STUDIOS · CONCEPTO DEMOSTRATIVO",22,30);
+}
+document.querySelectorAll("[data-novel-teaser]").forEach(card=>{
+ const canvas=card.querySelector("canvas"),button=card.querySelector(".novel-teaser-play"),bar=card.querySelector(".novel-teaser-progress span"),visual=card.querySelector(".novel-teaser-visual"),caption=card.querySelector(".novel-teaser-caption"),scene=card.dataset.scene;
+ let started=0,raf=0,running=false,elapsed=0;
+ paintNovelPoster(canvas,scene);
+ function step(now){
+  if(!running)return;
+  elapsed=Math.min(10000,now-started);
+  const phase=Math.min(2,Math.floor(elapsed/3300));
+  caption.textContent=novelScenes[scene].caption[phase];
+  bar.style.width=(elapsed/100)+"%";
+  if(elapsed>=10000){running=false;visual.classList.remove("playing");button.textContent="↻ Repetir avance";return}
+  raf=requestAnimationFrame(step);
+ }
+ button.addEventListener("click",()=>{
+  if(running){running=false;cancelAnimationFrame(raf);visual.classList.remove("playing");button.textContent="▶ Continuar";return}
+  if(elapsed>=10000){elapsed=0;bar.style.width="0%";caption.textContent=novelScenes[scene].caption[0]}
+  started=performance.now()-elapsed;running=true;visual.classList.add("playing");button.textContent="Ⅱ Pausar";raf=requestAnimationFrame(step);
+ });
+});
+
 
 const WA_NUMBER=""; // Configurar el WhatsApp oficial de CINEIA en formato internacional, solo dígitos.
 const styles={
