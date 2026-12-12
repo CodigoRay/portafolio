@@ -543,10 +543,41 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .art-tile b{font-size:26px}
 }
 
+
+/* CINEIA YouTube Shorts showcase */
+.shorts-section{padding:72px 0;background:#f1f2f3;border-block:1px solid #e4e5e7}
+.shorts-heading{margin-bottom:28px}
+.shorts-heading h2{margin-top:12px}
+.shorts-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:start}
+.short-card{min-width:0;background:#fff;border:1px solid #e3e5e8;border-radius:11px;overflow:hidden;box-shadow:0 2px 6px #20212408}
+.short-frame{width:100%;aspect-ratio:9/16;max-height:560px;overflow:hidden;background:#141619;position:relative}
+.short-frame iframe{display:block;border:0;width:100%;height:100%;position:absolute;inset:0}
+.short-card-info{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 15px 15px}
+.short-card-info small{font-size:8px;letter-spacing:.12em;color:#8b6c2c;font-weight:800}
+.short-card-info h3{font-size:13px;font-weight:700;color:#282b30;margin:5px 0 0}
+.short-card-info>a{width:34px;height:34px;flex:none;border:1px solid #e3e5e8;border-radius:8px;display:grid;place-items:center;color:#33363a;font-size:17px;text-decoration:none}
+.short-card-info>a:hover{background:#f5e3b7;border-color:#e8d39e}
+.shorts-footer{margin-top:20px;padding:16px 18px;display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fff;border:1px solid #e4e5e7;border-radius:9px}
+.shorts-footer span{font-size:11px;color:#676b72}
+.shorts-footer>a{font-size:10px;font-weight:800;color:#806123;text-decoration:none;white-space:nowrap}
+@media(max-width:740px){
+ .shorts-section{padding:58px 0}
+ .shorts-grid{grid-template-columns:repeat(3,minmax(200px,1fr));gap:12px;overflow-x:auto;padding-bottom:8px;scroll-snap-type:x mandatory}
+ .short-card{scroll-snap-align:start}
+ .short-frame{max-height:440px}
+ .short-card-info{padding:10px}
+ .short-card-info h3{font-size:11px}
+ .shorts-footer{align-items:flex-start;flex-direction:column}
+}
+@media(max-width:480px){
+ .shorts-grid{grid-template-columns:repeat(3,minmax(240px,78vw))}
+ .short-frame{max-height:unset}
+}
+
 </style>
 </head>
 <body>
-<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
+<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
 <section class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div><h1>Ideas que se convierten<br><em>en historias visuales.</em></h1><p class="hero-copy">Películas, series, animaciones y producciones para marcas. Explora estilos, mira nuestras muestras y configura el proyecto que tienes en mente.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar trabajos <span>↗</span></button><button class="btn outline" onclick="go('cotizar')">Solicitar cotización</button></div><div class="hero-tags"><span>Animación 3D</span><span>2.5D</span><span>Anime</span><span>Cine realista</span><span>Publicidad</span></div></div><div class="hero-showreel"><div class="showreel-frame"><div class="showreel-chip"><i></i> CINEIA · SHOWREEL</div><div class="showreel-copy"><small>CREATIVIDAD + TECNOLOGÍA</small><b>Tu próximo<br>universo comienza aquí.</b><button onclick="go('portafolio')" aria-label="Explorar trabajos">▶</button></div></div><div class="showreel-caption"><span>PORTAFOLIO AUDIOVISUAL</span><span>01 — 06</span></div></div></div></section>
 <div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>HISTORIAS QUE DEJAN HUELLA.</span></strong><div class="strip-divider"></div><p>Combinamos tecnología, dirección creativa y narrativa audiovisual para transformar conceptos en experiencias que se ven y se sienten como cine.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
@@ -573,6 +604,31 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <article class="card" data-cat="motion"><button class="visual" data-demo="motion" style="background-image:linear-gradient(0deg,#050505ce,transparent 80%),url('https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=1000&q=85')"><span class="tag">MOTION DESIGN</span><span class="play">▶</span><span class="visual-note">DEMO VISUAL · MUESTRA POR INCORPORAR</span></button><div class="card-info"><div><h3>Motion & publicidad</h3><p>Videos comerciales, productos, logos y explicadores.</p></div><button class="arrow" data-choose="motion">↗</button></div><button class="select-style" data-choose="motion">Quiero este estilo →</button></article>
 <article class="card" data-cat="fantasy"><button class="visual" data-demo="fantasy" style="background-image:linear-gradient(0deg,#050505ce,transparent 80%),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85')"><span class="tag">FANTASY / SCI-FI</span><span class="play">▶</span><span class="visual-note">DEMO VISUAL · MUESTRA POR INCORPORAR</span></button><div class="card-info"><div><h3>Fantasía & ciencia ficción</h3><p>Criaturas, mundos imposibles y universos futuristas.</p></div><button class="arrow" data-choose="fantasy">↗</button></div><button class="select-style" data-choose="fantasy">Quiero este estilo →</button></article>
 </div><div class="note">Las imágenes son referencias visuales de estilo. Las piezas audiovisuales originales de CINEIA se incorporarán a medida que se entreguen los recursos finales.</div></div></section>
+
+<section class="shorts-section" id="shorts">
+ <div class="wrap">
+  <div class="heading shorts-heading">
+   <div><div class="eyebrow">CONTENIDO EN MOVIMIENTO · YOUTUBE</div><h2>Conoce nuestro trabajo en <em>formato Short.</em></h2></div>
+   <p>Una selección de piezas audiovisuales publicadas en YouTube. Reproduce cada video aquí o ábrelo directamente en su plataforma.</p>
+  </div>
+  <div class="shorts-grid">
+   <article class="short-card">
+    <div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/-o0vcUQKg7A?rel=0" title="CINEIA STUDIOS — YouTube Short 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="short-card-info"><div><small>YOUTUBE SHORT · 01</small><h3>Producción audiovisual</h3></div><a href="https://www.youtube.com/shorts/-o0vcUQKg7A" target="_blank" rel="noopener noreferrer" aria-label="Abrir Short 1 en YouTube">↗</a></div>
+   </article>
+   <article class="short-card">
+    <div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/dSE6JdzhgS8?rel=0" title="CINEIA STUDIOS — YouTube Short 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="short-card-info"><div><small>YOUTUBE SHORT · 02</small><h3>Creación audiovisual</h3></div><a href="https://www.youtube.com/shorts/dSE6JdzhgS8" target="_blank" rel="noopener noreferrer" aria-label="Abrir Short 2 en YouTube">↗</a></div>
+   </article>
+   <article class="short-card">
+    <div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/E4sQXuQKNjA?rel=0" title="CINEIA STUDIOS — YouTube Short 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    <div class="short-card-info"><div><small>YOUTUBE SHORT · 03</small><h3>Historias en formato vertical</h3></div><a href="https://www.youtube.com/shorts/E4sQXuQKNjA" target="_blank" rel="noopener noreferrer" aria-label="Abrir Short 3 en YouTube">↗</a></div>
+   </article>
+  </div>
+  <div class="shorts-footer"><span>¿Quieres una producción con este lenguaje visual?</span><a href="#cotizar">Cuéntanos tu idea ↗</a></div>
+ </div>
+</section>
+
 <section class="voices" id="voces"><div class="wrap voice-layout"><div class="voice-copy"><div class="eyebrow gold-eye">02 / DISEÑO SONORO</div><h2>Una historia también se <em>escucha.</em></h2><p>La voz correcta transforma una escena. Elige la intención narrativa que mejor acompaña tu proyecto.</p><button class="btn outline" onclick="setVoice('Quiero escuchar opciones')">Elegir narración ↗</button></div><div class="voice-list">
 <div class="voice"><span class="voice-num">01</span><div class="voice-name"><b>Voz cinematográfica masculina</b><small>Grave, profunda y envolvente</small></div><div class="wave"><i style="height:15px"></i><i style="height:27px"></i><i style="height:12px"></i><i style="height:24px"></i><i style="height:30px"></i><i style="height:18px"></i><i style="height:27px"></i><i style="height:13px"></i><i style="height:25px"></i><i style="height:18px"></i><i style="height:28px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
 <div class="voice"><span class="voice-num">02</span><div class="voice-name"><b>Voz cinematográfica femenina</b><small>Presencia, emoción y claridad</small></div><div class="wave"><i style="height:19px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:31px"></i><i style="height:16px"></i><i style="height:23px"></i><i style="height:30px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:17px"></i><i style="height:27px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
