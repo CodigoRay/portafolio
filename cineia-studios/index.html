@@ -661,6 +661,13 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 .novel-teaser[hidden]{display:none!important}
 .novel-teaser{overflow:hidden;border:1px solid #e3e5e9;border-radius:11px;background:#fff;box-shadow:0 3px 12px #20212408;min-width:0}
 .novel-teaser-visual{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111827}
+.novel-teaser-visual{position:relative;aspect-ratio:9/16;max-height:420px;overflow:hidden;background:#080a10;display:flex;align-items:center;justify-content:center}
+.novel-real-video{display:block;width:100%;height:100%;object-fit:contain;background:#080a10}
+.novel-teaser-duration{z-index:2;pointer-events:none}
+.novel-teaser-controls{min-height:20px}
+.novel-teaser-controls>span{font-size:8px}
+.novel-teaser-progress{display:none}
+
 .novel-teaser-visual canvas{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1);transition:transform 10s linear}
 .novel-teaser-visual.playing canvas{transform:scale(1.17)}
 .novel-teaser-duration{position:absolute;right:9px;top:9px;padding:5px 7px;border-radius:5px;background:#111b;color:#fff;font-size:8px;font-weight:800;letter-spacing:.08em}
@@ -829,10 +836,22 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   </div>
   <div class="novel-teaser-heading"><div><div class="eyebrow">AVANCES DE PRUEBA · 10 SEGUNDOS</div><h3>Pequeñas historias. <em>Grandes universos.</em></h3><p>Cuatro conceptos originales en formato de microavance animado. Pulsa reproducir para ver cada muestra completa.</p></div><span class="novel-teaser-count">4<small>DEMO CLIPS</small></span></div>
   <div class="novel-teaser-grid" id="novelTeaserGrid">
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="romance drama" data-scene="rain"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de Cartas bajo la lluvia"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">A VECES, EL DESTINO</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-romance">Romance</span><span class="genre-tag tag-drama">Drama</span><span class="novel-teaser-demo">DEMO</span></div><h4>Cartas bajo la lluvia</h4><p>Dos desconocidos reciben la misma carta y descubren que sus vidas llevan años cruzándose.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="suspenso drama" data-scene="house"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de La casa de los ecos"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">ALGUIEN SIGUE LLAMANDO</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-suspense">Suspenso</span><span class="genre-tag tag-drama">Drama</span><span class="novel-teaser-demo">DEMO</span></div><h4>La casa de los ecos</h4><p>Una llamada desde una casa abandonada revela una voz que conoce todos sus secretos.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="scifi accion" data-scene="space"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de Órbita 9"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">NO ESTAMOS SOLOS</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-scifi">Ciencia ficción</span><span class="genre-tag tag-action">Aventura</span><span class="novel-teaser-demo">DEMO</span></div><h4>Órbita 9</h4><p>La última estación humana recibe una señal que viene de un lugar imposible del universo.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="fantasia aventura" data-scene="forest"><div class="novel-teaser-visual"><canvas width="640" height="360" aria-label="Avance conceptual de El bosque de cristal"></canvas><span class="novel-teaser-duration">00:10</span><span class="novel-teaser-caption">LA MAGIA DESPIERTA</span></div><div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-fantasy">Fantasía</span><span class="genre-tag tag-adventure">Aventura</span><span class="novel-teaser-demo">DEMO</span></div><h4>El bosque de cristal</h4><p>Un bosque secreto aparece cuando alguien está a punto de perder la esperanza.</p><div class="novel-teaser-controls"><button class="novel-teaser-play" type="button">▶ Ver avance</button><span>Microhistoria · 10 s</span></div><div class="novel-teaser-progress"><span></span></div></div></article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
+    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-01.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 1"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-01.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 01</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 01</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+   </article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
+    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-02.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 2"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-02.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 02</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 02</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+   </article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
+    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-03.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 3"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-03.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 03</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 03</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+   </article>
+   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
+    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-04.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 4"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-04.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 04</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 04</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+   </article>
   </div>
   <div class="novel-bottom-note"><span>✦</span> Una novela puede combinar varios géneros. Selecciona el universo que imaginas y cotiza tu proyecto.</div>
  </div>
@@ -993,58 +1012,9 @@ document.getElementById("novelDetailClose").onclick=()=>{novelModal.classList.re
 novelModal.addEventListener("click",e=>{if(e.target===novelModal){novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")}});
 document.getElementById("novelModalQuote").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true");quoteNovel()};
 
-const novelScenes={
- rain:{caption:["A VECES, EL DESTINO","LLEGA EN UN SOBRE","Y CAMBIA DOS VIDAS."]},
- house:{caption:["NADIE HA VUELTO A ESA CASA","PERO ALGUIEN SIGUE LLAMANDO","¿VAS A RESPONDER?"]},
- space:{caption:["UNA SEÑAL DESCONOCIDA","HA DESPERTADO LA ÓRBITA 9","NO ESTAMOS SOLOS."]},
- forest:{caption:["EL BOSQUE SOLO APARECE","CUANDO LA ESPERANZA SE APAGA","Y LA MAGIA DESPIERTA."]}
-};
-function paintNovelPoster(canvas,scene){
- const c=canvas.getContext("2d"),w=canvas.width,h=canvas.height;
- const palettes={rain:["#101a30","#75516c"],house:["#080d17","#303449"],space:["#050b20","#1d4770"],forest:["#071c20","#38776c"]};
- const g=c.createLinearGradient(0,0,w,h);g.addColorStop(0,palettes[scene][0]);g.addColorStop(1,palettes[scene][1]);c.fillStyle=g;c.fillRect(0,0,w,h);
- const glow=(x,y,r,col)=>{const q=c.createRadialGradient(x,y,2,x,y,r);q.addColorStop(0,col);q.addColorStop(1,"transparent");c.fillStyle=q;c.fillRect(x-r,y-r,r*2,r*2)};
- if(scene==="rain"){
-  glow(470,100,200,"#df829e88");glow(130,130,130,"#638ec477");
-  for(let i=0;i<19;i++){let x=i*37,hh=65+(i*31%105);c.fillStyle=i%2?"#111d31":"#202c42";c.fillRect(x,230-hh,28,130+hh);for(let j=0;j<4;j++){c.fillStyle="#f7c1ce77";c.fillRect(x+5+(j%2)*12,240-hh+j*18,5,7)}}
-  c.fillStyle="#141725";c.beginPath();c.ellipse(286,300,22,58,0,0,7);c.ellipse(354,300,20,58,0,0,7);c.fill();
-  c.fillStyle="#101321";c.beginPath();c.arc(286,235,14,0,7);c.arc(354,235,14,0,7);c.fill();
-  c.strokeStyle="#efbfd2";c.lineWidth=4;c.beginPath();c.moveTo(265,218);c.quadraticCurveTo(320,155,376,218);c.stroke();
-  c.strokeStyle="#b4d5ef88";for(let i=0;i<70;i++){let x=i*43%w,y=i*67%h;c.beginPath();c.moveTo(x,y);c.lineTo(x-8,y+18);c.stroke()}
- }else if(scene==="house"){
-  glow(425,175,150,"#e4a65e88");c.fillStyle="#090e19";c.beginPath();c.moveTo(100,250);c.lineTo(320,75);c.lineTo(540,250);c.closePath();c.fill();c.fillRect(145,240,350,120);
-  c.fillStyle="#1c2434";c.fillRect(280,260,78,100);c.fillStyle="#ffe5ab";c.fillRect(400,215,63,55);glow(430,240,76,"#ffc66e99");
-  for(let i=0;i<5;i++){c.fillStyle="#0a101a";c.beginPath();c.moveTo(i*145-10,290);c.lineTo(i*145+45,125);c.lineTo(i*145+95,290);c.closePath();c.fill()}
- }else if(scene==="space"){
-  for(let i=0;i<115;i++){c.fillStyle=i%3?"#dbe8ff99":"#fff";c.fillRect(i*137%w,i*71%h,2+(i%3),2+(i%3))}
-  glow(430,170,180,"#5a8edb88");let p=c.createRadialGradient(400,130,8,430,170,130);p.addColorStop(0,"#e2f0ff");p.addColorStop(.5,"#5276b8");p.addColorStop(1,"#14244c");c.fillStyle=p;c.beginPath();c.arc(430,170,105,0,7);c.fill();
-  c.strokeStyle="#a7c9f5aa";c.lineWidth=11;c.beginPath();c.ellipse(430,170,160,42,-.2,0,7);c.stroke();
-  c.fillStyle="#e4f2ff";c.fillRect(130,128,75,18);c.fillStyle="#65c6e5";c.fillRect(112,119,22,36);c.fillRect(202,119,22,36);glow(170,137,45,"#68c7f077");
- }else{
-  glow(320,185,185,"#69d8b088");for(let i=0;i<15;i++){let x=i*47-4,hh=100+i*19%95;c.fillStyle=i%2?"#0b292b":"#17423d";c.beginPath();c.moveTo(x,360);c.lineTo(x+22,360-hh);c.lineTo(x+47,360);c.closePath();c.fill()}
-  c.shadowColor="#94ffe6";c.shadowBlur=35;c.fillStyle="#91ebdc";c.beginPath();c.moveTo(320,80);c.lineTo(350,185);c.lineTo(337,275);c.lineTo(320,300);c.lineTo(302,275);c.lineTo(290,185);c.closePath();c.fill();c.shadowBlur=0;
-  c.fillStyle="#ecfff8";c.beginPath();c.moveTo(320,105);c.lineTo(331,190);c.lineTo(320,260);c.lineTo(309,190);c.closePath();c.fill();
- }
- const shade=c.createLinearGradient(0,220,0,h);shade.addColorStop(0,"#080e1800");shade.addColorStop(1,"#070b16d9");c.fillStyle=shade;c.fillRect(0,210,w,150);
- c.fillStyle="#ffffffbb";c.font="700 12px Arial";c.fillText("CINEIA STUDIOS · CONCEPTO DEMOSTRATIVO",22,30);
-}
-document.querySelectorAll("[data-novel-teaser]").forEach(card=>{
- const canvas=card.querySelector("canvas"),button=card.querySelector(".novel-teaser-play"),bar=card.querySelector(".novel-teaser-progress span"),visual=card.querySelector(".novel-teaser-visual"),caption=card.querySelector(".novel-teaser-caption"),scene=card.dataset.scene;
- let started=0,raf=0,running=false,elapsed=0;
- paintNovelPoster(canvas,scene);
- function step(now){
-  if(!running)return;
-  elapsed=Math.min(10000,now-started);
-  const phase=Math.min(2,Math.floor(elapsed/3300));
-  caption.textContent=novelScenes[scene].caption[phase];
-  bar.style.width=(elapsed/100)+"%";
-  if(elapsed>=10000){running=false;visual.classList.remove("playing");button.textContent="↻ Repetir avance";return}
-  raf=requestAnimationFrame(step);
- }
- button.addEventListener("click",()=>{
-  if(running){running=false;cancelAnimationFrame(raf);visual.classList.remove("playing");button.textContent="▶ Continuar";return}
-  if(elapsed>=10000){elapsed=0;bar.style.width="0%";caption.textContent=novelScenes[scene].caption[0]}
-  started=performance.now()-elapsed;running=true;visual.classList.add("playing");button.textContent="Ⅱ Pausar";raf=requestAnimationFrame(step);
+document.querySelectorAll(".novel-real-video").forEach(video=>{
+ video.addEventListener("play",()=>{
+  document.querySelectorAll(".novel-real-video").forEach(other=>{if(other!==video)other.pause()});
  });
 });
 
