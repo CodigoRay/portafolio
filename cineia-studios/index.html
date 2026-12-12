@@ -258,25 +258,211 @@ footer{background:#fff;border-top:1px solid #e8e6e0}
 }
 @media(max-width:420px){.cards{grid-template-columns:1fr}.visual{height:215px}.work-showcase{grid-template-columns:1fr}.work-poster{height:215px}.hero-logo{font-size:59px}.hero h1{font-size:35px}}
 
+
+/* Skool-inspired discovery UI: compact app header, tabs, search, chips and clean cards */
+:root{--bg:#f7f7f5;--panel:#fff;--white:#202124;--muted:#707379;--line:#e4e5e7;--gold:#d6b35f;--gold2:#2a2c30;--sans:Roboto,Arial,sans-serif}
+body{background:#f7f7f5;color:#25272b}
+header{height:66px;background:#fff;border-bottom:1px solid #e5e6e8;box-shadow:none}
+.head{max-width:1380px;gap:20px}
+.global-search{height:38px;display:flex;align-items:center;gap:9px;flex:0 1 265px;padding:0 12px;border:1px solid #e2e3e5;border-radius:8px;background:#f7f7f7;color:#878a8f}
+.global-search>span{font-size:20px;line-height:1}
+.global-search input{width:100%;border:0;outline:0;background:transparent;color:#303238;font:400 11px Roboto,Arial,sans-serif}
+.global-search input::placeholder{color:#96999d}
+.nav{gap:0;margin-left:auto}
+.nav a{padding:24px 12px 21px;border-bottom:2px solid transparent;color:#64676c;font-size:11px;font-weight:600}
+.nav a:hover,.nav a:focus{color:#25272b;border-bottom-color:#d7b55f}
+.btn{border-radius:8px;min-height:40px;padding:11px 16px;font-size:10px;font-weight:700;letter-spacing:0;box-shadow:none}
+.gold{background:#f5d98f;border:1px solid #efd18a;color:#272727;box-shadow:0 1px 0 #e7c979}
+.gold:hover{background:#f0ce72}
+.outline{background:#fff;border:1px solid #dfe1e4;color:#393b40}
+.menu{border-radius:8px}
+.hero{min-height:0;height:auto;max-height:none;background:#f7f7f5;overflow:hidden}
+.hero:before{inset:0 0 0 48%;background:linear-gradient(90deg,#f7f7f5 0%,#f7f7f5c9 25%,#f7f7f500 80%),url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1500&q=85') center/cover;filter:none;opacity:.28}
+.hero:after{display:none}
+.hero-layout{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:48px;padding-top:75px;padding-bottom:74px;position:relative}
+.hero-content{padding:0;max-width:none;z-index:2}
+.hero-brandline{display:flex;align-items:flex-end;gap:16px;margin:22px 0 17px}
+.hero-logo{margin:0;font-size:57px;line-height:.95;letter-spacing:-.075em;color:#202124;text-shadow:none;font-weight:900}
+.hero-logo span{color:#bb8c27}
+.hero-studios{font-size:8px;letter-spacing:.42em;color:#74777b;margin:0 0 5px 0}
+.hero h1{font-size:clamp(35px,4.2vw,51px);font-weight:800;letter-spacing:-.055em;color:#202124;line-height:1.07;margin:0}
+.hero h1 em{font-style:normal;color:#8c6b24;font-weight:800}
+.hero-copy{font-size:13px;line-height:1.75;color:#686c71;max-width:515px;margin:16px 0 22px}
+.hero-actions{gap:9px}
+.hero-actions .btn{min-height:42px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:23px}
+.hero-tags span{font-size:9px;color:#62656a;background:#fff;border:1px solid #e5e6e8;border-radius:6px;padding:7px 10px}
+.hero-showreel{z-index:1;max-width:440px;width:100%;justify-self:end}
+.showreel-frame{aspect-ratio:1.22/1;position:relative;overflow:hidden;border-radius:12px;background:linear-gradient(0deg,#101114c9,#10111415 68%),url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1200&q=85') center/cover;box-shadow:0 8px 25px #25272b18;border:1px solid #ffffff}
+.showreel-chip{position:absolute;top:14px;left:14px;padding:7px 10px;border-radius:6px;background:#fff;color:#313338;font-size:8px;font-weight:700;letter-spacing:.08em}
+.showreel-chip i{display:inline-block;width:6px;height:6px;background:#8ebc7a;border-radius:50%;margin-right:6px}
+.showreel-copy{position:absolute;left:22px;right:22px;bottom:20px;color:#fff;display:grid;grid-template-columns:1fr 42px;align-items:end;gap:12px}
+.showreel-copy small{grid-column:1/-1;font-size:8px;letter-spacing:.15em;color:#f0dfb9}
+.showreel-copy b{font-size:clamp(18px,2vw,25px);line-height:1.15;letter-spacing:-.035em}
+.showreel-copy button{width:40px;height:40px;border:0;border-radius:50%;background:#f5d98f;color:#202124}
+.showreel-caption{display:flex;justify-content:space-between;margin-top:10px;color:#8b8e92;font-size:8px;letter-spacing:.1em}
+.strip{padding:16px 0;background:#fff;border-block:1px solid #e7e8ea}
+.strip-grid{gap:22px}
+.strip strong{font-size:13px;font-weight:800;letter-spacing:-.025em}
+.strip strong span{color:#8f6f2c}
+.strip p{font-size:10px;line-height:1.7;color:#777a7f}
+.price b{font:800 31px Roboto,Arial,sans-serif;color:#26282c;letter-spacing:-.04em}
+.price small{font-size:7px;color:#85888d;letter-spacing:.08em}
+.section{padding:68px 0}
+.heading{margin-bottom:24px}
+.heading h2,.voice-copy h2,.quote-intro h2,.about-copy h2,.faq-title h2{font-family:Roboto,Arial,sans-serif;color:#202124;font-weight:800;letter-spacing:-.055em}
+.heading h2{font-size:clamp(30px,3.5vw,40px);margin-top:12px}
+.heading>p{color:#73767b;font-size:12px;max-width:380px}
+.eyebrow,.gold-eye{font-size:9px;letter-spacing:.1em;font-weight:700;color:#888b90}
+.eyebrow:before{background:#d8b45f}
+.portfolio{background:#f7f7f5}
+.discovery-tools{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:25px 0 14px}
+.discovery-search{height:40px;display:flex;align-items:center;gap:10px;width:min(470px,100%);background:#fff;border:1px solid #e1e3e6;border-radius:8px;padding:0 12px;color:#777b80}
+.discovery-search>span{font-size:21px}
+.discovery-search input{min-width:0;flex:1;border:0;outline:0;background:transparent;color:#27292d;font:400 11px Roboto,Arial,sans-serif}
+.discovery-search input::placeholder{color:#a0a2a5}
+.discovery-search kbd{border:1px solid #e2e3e5;background:#f8f8f8;border-radius:4px;padding:2px 6px;color:#8a8c90;font:10px Roboto,Arial,sans-serif}
+.result-count{color:#898c90;font-size:9px}
+.filters{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:20px}
+.filter{border:1px solid #e1e3e6;background:#fff;color:#66696e;border-radius:7px;padding:8px 11px;font-size:9px;font-weight:600;letter-spacing:0}
+.filter:hover,.filter.active{background:#fae8b9;color:#2d2d2d;border-color:#f0d996}
+.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card,.work-card{background:#fff;border:1px solid #e4e5e7;border-radius:10px;box-shadow:0 1px 2px #1f293708;overflow:hidden}
+.card:hover,.work-card:hover{transform:translateY(-2px);box-shadow:0 5px 16px #20212412}
+.visual{height:205px}
+.visual:after{border:0}
+.tag,.work-badge{background:#ffffffed;color:#33363a;border:1px solid #ffffffc9;border-radius:5px;font-size:7px;font-weight:700;letter-spacing:.06em}
+.play,.work-play{width:43px;height:43px;border:0;background:#f5d98f;color:#242424;box-shadow:0 2px 7px #0002}
+.card-info{padding:13px 13px 3px}
+.card-info h3,.work-meta h3{font-size:13px;font-weight:700;color:#292b2f;letter-spacing:-.02em}
+.card-info p,.work-meta p{font-size:10px;color:#777a7f;line-height:1.55}
+.arrow{border:1px solid #e2e4e6;border-radius:7px;background:#fff;color:#4b4e52}
+.select-style{padding:11px 13px 13px;margin:0;color:#8d6d2a;font-size:9px;font-weight:700;letter-spacing:0}
+.work-heading{margin:26px 0 14px;padding-top:20px;border-top:1px solid #e4e5e7}
+.work-heading p{color:#73767b;font-size:11px}
+.work-showcase{grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.work-poster{height:200px}
+.work-meta{padding:12px 13px 14px}
+.work-meta h3{font-size:12px;margin-bottom:5px}
+.work-meta>span{color:#92712e;font-weight:700}
+.work-disclaimer{color:#85888c;font-size:8px}
+.note{color:#85888c}
+.voices{padding:68px 0;background:#fff;border-block:1px solid #e8e9eb}
+.voice-layout{gap:60px}
+.voice-copy h2,.quote-intro h2,.about-copy h2,.faq-title h2{font-size:clamp(32px,3.4vw,42px)}
+.voice-copy p{font-size:12px;color:#707379;line-height:1.75}
+.voice-list{border-color:#e8e9eb}
+.voice{border-color:#e8e9eb;padding:13px 0}
+.voice-name b{font-size:11px;color:#2a2c30;font-weight:700}
+.voice-name small{font-size:9px;color:#85888d}
+.pending{font-size:7px;color:#92742f}
+.services{background:#f7f7f5}
+.service-grid{border-color:#e4e5e7}
+.service{border-color:#e4e5e7;min-height:90px}
+.service:nth-child(odd){border-color:#e4e5e7}
+.service h3{font-size:13px;font-weight:700}
+.service p{font-size:10px;color:#777a7f}
+.manifesto{min-height:300px;background:linear-gradient(90deg,#202124d9,#202124a8),url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1700&q=85') center/cover}
+.manifesto-inner{padding:58px 0}
+.manifesto p:first-of-type{font-size:clamp(30px,4.2vw,48px)}
+.manifesto h2{font:700 19px Roboto,Arial,sans-serif;color:#f4dfb2}
+.manifesto .muted{font-size:11px;color:#eee}
+.process{background:#fff}
+.steps{gap:16px;margin-top:40px}
+.step{border-color:#e2e4e6}
+.step .num{font:800 20px Roboto,Arial,sans-serif;color:#9c792e;background:#fff}
+.step:after{background:#d3ae5c}
+.step h3{font-size:12px;font-weight:700}
+.step p{font-size:10px;color:#777a7f}
+.quote{padding:72px 0;background:#f7f7f5;border-top:1px solid #e6e7e9}
+.quote-layout{gap:42px}
+.quote-form{background:#fff;border:1px solid #e3e5e8;border-radius:11px;box-shadow:0 1px 3px #20212408;padding:26px}
+.price-box{background:#fff9ea;border:1px solid #ecdcae;border-radius:9px}
+.price-box b{font:800 40px Roboto,Arial,sans-serif}
+.form-top{border-color:#e7e8ea}
+.form-title b{font-weight:700}
+.choice{border:1px solid #e1e3e6;background:#fff;border-radius:7px;color:#62666b}
+.choice.active,.choice:hover{background:#fae8b9;border-color:#ead39b;color:#27292d}
+.field{border:1px solid #dfe1e5;background:#fafafa;border-radius:7px;color:#26282c}
+.selected{background:#f8f8f7;border:1px solid #e4e5e7;border-radius:8px}
+.estimate{background:#fff9ea;border:1px solid #ecddbb;border-radius:8px}
+.about{background:#fff;border-block:1px solid #e7e8ea;padding:72px 0}
+.about-art{border-radius:10px;border:1px solid #e3e5e7}
+.faq{background:#f7f7f5;padding:72px 0}
+details{border-color:#e3e5e7}
+summary{font-weight:600;color:#303237}
+details p{color:#73767b;font-size:10px}
+.final{min-height:310px}
+footer{background:#fff;border-top:1px solid #e5e6e8}
+.footer-main{padding:27px 0}
+.footer-bottom{border-color:#e9eaec}
+.modal,.video-modal{border-radius:11px;border:1px solid #e2e4e6}
+@media(max-width:1000px){
+ .global-search{flex-basis:210px}
+ .nav a{padding-inline:8px}
+ .hero-layout{gap:26px}
+}
+@media(max-width:740px){
+ header{height:62px}
+ .head{gap:10px}
+ .global-search{display:none}
+ .nav{background:#fff;top:62px;box-shadow:0 10px 22px #20212415}
+ .nav a{padding:9px 0;border-bottom:0}
+ .hero-layout{grid-template-columns:1fr;gap:23px;padding-top:55px;padding-bottom:48px}
+ .hero:before{inset:0;background:linear-gradient(90deg,#f7f7f5f2,#f7f7f5bf),url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=85') center/cover;opacity:.55}
+ .hero-brandline{margin:16px 0}
+ .hero-logo{font-size:52px}
+ .hero h1{font-size:36px}
+ .hero-copy{font-size:12px;margin:13px 0 18px}
+ .hero-showreel{justify-self:stretch;max-width:none}
+ .showreel-frame{aspect-ratio:1.65/1}
+ .strip-grid{gap:13px}
+ .section{padding:58px 0}
+ .heading h2{font-size:32px}
+ .discovery-tools{align-items:stretch;flex-direction:column;gap:8px}
+ .discovery-search{width:100%}
+ .result-count{align-self:flex-end}
+ .filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}
+ .filter{flex:none}
+ .cards,.work-showcase{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .visual,.work-poster{height:165px}
+ .card-info{padding:10px 9px 2px}
+ .card-info h3,.work-meta h3{font-size:11px}
+ .card-info p,.work-meta p{font-size:8px}
+ .select-style{padding:9px}
+ .work-meta{padding:10px}
+ .voices{padding:58px 0}
+ .quote-form{padding:18px 13px}
+ .about{padding:58px 0}
+ .faq{padding:58px 0}
+}
+@media(max-width:430px){
+ .cards,.work-showcase{grid-template-columns:1fr}
+ .visual,.work-poster{height:215px}
+ .hero-logo{font-size:47px}
+ .hero h1{font-size:33px}
+ .hero-actions{flex-wrap:wrap}
+}
+
 </style>
 </head>
 <body>
-<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#servicios">Servicios</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar proyecto ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
+<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#servicios">Servicios</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
-<section class="hero" id="inicio"><div class="wrap hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-logo">CINE<span>IA</span></div><div class="hero-studios">S T U D I O S</div><p class="hero-kicker">TU HISTORIA MERECE</p><h1>CONVERTIRSE <em>EN CINE.</em></h1><p class="hero-copy">Películas, series, animaciones y narrativas visuales creadas con inteligencia artificial y sensibilidad cinematográfica.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar portafolio ↗</button><button class="btn outline" onclick="go('cotizar')">Cuéntanos tu historia</button></div><div class="hero-note"><i class="dot"></i> PRODUCCIÓN AUDIOVISUAL · ALCANCE INTERNACIONAL</div></div><button class="scroll" onclick="go('portafolio')">SCROLL TO EXPLORE</button></section>
+<section class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div><h1>Ideas que se convierten<br><em>en historias visuales.</em></h1><p class="hero-copy">Películas, series, animaciones y producciones para marcas. Explora estilos, mira nuestras muestras y configura el proyecto que tienes en mente.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar trabajos <span>↗</span></button><button class="btn outline" onclick="go('cotizar')">Solicitar cotización</button></div><div class="hero-tags"><span>Animación 3D</span><span>2.5D</span><span>Anime</span><span>Cine realista</span><span>Publicidad</span></div></div><div class="hero-showreel"><div class="showreel-frame"><div class="showreel-chip"><i></i> CINEIA · SHOWREEL</div><div class="showreel-copy"><small>CREATIVIDAD + TECNOLOGÍA</small><b>Tu próximo<br>universo comienza aquí.</b><button onclick="go('portafolio')" aria-label="Explorar trabajos">▶</button></div></div><div class="showreel-caption"><span>PORTAFOLIO AUDIOVISUAL</span><span>01 — 06</span></div></div></div></section>
 <div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>HISTORIAS QUE DEJAN HUELLA.</span></strong><div class="strip-divider"></div><p>Combinamos tecnología, dirección creativa y narrativa audiovisual para transformar conceptos en experiencias que se ven y se sienten como cine.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
 <section class="section portfolio" id="portafolio"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">01 / UNIVERSOS VISUALES</div><h2>Explora nuestro <em>portafolio.</em></h2></div><p>Un mismo estudio. Infinitas formas de contar una historia. Elige el lenguaje visual que imaginas para tu proyecto.</p></div>
 <div class="work-heading"><div class="eyebrow gold-eye">MUESTRAS SELECCIONADAS</div><p>Una mirada breve a distintos lenguajes y formatos de producción.</p></div>
 <div class="work-showcase">
-  <article class="work-card"><button class="work-poster" data-preview="animacion-3d-narrativa" style="--poster:url('/media/animacion-3d-narrativa.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Relato 3D estilizado</h3><p>Personajes, escenarios y storytelling animado.</p></div><span>3D</span></div></article>
-  <article class="work-card"><button class="work-poster" data-preview="animacion-infantil" style="--poster:url('/media/animacion-infantil.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Animación infantil</h3><p>Personajes amigables y narración educativa.</p></div><span>ANIMACIÓN</span></div></article>
-  <article class="work-card"><button class="work-poster" data-preview="mundo-submarino" style="--poster:url('/media/mundo-submarino.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Mundo submarino</h3><p>Entornos 3D y escenas de exploración visual.</p></div><span>3D</span></div></article>
-  <article class="work-card"><button class="work-poster" data-preview="relato-cinematografico" style="--poster:url('/media/relato-cinematografico.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Relato cinematográfico</h3><p>Escenas narrativas con estética realista.</p></div><span>FILM</span></div></article>
-  <article class="work-card"><button class="work-poster" data-preview="flujo-produccion-ia" style="--poster:url('/media/flujo-produccion-ia.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Flujo de producción con IA</h3><p>Demostración de interfaz y herramientas de creación.</p></div><span>IA</span></div></article>
-  <article class="work-card"><button class="work-poster" data-preview="motion-publicitario" style="--poster:url('/media/motion-publicitario.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Motion graphics publicitario</h3><p>Animación de marca y comunicación de producto.</p></div><span>MOTION</span></div></article>
+  <article class="work-card" data-cat="3d"><button class="work-poster" data-preview="animacion-3d-narrativa" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/animacion-3d-narrativa.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Relato 3D estilizado</h3><p>Personajes, escenarios y storytelling animado.</p></div><span>3D</span></div></article>
+  <article class="work-card" data-cat="kids"><button class="work-poster" data-preview="animacion-infantil" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/animacion-infantil.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Animación infantil</h3><p>Personajes amigables y narración educativa.</p></div><span>ANIMACIÓN</span></div></article>
+  <article class="work-card" data-cat="3d"><button class="work-poster" data-preview="mundo-submarino" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/mundo-submarino.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Mundo submarino</h3><p>Entornos 3D y escenas de exploración visual.</p></div><span>3D</span></div></article>
+  <article class="work-card" data-cat="real"><button class="work-poster" data-preview="relato-cinematografico" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/relato-cinematografico.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Relato cinematográfico</h3><p>Escenas narrativas con estética realista.</p></div><span>FILM</span></div></article>
+  <article class="work-card" data-cat="motion"><button class="work-poster" data-preview="flujo-produccion-ia" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/flujo-produccion-ia.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Flujo de producción con IA</h3><p>Demostración de interfaz y herramientas de creación.</p></div><span>IA</span></div></article>
+  <article class="work-card" data-cat="motion"><button class="work-poster" data-preview="motion-publicitario" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/motion-publicitario.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Motion graphics publicitario</h3><p>Animación de marca y comunicación de producto.</p></div><span>MOTION</span></div></article>
 </div>
 <div class="work-disclaimer">Las muestras se presentan como referencias audiovisuales. Los nombres, marcas o interfaces que aparezcan dentro de los videos pertenecen a sus respectivos titulares y no implican una relación comercial o patrocinio.</div>
-<div class="filters" id="filters"><button class="filter active" data-filter="all">Todos los estilos · 09</button><button class="filter" data-filter="3d">Animación 3D</button><button class="filter" data-filter="25d">Animación 2.5D</button><button class="filter" data-filter="2d">Animación 2D</button><button class="filter" data-filter="anime">Anime</button><button class="filter" data-filter="real">Realismo</button><button class="filter" data-filter="lowpoly">Low Poly</button><button class="filter" data-filter="kids">Infantil</button><button class="filter" data-filter="motion">Motion</button><button class="filter" data-filter="fantasy">Fantasía / Sci-Fi</button></div>
+<div class="discovery-tools"><div class="discovery-search"><span>⌕</span><input id="portfolioSearch" type="search" placeholder="Busca una técnica, un estilo o una idea..." aria-label="Buscar en el portafolio"><kbd>⌕</kbd></div><span class="result-count" id="resultCount">15 muestras y estilos</span></div><div class="filters" id="filters"><button class="filter active" data-filter="all">Todos los estilos · 09</button><button class="filter" data-filter="3d">Animación 3D</button><button class="filter" data-filter="25d">Animación 2.5D</button><button class="filter" data-filter="2d">Animación 2D</button><button class="filter" data-filter="anime">Anime</button><button class="filter" data-filter="real">Realismo</button><button class="filter" data-filter="lowpoly">Low Poly</button><button class="filter" data-filter="kids">Infantil</button><button class="filter" data-filter="motion">Motion</button><button class="filter" data-filter="fantasy">Fantasía / Sci-Fi</button></div>
 <div class="cards" id="cards">
 <article class="card" data-cat="3d"><button class="visual" data-demo="3d" style="background-image:linear-gradient(0deg,#050505ce,transparent 80%),url('https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=1000&q=85')"><span class="tag">3D CINEMATOGRÁFICO</span><span class="play">▶</span><span class="visual-note">DEMO VISUAL · MUESTRA POR INCORPORAR</span></button><div class="card-info"><div><h3>Animación 3D</h3><p>Personajes, criaturas y escenarios con volumen y profundidad.</p></div><button class="arrow" data-choose="3d">↗</button></div><button class="select-style" data-choose="3d">Quiero este estilo →</button></article>
 <article class="card" data-cat="25d"><button class="visual" data-demo="25d" style="background-image:linear-gradient(0deg,#050505ce,transparent 80%),url('https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1000&q=85')"><span class="tag">2.5D · PARALLAX</span><span class="play">▶</span><span class="visual-note">DEMO VISUAL · MUESTRA POR INCORPORAR</span></button><div class="card-info"><div><h3>Animación 2.5D</h3><p>Ilustración con profundidad, cámara y narración visual.</p></div><button class="arrow" data-choose="25d">↗</button></div><button class="select-style" data-choose="25d">Quiero este estilo →</button></article>
@@ -350,6 +536,22 @@ footer{background:#fff;border-top:1px solid #e8e6e0}
 </div>
 <div class="modal-bg" id="modal"><div class="modal"><button class="close" id="close">×</button><div class="modal-art" id="modalArt"><small>DEMO VISUAL</small><h2 id="modalTitle">Animación 3D</h2><p>VIDEO DE MUESTRA EN PREPARACIÓN</p></div><div class="modal-body"><p id="modalText">Estamos preparando una muestra audiovisual original para esta categoría. Mientras tanto, puedes seleccionar este estilo y solicitar una cotización.</p><button class="btn gold" id="modalQuote">Cotizar este estilo ↗</button></div></div></div><div class="toast" id="toast"></div>
 <script>
+
+const MEDIA_BASE="/media/cineia_previews_10s/cineia-studios/media/";
+function applyPortfolioSearch(){
+ const q=(document.getElementById("portfolioSearch")?.value||document.getElementById("globalSearch")?.value||"").trim().toLowerCase();
+ let visible=0;
+ document.querySelectorAll(".card,.work-card").forEach(card=>{
+   const match=!q||card.innerText.toLowerCase().includes(q);
+   card.dataset.searchHidden=match?"0":"1";
+   const catHidden=card.dataset.filterHidden==="1";
+   card.style.display=match&&!catHidden?"":"none";
+   if(match&&!catHidden)visible++;
+ });
+ const count=document.getElementById("resultCount");
+ if(count)count.textContent=visible+" resultados";
+}
+
 const WA_NUMBER=""; // Configurar el WhatsApp oficial de CINEIA en formato internacional, solo dígitos.
 const styles={
  "3d":["Animación 3D","https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80","Personajes, criaturas y escenarios tridimensionales."],
@@ -367,7 +569,7 @@ function go(id){document.getElementById(id).scrollIntoView({behavior:"smooth"});
 function notify(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove("show"),4200)}
 document.getElementById("menu").onclick=()=>document.getElementById("nav").classList.toggle("open");
 document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>document.getElementById("nav").classList.remove("open")));
-document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".card").forEach(c=>c.style.display=b.dataset.filter==="all"||c.dataset.cat===b.dataset.filter?"":"none")});
+document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".card,.work-card").forEach(c=>{c.dataset.filterHidden=b.dataset.filter!=="all"&&c.dataset.cat!==b.dataset.filter?"1":"0"});applyPortfolioSearch()});
 function setStyle(id){const s=styles[id];document.getElementById("style").value=id;document.getElementById("styleName").textContent=s[0];document.getElementById("styleImg").src=s[1]}
 
 const workTitles={
@@ -387,14 +589,14 @@ function closeWorkPreview(){
 document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("click",()=>{
  const name=btn.dataset.preview;
  document.getElementById("videoTitle").textContent=workTitles[name]||"Muestra audiovisual";
- player.src="/media/"+name+".mp4";player.currentTime=0;
+ player.src=MEDIA_BASE+name+".mp4";player.currentTime=0;
  videoModal.classList.add("show");videoModal.setAttribute("aria-hidden","false");
  const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});
 }));
 document.getElementById("videoClose").onclick=closeWorkPreview;
 videoModal.addEventListener("click",e=>{if(e.target===videoModal)closeWorkPreview()});
-player.addEventListener("timeupdate",()=>{if(player.currentTime>=15){player.pause();player.currentTime=15}});
-player.addEventListener("error",()=>{closeWorkPreview();notify("El avance aún no está cargado en el hosting. Sube los archivos MP4 del paquete a cineia-studios/media para activar la reproducción.");});
+player.addEventListener("timeupdate",()=>{if(player.currentTime>=10){player.pause();player.currentTime=10}});
+player.addEventListener("error",()=>{closeWorkPreview();notify("No se pudo cargar este avance. Comprueba que el archivo MP4 esté publicado en /media/cineia_previews_10s/cineia-studios/media/.");});
 player.addEventListener("contextmenu",e=>e.preventDefault());
 document.getElementById("videoQuote").onclick=()=>{closeWorkPreview();go("cotizar")};
 
@@ -430,6 +632,17 @@ function quoteText(){const s=styles[document.getElementById("style").value];cons
 "El valor final requiere evaluación del equipo creativo."
 ].join("\n")}
 document.getElementById("quoteForm").addEventListener("submit",async e=>{e.preventDefault();if(!e.target.reportValidity())return;const message=quoteText();if(WA_NUMBER){window.open("https://wa.me/"+WA_NUMBER.replace(/\D/g,"")+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");notify("Tu solicitud está lista para enviar por WhatsApp.");return}try{await navigator.clipboard.writeText(message);notify("Solicitud copiada. El WhatsApp oficial de CINEIA aún debe configurarse para activar el envío directo.")}catch(err){notify("No se pudo copiar automáticamente. Revisa los datos e inténtalo nuevamente.")}});
+
+document.getElementById("portfolioSearch")?.addEventListener("input",()=>{
+ const g=document.getElementById("globalSearch");if(g)g.value=document.getElementById("portfolioSearch").value;
+ applyPortfolioSearch();
+});
+document.getElementById("globalSearch")?.addEventListener("input",()=>{
+ const p=document.getElementById("portfolioSearch");if(p)p.value=document.getElementById("globalSearch").value;
+ applyPortfolioSearch();
+ if(document.getElementById("globalSearch").value)go("portafolio");
+});
 document.getElementById("year").textContent=new Date().getFullYear();
+
 </script>
 </body></html>
