@@ -973,7 +973,7 @@ document.querySelectorAll("[data-novel-filter]").forEach(btn=>btn.addEventListen
  novelDemoCard.hidden=!mainAvailable;
  let count=0;
  document.querySelectorAll("[data-novel-teaser]").forEach(card=>{
-  const show=genre==="all"||card.dataset.novelGenre.split(/\\s+/).includes(genre);
+  const show=genre==="all"||card.dataset.novelGenre.split(/\s+/).includes(genre);
   card.hidden=!show;if(show)count++;
  });
  const any=mainAvailable||count>0;
