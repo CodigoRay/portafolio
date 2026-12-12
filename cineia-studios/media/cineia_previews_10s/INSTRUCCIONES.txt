@@ -1,0 +1,20 @@
+CINEIA STUDIOS — AVANCES DE PORTAFOLIO
+
+Contiene 6 videos de muestra recortados a 10 segundos cada uno, junto con sus miniaturas JPG.
+Todos mantienen audio original. Los videos son avances de baja resolución optimizados para visualización web.
+
+INSTALACIÓN EN GITHUB:
+1. Abre https://github.com/CodigoRay/portafolio/tree/main/cineia-studios
+2. Entra a la carpeta cineia-studios (la raíz del proyecto en ese repositorio) y crea una carpeta llamada media.
+3. Sube dentro de media los 12 archivos que están en cineia-studios/media de este ZIP (6 MP4 + 6 JPG).
+4. Vercel se desplegará automáticamente al detectar el commit en main.
+
+El HTML espera exactamente estas rutas:
+/media/animacion-3d-narrativa.mp4 y .jpg
+/media/animacion-infantil.mp4 y .jpg
+/media/mundo-submarino.mp4 y .jpg
+/media/relato-cinematografico.mp4 y .jpg
+/media/flujo-produccion-ia.mp4 y .jpg
+/media/motion-publicitario.mp4 y .jpg
+
+La limitación más fiable es que cada archivo servido ya está físicamente recortado a 10 segundos. Los controles de descarga se ocultan donde el navegador lo permite, pero ninguna web puede impedir grabaciones de pantalla o captura técnica del video.
