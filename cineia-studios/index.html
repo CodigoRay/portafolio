@@ -444,10 +444,109 @@ footer{background:#fff;border-top:1px solid #e5e6e8}
  .hero-actions{flex-wrap:wrap}
 }
 
+
+/* Readability and native select/dropdown fixes */
+:root,html,body,.quote-form{color-scheme:light}
+select,select.field,.quote-form select{
+ appearance:none!important;
+ -webkit-appearance:none!important;
+ background-color:#fff!important;
+ color:#24262a!important;
+ border:1px solid #dfe1e5!important;
+ border-radius:8px!important;
+ min-height:44px;
+ padding:11px 42px 11px 13px!important;
+ font-family:Roboto,Arial,sans-serif!important;
+ font-size:12px!important;
+ font-weight:500;
+ line-height:1.4;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235b6067' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E")!important;
+ background-repeat:no-repeat!important;
+ background-position:right 13px center!important;
+ background-size:15px!important;
+ box-shadow:0 1px 2px #20212408;
+}
+select:hover,select.field:hover{border-color:#c8b27d!important;background-color:#fff!important}
+select:focus,select.field:focus{
+ outline:3px solid #d9bd722e!important;
+ outline-offset:1px;
+ border-color:#c8a754!important;
+ background-color:#fff!important;
+ color:#202124!important;
+}
+select option,select optgroup{
+ background:#fff!important;
+ color:#25272b!important;
+ font-family:Roboto,Arial,sans-serif;
+ font-size:13px;
+}
+select option:checked{background:#f5e8c4!important;color:#202124!important}
+select option:disabled{color:#9a9da1!important}
+input.field,textarea.field{
+ background:#fff!important;
+ color:#24262a!important;
+ border:1px solid #dfe1e5!important;
+ border-radius:8px!important;
+ font-family:Roboto,Arial,sans-serif!important;
+ font-size:12px!important;
+}
+input.field::placeholder,textarea.field::placeholder{color:#92969c!important;opacity:1}
+input.field:focus,textarea.field:focus{
+ outline:3px solid #d9bd722e!important;
+ border-color:#c8a754!important;
+ color:#202124!important;
+}
+.quote-form label{color:#42464c!important;font-weight:600}
+.form-title b{color:#24262a!important}
+.form-top{color:#826426!important}
+.selected b{color:#25272b!important}
+.estimate p,.price-box p{color:#62666d!important}
+.privacy{color:#747981!important}
+.heading h2,.voice-copy h2,.quote-intro h2,.about-copy h2,.faq-title h2{color:#202124}
+.heading h2 em,.voice-copy h2 em,.quote-intro h2 em,.about-copy h2 em,.faq-title h2 em{color:#906c22}
+.service h3,.card-info h3,.work-meta h3{color:#24262a}
+.service p,.card-info p,.work-meta p{color:#656a71}
+.eyebrow,.gold-eye{color:#777d84}
+.nav a{color:#51565e}
+.nav a:hover,.nav a:focus{color:#202124}
+button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline-offset:3px}
+.field:disabled,select:disabled{opacity:.7;cursor:not-allowed}
+.art-expansion{padding:82px 0;background:#fff;border-block:1px solid #e5e7e9}
+.art-expansion-layout{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}
+.art-expansion-copy h2{font:800 clamp(34px,3.8vw,46px)/1.08 Roboto,Arial,sans-serif;letter-spacing:-.055em;color:#202124;margin:17px 0 16px}
+.art-expansion-copy h2 em{font-style:normal;color:#967123}
+.art-expansion-copy>p{max-width:480px;color:#656a71;font-size:13px;line-height:1.8;margin:0}
+.art-pill-list{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 24px}
+.art-pill-list span{background:#f6f6f4;border:1px solid #e5e5e2;border-radius:7px;padding:8px 11px;color:#5b6067;font-size:9px;font-weight:600}
+.art-expansion-cta{display:inline-flex!important;text-decoration:none;background:#f5d98f;color:#262626;border:1px solid #ecd18b;border-radius:8px;font-weight:800;min-height:46px;padding:13px 19px}
+.art-expansion-cta:hover{background:#f0ce72;color:#202124}
+.art-footnote{display:block;margin-top:12px;color:#858a91;font-size:9px;line-height:1.6}
+.art-expansion-visual{position:relative;min-height:330px;border-radius:14px;padding:20px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:12px;background:linear-gradient(135deg,#ece7db,#f6f4ef 47%,#e8e9eb);border:1px solid #e3e0d7;overflow:hidden}
+.art-expansion-visual:before{content:"";position:absolute;width:280px;height:280px;border-radius:50%;border:1px solid #c5a86a55;right:-90px;top:-90px}
+.art-tile{z-index:1;position:relative;min-height:128px;border-radius:9px;padding:17px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 4px 14px #20212410;overflow:hidden}
+.art-tile small{font-size:7px;letter-spacing:.15em;font-weight:800}
+.art-tile b{font:900 31px/1 Roboto,Arial,sans-serif;letter-spacing:-.06em}
+.art-tile span{font-size:8px;opacity:.8}
+.art-tile-one{background:#f8f8f7;color:#272a2f;border:1px solid #e1dfd8}
+.art-tile-two{background:#d8c8a5;color:#272a2f;transform:translateY(13px)}
+.art-tile-three{background:#31363e;color:#f7f5ef;grid-column:1/-1;min-height:105px;display:grid;grid-template-columns:1fr auto;align-items:end}
+.art-tile-three small{grid-column:1/-1}
+.art-tile-three b{font-size:28px}
+.art-tile-three span{align-self:end}
+.art-visual-caption{grid-column:1/-1;align-self:end;justify-self:end;color:#777b80;font-size:7px;letter-spacing:.16em}
+@media(max-width:740px){
+ .art-expansion{padding:60px 0}
+ .art-expansion-layout{grid-template-columns:1fr;gap:28px}
+ .art-expansion-copy h2{font-size:35px}
+ .art-expansion-visual{min-height:290px;padding:14px;gap:9px}
+ .art-tile{min-height:112px;padding:13px}
+ .art-tile b{font-size:26px}
+}
+
 </style>
 </head>
 <body>
-<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#servicios">Servicios</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
+<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
 <section class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div><h1>Ideas que se convierten<br><em>en historias visuales.</em></h1><p class="hero-copy">Películas, series, animaciones y producciones para marcas. Explora estilos, mira nuestras muestras y configura el proyecto que tienes en mente.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar trabajos <span>↗</span></button><button class="btn outline" onclick="go('cotizar')">Solicitar cotización</button></div><div class="hero-tags"><span>Animación 3D</span><span>2.5D</span><span>Anime</span><span>Cine realista</span><span>Publicidad</span></div></div><div class="hero-showreel"><div class="showreel-frame"><div class="showreel-chip"><i></i> CINEIA · SHOWREEL</div><div class="showreel-copy"><small>CREATIVIDAD + TECNOLOGÍA</small><b>Tu próximo<br>universo comienza aquí.</b><button onclick="go('portafolio')" aria-label="Explorar trabajos">▶</button></div></div><div class="showreel-caption"><span>PORTAFOLIO AUDIOVISUAL</span><span>01 — 06</span></div></div></div></section>
 <div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>HISTORIAS QUE DEJAN HUELLA.</span></strong><div class="strip-divider"></div><p>Combinamos tecnología, dirección creativa y narrativa audiovisual para transformar conceptos en experiencias que se ven y se sienten como cine.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
@@ -492,6 +591,26 @@ footer{background:#fff;border-top:1px solid #e5e6e8}
 <div class="service"><span>07</span><div><h3>Guiones & adaptaciones</h3><p>Desarrollo de historias originales o adaptación del material del cliente.</p></div><b>↗</b></div>
 <div class="service"><span>08</span><div><h3>Publicidad para marcas</h3><p>Videos de producto, campañas, explicadores y piezas corporativas.</p></div><b>↗</b></div>
 </div></div></section>
+
+<section class="art-expansion" id="arte-diseno">
+ <div class="wrap art-expansion-layout">
+  <div class="art-expansion-copy">
+   <div class="eyebrow">08 / EXPANSIÓN CREATIVA</div>
+   <h2>¿Tu idea no necesita video?<br><em>Conviértela en diseño.</em></h2>
+   <p>También puedes explorar una línea creativa para proyectos visuales estáticos: arte, fotografía y diseño. Cada idea merece el formato adecuado.</p>
+   <div class="art-pill-list"><span>Arte visual</span><span>Diseño gráfico</span><span>Fotografía y piezas estáticas</span></div>
+   <a class="btn art-expansion-cta" href="https://anyellinadorado.art/" target="_blank" rel="noopener noreferrer">Cotiza tu diseño <span>↗</span></a>
+   <small class="art-footnote">El botón abre el portafolio especializado de Anyellina Dorado en una pestaña nueva.</small>
+  </div>
+  <div class="art-expansion-visual" aria-label="Servicios de arte y diseño">
+   <div class="art-tile art-tile-one"><small>CREATIVIDAD VISUAL</small><b>ARTE</b><span>Ideas con identidad propia</span></div>
+   <div class="art-tile art-tile-two"><small>COMUNICACIÓN</small><b>DISEÑO</b><span>Conceptos hechos imagen</span></div>
+   <div class="art-tile art-tile-three"><small>EXPRESIÓN</small><b>FOTO</b><span>Detalles que cuentan</span></div>
+   <div class="art-visual-caption">UNA IDEA · MUCHAS FORMAS DE CREAR</div>
+  </div>
+ </div>
+</section>
+
 <section class="manifesto"><div class="wrap manifesto-inner"><div class="eyebrow">CINEIA STUDIOS · CREACIÓN SIN FRONTERAS</div><p>NO SE TRATA SOLO DE<br><em>CREAR IMÁGENES.</em></p><h2>Se trata de hacer sentir algo.</h2><hr><p class="muted">Una idea, una historia, un universo. Le damos forma a través de dirección creativa, inteligencia artificial y producción audiovisual.</p></div></section>
 <section class="section process" id="proceso"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">04 / DEL CONCEPTO A LA PANTALLA</div><h2>Así hacemos <em>que suceda.</em></h2></div><p>Un proceso claro para que sepas qué ocurre con tu proyecto en cada etapa.</p></div><div class="steps">
 <div class="step"><span class="num">01</span><h3>Nos cuentas tu idea</h3><p>Escuchamos tu concepto, referencias, objetivos y público.</p></div><div class="step"><span class="num">02</span><h3>Damos forma al guion</h3><p>Definimos estructura, tono, personajes y lenguaje visual.</p></div><div class="step"><span class="num">03</span><h3>Producimos con IA</h3><p>Construimos escenas, animación, voces y recursos visuales.</p></div><div class="step"><span class="num">04</span><h3>Editamos y afinamos</h3><p>Revisamos ritmo, continuidad, sonido y detalles acordados.</p></div><div class="step"><span class="num">05</span><h3>Entregamos tu pieza</h3><p>Recibes el material final en el formato definido para tu proyecto.</p></div>
