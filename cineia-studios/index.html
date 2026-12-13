@@ -2,7 +2,9 @@
 <html lang="es">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f7f5">
+<meta name="theme-color" content="#f7f6fa">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
 <title>CINEIA STUDIOS — Tu historia merece convertirse en cine</title>
 <meta name="description" content="Producción audiovisual con inteligencia artificial. Películas, series, animación, trailers y contenido para marcas.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -796,10 +798,78 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .voice-name small{font-size:8px}
  .voice-demo-button{font-size:6px}
 }
+
+/* CINEIA Story Lab — playful interactive idea generator */
+.story-lab{padding:88px 0;background:linear-gradient(180deg,#f8f7fb 0%,#f3f0fa 100%);border-block:1px solid #e9e4f2}
+.story-lab-heading{display:flex;justify-content:space-between;align-items:center;gap:28px;margin-bottom:27px}
+.story-lab-heading .eyebrow{color:#8b6bd1}
+.story-lab-heading h2{font:800 clamp(30px,4.1vw,48px)/1.08 Roboto,Arial,sans-serif;letter-spacing:-.05em;color:#292a31;margin:15px 0 12px}
+.story-lab-heading h2 em{font-style:normal;color:#8b6bd1}
+.story-lab-heading p{max-width:620px;color:#737781;font-size:12px;line-height:1.8;margin:0}
+.story-lab-stamp{width:104px;height:104px;flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;border:1px solid #ded3f2;border-radius:24px;background:linear-gradient(145deg,#fff,#eee7fb);color:#7d5bc4;box-shadow:0 12px 28px #7658b51a;transform:rotate(5deg)}
+.story-lab-stamp>span{font-size:20px}.story-lab-stamp b{font-size:12px;line-height:1.02;text-align:center;letter-spacing:.1em}.story-lab-stamp small{font-size:5px;font-weight:900;letter-spacing:.12em}
+.story-lab-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px}
+.story-lab-controls,.story-lab-result{min-width:0;background:#fff;border:1px solid #e6e3ec;border-radius:14px;box-shadow:0 7px 24px #33303b0a}
+.story-lab-controls{padding:23px;display:flex;flex-direction:column;align-items:flex-start}
+.story-lab-step{display:flex;align-items:center;gap:11px;margin-bottom:19px}
+.story-lab-step>span{width:30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#f0eafb;color:#8665c8;font-size:10px;font-weight:900}
+.story-lab-step>div{display:flex;flex-direction:column;gap:4px}
+.story-lab-step b{font-size:12px;color:#2f3037}
+.story-lab-step small{font-size:9px;color:#8a8e96}
+.story-lab-genres{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:20px}
+.story-genre{padding:9px 11px;border:1px solid #e4e1e9;border-radius:7px;background:#fff;color:#686d76;font-size:9px;font-weight:700;transition:.18s}
+.story-genre:hover{border-color:#c8b8e9;color:#7959ba}
+.story-genre.active{border-color:#8a68d1;background:#f2edfb;color:#7554bc;box-shadow:0 0 0 2px #8a68d11a}
+.story-generate{width:100%;min-height:47px;border:0;border-radius:8px;background:linear-gradient(110deg,#7856c5,#a282e2);color:white;font-size:10px;font-weight:900;letter-spacing:.04em;box-shadow:0 5px 14px #8161ca30;transition:transform .18s,box-shadow .18s}
+.story-generate:hover{transform:translateY(-2px);box-shadow:0 8px 18px #8161ca40}
+.story-generate span{font-size:14px;margin-right:7px}
+.story-lab-hint{margin-top:12px;color:#92959d;font-size:8px;line-height:1.5}
+.story-lab-result{padding:23px;display:flex;flex-direction:column;min-height:290px;background:radial-gradient(circle at 100% 0%,#f2edfc,transparent 42%),#fff}
+.story-result-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:13px;border-bottom:1px solid #eeebf2;color:#9275c9;font-size:7px;font-weight:900;letter-spacing:.13em}
+.story-result-number{color:#a3a1a9;font-size:6px}
+.story-result-placeholder{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:28px 14px}
+.story-placeholder-icon{width:55px;height:55px;display:grid;place-items:center;border-radius:17px;background:#f2edfb;color:#8868cc;font-size:27px;margin-bottom:14px}
+.story-result-placeholder b{font-size:15px;color:#34343d}
+.story-result-placeholder p{max-width:330px;margin:8px 0 0;font-size:10px;line-height:1.7;color:#858991}
+.story-result-content{padding:23px 1px 2px;animation:storyReveal .35s ease both}
+.story-result-content[hidden]{display:none}
+@keyframes storyReveal{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+.story-result-genre{display:inline-flex;padding:6px 9px;border-radius:5px;background:#f2edfb;color:#7a5abe;font-size:7px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.story-result-content h3{margin:12px 0 9px;font:800 clamp(22px,2.5vw,29px)/1.12 Roboto,Arial,sans-serif;letter-spacing:-.045em;color:#282a31}
+.story-result-synopsis{font-size:11px;line-height:1.8;color:#656b75;margin:0}
+.story-result-twist{margin-top:17px;padding:13px 15px;border-left:3px solid #a88cdd;border-radius:0 8px 8px 0;background:#f7f4fc}
+.story-result-twist span{font-size:7px;font-weight:900;letter-spacing:.13em;color:#8969c8}
+.story-result-twist p{font-size:10px;line-height:1.65;color:#5e5d68;margin:6px 0 0}
+.story-result-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:19px;flex-wrap:wrap}
+.story-again{border:1px solid #ded8eb;border-radius:7px;padding:11px 13px;background:#fff;color:#7354b5;font-size:9px;font-weight:800}
+.story-to-quote{border:0;border-radius:7px;padding:12px 14px;background:#292634;color:#fff;font-size:9px;font-weight:800}
+.story-again:hover{background:#f4effb}.story-to-quote:hover{background:#7655bd}
+.story-lab-footnote{margin:13px 0 0;color:#8e9098;font-size:8px;line-height:1.6}
+@media(max-width:740px){
+ .story-lab{padding:60px 0}
+ .story-lab-heading{align-items:flex-start}
+ .story-lab-heading h2{font-size:32px}
+ .story-lab-stamp{width:73px;height:73px;border-radius:17px}
+ .story-lab-stamp>span{font-size:14px}.story-lab-stamp b{font-size:9px}.story-lab-stamp small{font-size:4px}
+ .story-lab-panel{grid-template-columns:1fr}
+ .story-lab-controls{padding:18px}
+ .story-lab-result{min-height:260px;padding:18px}
+}
+@media(max-width:430px){
+ .story-lab-heading{gap:10px}
+ .story-lab-heading h2{font-size:27px}
+ .story-lab-heading p{font-size:10px}
+ .story-lab-stamp{width:61px;height:61px}
+ .story-lab-stamp small{display:none}
+ .story-lab-controls{padding:15px}
+ .story-genre{padding:8px 9px;font-size:8px}
+ .story-result-actions{flex-direction:column;align-items:stretch}
+ .story-again,.story-to-quote{width:100%}
+}
 </style>
 </head>
 <body>
-<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#novelas-ia">Novelas IA</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
+<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#novelas-ia">Novelas IA</a><a href="#laboratorio">Juega</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
 <section class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div><h1>Ideas que se convierten<br><em>en historias visuales.</em></h1><p class="hero-copy">Películas, series, animaciones y producciones para marcas. Explora estilos, mira nuestras muestras y configura el proyecto que tienes en mente.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar trabajos <span>↗</span></button><button class="btn outline" onclick="go('cotizar')">Solicitar cotización</button></div><div class="hero-tags"><span>Animación 3D</span><span>2.5D</span><span>Anime</span><span>Cine realista</span><span>Publicidad</span></div></div><div class="hero-showreel"><div class="showreel-frame"><div class="showreel-chip"><i></i> CINEIA · SHOWREEL</div><div class="showreel-copy"><small>CREATIVIDAD + TECNOLOGÍA</small><b>Tu próximo<br>universo comienza aquí.</b><button onclick="go('portafolio')" aria-label="Explorar trabajos">▶</button></div></div><div class="showreel-caption"><span>PORTAFOLIO AUDIOVISUAL</span><span>01 — 06</span></div></div></div></section>
 <div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>HISTORIAS QUE DEJAN HUELLA.</span></strong><div class="strip-divider"></div><p>Combinamos tecnología, dirección creativa y narrativa audiovisual para transformar conceptos en experiencias que se ven y se sienten como cine.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
@@ -938,6 +1008,54 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <button class="btn novel-primary" id="novelModalQuote">Cotizar una novela IA ↗</button>
  </div>
 </div>
+
+<section class="story-lab" id="laboratorio">
+ <div class="wrap">
+  <div class="story-lab-heading">
+   <div>
+    <div class="eyebrow">PAUSA CREATIVA · EXPERIENCIA INTERACTIVA</div>
+    <h2>Juega con una idea.<br><em>Encuentra tu próxima historia.</em></h2>
+    <p>Elige un género o deja que la máquina te sorprenda. CINEIA combinará personajes, secretos y giros para inventar una premisa original.</p>
+   </div>
+   <div class="story-lab-stamp"><span>✦</span><b>STORY<br>LAB</b><small>POWERED BY CINEIA</small></div>
+  </div>
+  <div class="story-lab-panel">
+   <div class="story-lab-controls">
+    <div class="story-lab-step"><span>01</span><div><b>¿Qué tipo de historia te gustaría?</b><small>Elige un universo narrativo</small></div></div>
+    <div class="story-lab-genres" role="group" aria-label="Género de historia">
+     <button class="story-genre active" type="button" data-story-genre="all" aria-pressed="true">✦ Sorpréndeme</button>
+     <button class="story-genre" type="button" data-story-genre="Romance" aria-pressed="false">♡ Romance</button>
+     <button class="story-genre" type="button" data-story-genre="Suspenso" aria-pressed="false">◉ Suspenso</button>
+     <button class="story-genre" type="button" data-story-genre="Fantasía" aria-pressed="false">✧ Fantasía</button>
+     <button class="story-genre" type="button" data-story-genre="Ciencia ficción" aria-pressed="false">⌁ Ciencia ficción</button>
+     <button class="story-genre" type="button" data-story-genre="Drama" aria-pressed="false">◇ Drama</button>
+     <button class="story-genre" type="button" data-story-genre="Acción" aria-pressed="false">⚡ Acción</button>
+    </div>
+    <button class="story-generate" type="button" id="storyGenerate"><span>✦</span> Crear mi historia</button>
+    <small class="story-lab-hint">Cada clic crea una combinación diferente. Puedes volver a intentarlo tantas veces como quieras.</small>
+   </div>
+   <div class="story-lab-result" id="storyResult" aria-live="polite" aria-atomic="true">
+    <div class="story-result-top"><span>02 / TU PREMISA ORIGINAL</span><span class="story-result-number">CINEIA STORY LAB</span></div>
+    <div class="story-result-placeholder" id="storyPlaceholder">
+     <div class="story-placeholder-icon">✧</div>
+     <b>Tu próxima historia está esperando.</b>
+     <p>Selecciona un género y pulsa «Crear mi historia» para descubrir una nueva idea cinematográfica.</p>
+    </div>
+    <div class="story-result-content" id="storyContent" hidden>
+     <span class="story-result-genre" id="storyResultGenre"></span>
+     <h3 id="storyResultTitle"></h3>
+     <p class="story-result-synopsis" id="storyResultSynopsis"></p>
+     <div class="story-result-twist"><span>EL GIRO INESPERADO</span><p id="storyResultTwist"></p></div>
+     <div class="story-result-actions">
+      <button class="story-again" type="button" id="storyAgain">↻ Otra historia</button>
+      <button class="story-to-quote" type="button" id="storyToQuote">Quiero producir esta idea ↗</button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <p class="story-lab-footnote">Las historias generadas son ideas creativas de demostración. Puedes usarlas como punto de partida para desarrollar un proyecto con CINEIA.</p>
+ </div>
+</section>
 
 <section class="voices" id="voces"><div class="wrap voice-layout"><div class="voice-copy"><div class="eyebrow gold-eye">02 / DISEÑO SONORO</div><h2>Una historia también se <em>escucha.</em></h2><p>La voz correcta transforma una escena. Elige la intención narrativa que mejor acompaña tu proyecto.</p><button class="btn outline" onclick="setVoice('Quiero escuchar opciones')">Elegir narración ↗</button></div><div class="voice-list">
 <div class="voice-demo-panel"><div><b>MUESTRAS DE VOZ</b><small>Escucha ejemplos con las voces disponibles en tu navegador o dispositivo.</small></div><label class="voice-demo-selector">Voz disponible<select id="voiceDemoSelect" aria-label="Seleccionar voz de demostración"><option value="">Cargando voces…</option></select></label><p id="voiceDemoNote" aria-live="polite">Las muestras se generan al reproducirlas. No son locuciones finales.</p></div>
@@ -1301,6 +1419,63 @@ document.getElementById("globalSearch")?.addEventListener("input",()=>{
  applyPortfolioSearch();
  if(document.getElementById("globalSearch").value)go("portafolio");
 });
+
+const storyIdeas=[
+ {genre:"Romance",title:"El mapa de las cartas perdidas",synopsis:"Una restauradora encuentra cartas escondidas dentro de libros devueltos a una pequeña biblioteca. Cada carta describe un encuentro que todavía no ha ocurrido.",twist:"Todas están firmadas por la misma persona… alguien que trabaja a su lado."},
+ {genre:"Romance",title:"Un verano para dos desconocidos",synopsis:"Dos personas reservan por error la misma cabaña frente al mar. Deciden compartirla durante una semana mientras esperan resolver el malentendido.",twist:"La casa guarda fotografías de ambos cuando eran niños, aunque nunca se habían conocido."},
+ {genre:"Romance",title:"La canción del último baile",synopsis:"Una pianista recibe cada viernes una partitura anónima que parece contar la historia de un amor que nunca se atrevió a vivir.",twist:"La melodía cambia cada vez que ella toma una decisión importante."},
+ {genre:"Suspenso",title:"El piso que no aparece",synopsis:"Un ascensor antiguo comienza a detenerse en un piso que no figura en los planos del edificio. Allí, todo parece detenido en otra época.",twist:"En una de las habitaciones hay una fotografía reciente del protagonista entrando al ascensor."},
+ {genre:"Suspenso",title:"La voz detrás de la pared",synopsis:"Durante la reforma de una casa, una arquitecta escucha cada noche a alguien narrar lo que ocurrirá al día siguiente.",twist:"Una noche la voz deja de predecir el futuro y empieza a pedir ayuda."},
+ {genre:"Suspenso",title:"La última transmisión",synopsis:"Un técnico de radio capta una emisión que solo aparece durante unos segundos a medianoche. La señal describe sucesos que aún no han ocurrido.",twist:"La próxima transmisión contiene su propia voz y una fecha de hace veinte años."},
+ {genre:"Fantasía",title:"El jardín de los nombres",synopsis:"Una joven hereda un jardín donde cada flor lleva el nombre de una persona olvidada. Cuando una flor se abre, alguien recupera un recuerdo perdido.",twist:"La última semilla lleva el nombre de la propia jardinera, escrito con una letra que no reconoce."},
+ {genre:"Fantasía",title:"El relojero de las nubes",synopsis:"En una ciudad suspendida sobre el cielo, un aprendiz descubre que los relojes no miden el tiempo: mantienen las islas en el aire.",twist:"El reloj más antiguo se detiene justo cuando el aprendiz entra en el taller."},
+ {genre:"Fantasía",title:"La biblioteca de medianoche",synopsis:"Una biblioteca aparece durante una hora cada noche. Sus libros contienen versiones alternativas de la vida de quienes cruzan la puerta.",twist:"En el último estante hay un libro que todavía se está escribiendo."},
+ {genre:"Ciencia ficción",title:"Los recuerdos de mañana",synopsis:"Una científica prueba un dispositivo capaz de recuperar recuerdos del futuro. Al principio solo ve detalles insignificantes, hasta que aparece una ciudad desconocida.",twist:"El dispositivo no está recibiendo recuerdos: alguien se los está enviando."},
+ {genre:"Ciencia ficción",title:"La ciudad en pausa",synopsis:"Una madrugada, todos los habitantes de una metrópolis quedan inmóviles excepto una repartidora y un niño que no se conocen.",twist:"Cada vez que intentan cambiar el destino de alguien, una nueva calle desaparece del mapa."},
+ {genre:"Ciencia ficción",title:"Señal de origen",synopsis:"Una estación espacial recibe un mensaje con instrucciones para construir una máquina idéntica a la que la tripulación está intentando reparar.",twist:"El mensaje lleva la firma digital de la propia tripulación, fechado treinta años después."},
+ {genre:"Drama",title:"La casa de las ventanas azules",synopsis:"Tres hermanos vuelven a la casa familiar para venderla y descubren grabaciones que su padre dejó para cada uno, con una versión distinta de su infancia.",twist:"Las grabaciones solo tienen sentido cuando las escuchan juntos."},
+ {genre:"Drama",title:"El nombre en la fotografía",synopsis:"Una periodista encuentra una fotografía antigua en la que aparece una mujer que ha vivido toda su vida con otra identidad.",twist:"La mujer no está huyendo de su pasado: lleva décadas protegiendo a alguien."},
+ {genre:"Drama",title:"Los domingos de abril",synopsis:"Un chef vuelve a su barrio para cerrar el restaurante de su madre y termina reuniendo a vecinos que habían dejado de hablarse.",twist:"La última receta está escrita para una persona que nadie recuerda."},
+ {genre:"Acción",title:"Código de medianoche",synopsis:"Una mensajera recibe un paquete que varios grupos intentan recuperar. Solo sabe que debe entregarlo antes de que la ciudad se quede sin energía.",twist:"El paquete contiene un mensaje grabado por ella misma, pero de una misión que aún no ha vivido."},
+ {genre:"Acción",title:"La ruta imposible",synopsis:"Un piloto retirado acepta transportar una pieza tecnológica a través de una región donde todos los sistemas de navegación fallan.",twist:"La ruta más segura aparece dibujada en un mapa que lleva años guardado en su casa."},
+ {genre:"Acción",title:"El último relevo",synopsis:"Un equipo de especialistas debe recuperar una cápsula de datos antes de que un fenómeno natural cierre para siempre el acceso a una estación remota.",twist:"La cápsula no contiene información: contiene una grabación que revela quién organizó la misión."}
+];
+let selectedStoryGenre="all",lastStoryIndex=-1,currentStory=null;
+const storyGenerateButton=document.getElementById("storyGenerate");
+function generateStory(){
+ const pool=selectedStoryGenre==="all"?storyIdeas:storyIdeas.filter(item=>item.genre===selectedStoryGenre);
+ if(!pool.length)return;
+ let picked=0;
+ if(pool.length===1)picked=0;
+ else{
+  do{picked=Math.floor(Math.random()*pool.length)}while(pool[picked]===currentStory);
+ }
+ currentStory=pool[picked];
+ document.getElementById("storyPlaceholder").hidden=true;
+ document.getElementById("storyContent").hidden=false;
+ document.getElementById("storyResultGenre").textContent=currentStory.genre+" · IDEA ORIGINAL";
+ document.getElementById("storyResultTitle").textContent=currentStory.title;
+ document.getElementById("storyResultSynopsis").textContent=currentStory.synopsis;
+ document.getElementById("storyResultTwist").textContent=currentStory.twist;
+ storyGenerateButton.innerHTML="<span>✦</span> Generar otra historia";
+}
+document.querySelectorAll("[data-story-genre]").forEach(button=>button.addEventListener("click",()=>{
+ selectedStoryGenre=button.dataset.storyGenre;
+ document.querySelectorAll("[data-story-genre]").forEach(item=>{
+  const active=item===button;item.classList.toggle("active",active);item.setAttribute("aria-pressed",active?"true":"false");
+ });
+}));
+storyGenerateButton.addEventListener("click",generateStory);
+document.getElementById("storyAgain").addEventListener("click",generateStory);
+document.getElementById("storyToQuote").addEventListener("click",()=>{
+ if(!currentStory)return;
+ const novelChoice=[...document.querySelectorAll("#productionChoices .choice")].find(button=>button.textContent.trim().toLowerCase()==="novela");
+ if(novelChoice)novelChoice.click();
+ const description=document.getElementById("description");
+ description.value="Idea creada en CINEIA Story Lab: "+currentStory.title+"\n\n"+currentStory.synopsis+"\n\nGiro inesperado: "+currentStory.twist+"\n\nQuiero desarrollar esta idea con CINEIA STUDIOS.";
+ go("cotizar");
+});
+
 document.getElementById("year").textContent=new Date().getFullYear();
 
 </script>
