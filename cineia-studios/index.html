@@ -699,7 +699,12 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 .novel-teaser{overflow:hidden;border:1px solid #e3e5e9;border-radius:11px;background:#fff;box-shadow:0 3px 12px #20212408;min-width:0}
 .novel-teaser-visual{position:relative;aspect-ratio:16/9;overflow:hidden;background:#111827}
 .novel-teaser-visual{position:relative;aspect-ratio:9/16;max-height:420px;overflow:hidden;background:#080a10;display:flex;align-items:center;justify-content:center}
-.novel-real-video{display:block;width:100%;height:100%;object-fit:contain;background:#080a10}
+.novel-real-poster{position:relative;display:flex;width:100%;height:100%;align-items:center;justify-content:center;flex-direction:column;gap:10px;border:0;cursor:pointer;color:#fff;background-image:linear-gradient(0deg,#080b19b8,#080b1908 72%),var(--novel-poster);background-size:cover;background-position:center;transition:background-size .3s,filter .3s}
+.novel-real-poster:hover{filter:saturate(1.08) brightness(1.08)}
+.novel-real-poster:focus-visible{outline:3px solid #a98ae8;outline-offset:-4px}
+.novel-real-poster-play{width:54px;height:54px;display:grid;place-items:center;padding-left:4px;border:1px solid #ffffffb8;border-radius:50%;background:#17142b8c;box-shadow:0 5px 24px #0006;font-size:20px;backdrop-filter:blur(5px);transition:transform .2s,background .2s}
+.novel-real-poster:hover .novel-real-poster-play{transform:scale(1.1);background:#8060c4e8}
+.novel-real-poster-label{font-size:8px;font-weight:900;letter-spacing:.17em;text-shadow:0 2px 8px #000}
 .novel-teaser-duration{z-index:2;pointer-events:none}
 .novel-teaser-controls{min-height:20px}
 .novel-teaser-controls>span{font-size:8px}
@@ -874,20 +879,20 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <div class="novel-teaser-heading"><div><div class="eyebrow">AVANCES DE PRUEBA · 10 SEGUNDOS</div><h3>Pequeñas historias. <em>Grandes universos.</em></h3><p>Cuatro conceptos originales en formato de microavance animado. Pulsa reproducir para ver cada muestra completa.</p></div><span class="novel-teaser-count">4<small>DEMO CLIPS</small></span></div>
   <div class="novel-teaser-grid" id="novelTeaserGrid">
    <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-01.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 1"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-01.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 01</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 01</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-01" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-01.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 01"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 01</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
    </article>
    <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-02.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 2"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-02.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 02</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 02</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-02" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-02.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 02"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 02</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
    </article>
    <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-03.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 3"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-03.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 03</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 03</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-03" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-03.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 03"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 03</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
    </article>
    <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><video class="novel-real-video" controls playsinline preload="metadata" poster="/media/cineia_previews_10s/cineia-studios/media/novela-04.jpg" controlslist="nodownload" disablepictureinpicture aria-label="Video de novela IA muestra 4"><source src="/media/cineia_previews_10s/cineia-studios/media/novela-04.mp4" type="video/mp4">Tu navegador no puede reproducir este video.</video><span class="novel-teaser-duration">VIDEO 04</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 04</h4><p>Fragmento audiovisual de muestra. Reproduce para ver la escena con su audio original.</p><div class="novel-teaser-controls"><span>Video vertical · Con audio</span></div></div>
+    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-04" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-04.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 04"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
+    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 04</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
    </article>
   </div>
   <div class="novel-bottom-note"><span>✦</span> Una novela puede combinar varios géneros. Selecciona el universo que imaginas y cotiza tu proyecto.</div>
@@ -1125,8 +1130,33 @@ const workInfo={
   description:"Una pieza breve de comunicación visual centrada en animación gráfica y presentación de producto o marca.",
   detail:"La muestra permite ver cómo el movimiento, la composición y los recursos gráficos ayudan a comunicar un mensaje comercial.",
   tags:["Motion graphics","Marca","Publicidad"]
+ },
+ "novela-01":{
+  title:"Novela IA · Muestra 01",category:"NOVELAS IA · DRAMA",
+  description:"Un fragmento vertical de una producción narrativa creada con inteligencia artificial, presentado con su audio original.",
+  detail:"Esta muestra permite apreciar la integración de personajes, ambientación, narración visual y sonido en una escena breve. La idea puede desarrollarse como novela, miniserie o serie.",
+  tags:["Novela IA","Drama","Video vertical"]
+ },
+ "novela-02":{
+  title:"Novela IA · Muestra 02",category:"NOVELAS IA · DRAMA",
+  description:"Un segundo fragmento audiovisual para explorar el lenguaje visual y narrativo de las producciones de CINEIA.",
+  detail:"El preview conserva el audio del video y presenta un fragmento breve de la historia. Cada producción puede ampliarse con continuidad de personajes, guion y episodios.",
+  tags:["Novela IA","Narrativa","Audio original"]
+ },
+ "novela-03":{
+  title:"Novela IA · Muestra 03",category:"NOVELAS IA · DRAMA",
+  description:"Una muestra de narrativa audiovisual vertical realizada con herramientas de inteligencia artificial.",
+  detail:"Una vista previa del tratamiento de escena, personajes y atmósfera. CINEIA puede desarrollar el concepto en capítulos y adaptar el tono al proyecto.",
+  tags:["Novela IA","Escena","Producción IA"]
+ },
+ "novela-04":{
+  title:"Novela IA · Muestra 04",category:"NOVELAS IA · DRAMA",
+  description:"Un cuarto avance para mostrar otras posibilidades de puesta en escena y narración audiovisual con IA.",
+  detail:"Este fragmento forma parte de la galería de muestras reales. La producción completa puede incluir desarrollo de historia, diseño de personajes, voces, música y edición.",
+  tags:["Novela IA","Miniserie","Producción audiovisual"]
  }
 };
+let activePreviewName="";
 const player=document.getElementById("workPlayer");
 const videoModal=document.getElementById("videoModal");
 function closeWorkPreview(){
@@ -1135,6 +1165,7 @@ function closeWorkPreview(){
 }
 document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("click",()=>{
  const name=btn.dataset.preview,info=workInfo[name]||{title:"Muestra audiovisual",category:"PORTAFOLIO",description:"Una muestra audiovisual de CINEIA STUDIOS.",detail:"Fragmento breve de nuestro portafolio creativo.",tags:["CINEIA STUDIOS"]};
+ activePreviewName=name;
  document.getElementById("videoTitle").textContent=info.title;
  document.getElementById("videoCategory").textContent=info.category;
  document.getElementById("videoDescription").textContent=info.description;
@@ -1149,7 +1180,7 @@ videoModal.addEventListener("click",e=>{if(e.target===videoModal)closeWorkPrevie
 player.addEventListener("timeupdate",()=>{if(player.currentTime>=10){player.pause();player.currentTime=10}});
 player.addEventListener("error",()=>{notify("No se pudo cargar este avance. Comprueba que el archivo MP4 esté publicado en /media/cineia_previews_10s/cineia-studios/media/.");});
 player.addEventListener("contextmenu",e=>e.preventDefault());
-document.getElementById("videoQuote").onclick=()=>{closeWorkPreview();go("cotizar")};
+document.getElementById("videoQuote").onclick=()=>{const isNovel=activePreviewName.startsWith("novela-");closeWorkPreview();if(isNovel)quoteNovel();else go("cotizar")};
 
 document.querySelectorAll("[data-demo]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.demo,s=styles[id];setStyle(id);document.getElementById("modalTitle").textContent=s[0];document.getElementById("modalText").textContent=s[2]+" Estamos preparando una muestra audiovisual original para esta categoría.";document.getElementById("modalArt").style.backgroundImage="linear-gradient(0deg,#000c,#0002),url('"+s[1]+"')";document.getElementById("modal").classList.add("show")}));
 document.querySelectorAll("[data-choose]").forEach(b=>b.addEventListener("click",()=>{setStyle(b.dataset.choose);go("cotizar")}));
