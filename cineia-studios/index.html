@@ -636,6 +636,10 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 .novel-showcase{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;overflow:hidden;border:1px solid #e3e4e8;border-radius:13px;background:#fff;box-shadow:0 3px 12px #20212409}
 .novel-cover{position:relative;min-height:400px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:23px;color:#fff;background:radial-gradient(circle at 50% 38%,#5a4690 0%,#282543 35%,#151824 70%,#10141d 100%)}
 .novel-cover:before{content:"";position:absolute;inset:0;background:linear-gradient(130deg,#ffffff09,transparent 40%,#0004);pointer-events:none}
+.novel-cover-preview{position:absolute;z-index:4;left:50%;bottom:67px;transform:translateX(-50%);display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border:1px solid #ffffff9c;border-radius:999px;background:#ffffffeb;color:#2e2548;font-size:8px;font-weight:900;letter-spacing:.14em;box-shadow:0 7px 25px #0005;cursor:pointer;transition:transform .2s,background .2s,box-shadow .2s;white-space:nowrap}
+.novel-cover-preview span{display:grid;place-items:center;width:22px;height:22px;padding-left:2px;border-radius:50%;background:#8663cf;color:#fff;font-size:9px}
+.novel-cover-preview:hover{transform:translateX(-50%) translateY(-2px);background:#fff;box-shadow:0 10px 30px #0007}
+.novel-cover-preview:focus-visible{outline:3px solid #d8c4ff;outline-offset:3px}
 .novel-cover-orbit{position:absolute;width:280px;height:280px;border:1px solid #d8c5ff38;border-radius:50%;left:50%;top:49%;transform:translate(-50%,-50%);box-shadow:0 0 0 28px #d8c5ff08,0 0 0 65px #d8c5ff05}
 .novel-cover-orbit:before,.novel-cover-orbit:after{content:"";position:absolute;border:1px solid #e4d8ff25;border-radius:50%;inset:30px;transform:rotate(30deg) scaleX(.66)}
 .novel-cover-orbit:after{inset:55px;transform:rotate(-37deg) scaleX(.78)}
@@ -828,6 +832,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <div class="novel-showcase" id="novelShowcase">
    <div class="novel-cover">
     <div class="novel-cover-orbit"></div>
+    <button class="novel-cover-preview" type="button" data-preview="novela-01" aria-label="Ver preview de El último recuerdo"><span>▶</span> VER PREVIEW</button>
     <div class="novel-cover-top"><span>CINEIA ORIGINALS</span><span>001 / DEMO</span></div>
     <div class="novel-cover-center">
      <small>UNA HISTORIA SOBRE LO QUE NO SE OLVIDA</small>
