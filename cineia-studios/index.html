@@ -42,18 +42,55 @@ footer{background:#080808;border-top:1px solid var(--line)}.footer-main{padding:
 .work-meta p{font-size:9px;line-height:1.65;color:#989187;margin:0}
 .work-meta>span{font-size:7px;letter-spacing:.15em;color:var(--gold2);padding-top:3px;white-space:nowrap}
 .work-disclaimer{font-size:8px;line-height:1.7;color:#817a70;margin:6px 0 32px}
-.video-modal-bg{position:fixed;z-index:70;inset:0;background:#000e;backdrop-filter:blur(12px);display:none;place-items:center;padding:18px}
+.video-modal-bg{position:fixed;z-index:70;inset:0;background:#11131bdc;backdrop-filter:blur(12px);display:none;place-items:center;padding:22px}
 .video-modal-bg.show{display:grid}
-.video-modal{width:min(850px,100%);background:#111;border:1px solid var(--line);position:relative;box-shadow:0 24px 100px #000b}
-.video-stage{position:relative;background:#050505;display:grid;place-items:center;min-height:240px;max-height:74vh;overflow:hidden}
-.video-stage video{display:block;width:100%;max-height:74vh;object-fit:contain;background:#050505}
-.video-overlay-watermark{position:absolute;right:16px;bottom:58px;pointer-events:none;color:#ffffff9c;font-size:8px;letter-spacing:.2em;text-shadow:0 1px 5px #000;mix-blend-mode:screen}
-.video-caption{padding:17px 22px 20px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.video-caption small{display:block;color:var(--gold2);font-size:7px;letter-spacing:.18em;margin-bottom:6px}
-.video-caption h3{font:500 22px var(--serif);margin:0}
-.video-caption p{font-size:8px;color:#8f897f;margin:5px 0 0}
-.video-caption .btn{min-height:40px;padding:10px 13px;font-size:8px;flex:none}
-.video-close{position:absolute;z-index:3;top:10px;right:10px;width:34px;height:34px;color:white;background:#000b;border:1px solid #ffffff66;font-size:21px}
+.video-modal{width:min(1050px,100%);max-height:calc(100vh - 44px);display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:#fff;border:1px solid #e7e8ec;border-radius:16px;position:relative;overflow:hidden;box-shadow:0 24px 100px #0008}
+.video-stage{position:relative;background:#080a10;display:grid;place-items:center;min-height:360px;max-height:calc(100vh - 44px);overflow:hidden}
+.video-stage video{display:block;width:100%;height:100%;max-height:calc(100vh - 44px);aspect-ratio:16/9;object-fit:contain;background:#080a10}
+.video-overlay-watermark{position:absolute;right:15px;bottom:48px;pointer-events:none;color:#ffffffa8;font-size:8px;letter-spacing:.18em;text-shadow:0 1px 5px #000;mix-blend-mode:screen}
+.video-info-panel{padding:48px 42px 34px;display:flex;flex-direction:column;justify-content:center;overflow:auto;color:#292b31}
+.video-info-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
+.video-info-top span{color:#8b6bd1;font-size:8px;font-weight:900;letter-spacing:.14em}
+.video-info-top small{color:#8b9098;font-size:7px;font-weight:800;letter-spacing:.1em}
+.video-info-panel h3{font:800 clamp(27px,3vw,38px)/1.08 Roboto,Arial,sans-serif;letter-spacing:-.055em;color:#24262b;margin:0 0 12px}
+.video-info-description{font-size:13px;line-height:1.8;color:#666d76;margin:0 0 19px}
+.video-info-tags{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.video-info-tag{padding:7px 10px;border-radius:6px;background:#f2eefb;color:#7659b7;font-size:8px;font-weight:800}
+.video-info-tag:nth-child(2){background:#edf5fb;color:#4c789e}
+.video-info-tag:nth-child(3){background:#eff6f1;color:#518267}
+.video-info-rule{height:1px;background:#e8e9ed;margin:0 0 20px}
+.video-info-kicker{color:#8b6bd1;font-size:8px;font-weight:900;letter-spacing:.14em;margin-bottom:9px}
+.video-info-detail{font-size:11px;line-height:1.8;color:#737982;margin:0 0 21px}
+.video-info-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:25px}
+.video-info-facts>div{padding:13px;background:#f7f6fa;border:1px solid #eeecf2;border-radius:8px}
+.video-info-facts small{display:block;color:#8c6bd0;font-size:7px;font-weight:900;letter-spacing:.12em;margin-bottom:6px}
+.video-info-facts b{font-size:10px;color:#35373d}
+.video-info-footer{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.video-info-footer>span{color:#858b93;font-size:9px}
+.video-info-footer .btn{min-height:42px;padding:12px 16px;font-size:8px;flex:none}
+.video-close{position:absolute;z-index:5;top:12px;right:12px;width:36px;height:36px;color:#34363b;background:#ffffffeb;border:1px solid #e5e6e9;border-radius:50%;font-size:22px;box-shadow:0 2px 8px #0001}
+@media(max-width:740px){
+ .video-modal-bg{padding:12px}
+ .video-modal{width:min(540px,100%);max-height:calc(100vh - 24px);grid-template-columns:1fr;grid-template-rows:minmax(180px,40vh) auto;overflow-y:auto}
+ .video-stage{min-height:180px;max-height:40vh}
+ .video-stage video{max-height:40vh;width:100%;height:100%}
+ .video-info-panel{padding:24px 21px 22px}
+ .video-info-top{margin-bottom:11px}
+ .video-info-panel h3{font-size:26px}
+ .video-info-description{font-size:11px;margin-bottom:13px}
+ .video-info-tags{margin-bottom:15px}
+ .video-info-detail{margin-bottom:15px}
+ .video-info-facts{margin-bottom:17px}
+ .video-info-footer{align-items:flex-start;flex-direction:column}
+ .video-info-footer .btn{width:100%}
+ .video-close{top:9px;right:9px;width:32px;height:32px}
+}
+@media(max-width:420px){
+ .video-info-panel{padding:20px 16px}
+ .video-info-top small{font-size:6px}
+ .video-info-panel h3{font-size:23px}
+ .video-info-facts{gap:7px}
+}
 @media(max-width:740px){.work-heading{display:block;margin-top:26px}.work-heading p{margin-top:8px}.work-showcase{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.work-poster{height:185px}.work-meta{padding:11px 10px 13px}.work-meta h3{font-size:12px}.work-meta p{font-size:8px}.video-stage{max-height:72vh}.video-stage video{max-height:72vh}.video-caption{align-items:flex-start;padding:14px;flex-direction:column;gap:12px}.video-caption h3{font-size:19px}}
 @media(max-width:420px){.work-showcase{grid-template-columns:1fr}.work-poster{height:220px}.work-meta h3{font-size:14px}}
 
@@ -943,13 +980,26 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <footer><div class="wrap footer-main"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><p>Historias que cobran vida.<br><span>Producción audiovisual con inteligencia artificial.</span></p><div class="footer-links"><a href="#portafolio">Portafolio</a><a href="#servicios">Servicios</a><a href="#cotizar">Cotizaciones</a><a href="#estudio">El estudio</a></div></div><div class="wrap footer-bottom"><span>© <span id="year"></span> CINEIA STUDIOS. TODOS LOS DERECHOS RESERVADOS.</span><span>CREATIVIDAD · TECNOLOGÍA · NARRATIVA</span></div></footer>
 
 <div class="video-modal-bg" id="videoModal" aria-hidden="true">
-  <div class="video-modal" role="dialog" aria-modal="true" aria-label="Vista previa audiovisual">
+  <div class="video-modal" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
     <button class="video-close" id="videoClose" aria-label="Cerrar">×</button>
     <div class="video-stage">
-      <video id="workPlayer" playsinline preload="none" controls controlsList="nodownload noplaybackrate nofullscreen" disablePictureInPicture disableRemotePlayback oncontextmenu="return false"></video>
+      <video id="workPlayer" playsinline preload="none" controls controlsList="nodownload noplaybackrate" disablePictureInPicture disableRemotePlayback oncontextmenu="return false"></video>
       <div class="video-overlay-watermark">CINEIA STUDIOS · VISTA PREVIA</div>
     </div>
-    <div class="video-caption"><div><small>AVANCE PROTEGIDO · MÁXIMO 10 SEGUNDOS</small><h3 id="videoTitle">Muestra audiovisual</h3><p>Este avance se ha recortado previamente para mostrar solo un fragmento del trabajo.</p></div><button class="btn gold" id="videoQuote">Cotizar un proyecto similar ↗</button></div>
+    <section class="video-info-panel">
+      <div class="video-info-top"><span id="videoCategory">MUESTRA AUDIOVISUAL</span><small>AVANCE · MÁXIMO 10 SEGUNDOS</small></div>
+      <h3 id="videoTitle">Muestra audiovisual</h3>
+      <p class="video-info-description" id="videoDescription">Una muestra de nuestro lenguaje visual y narrativo.</p>
+      <div class="video-info-tags" id="videoTags"></div>
+      <div class="video-info-rule"></div>
+      <div class="video-info-kicker">SOBRE ESTA MUESTRA</div>
+      <p class="video-info-detail" id="videoDetail">Un fragmento breve para conocer el estilo y el tratamiento audiovisual.</p>
+      <div class="video-info-facts">
+        <div><small>FORMATO</small><b>Avance audiovisual</b></div>
+        <div><small>DURACIÓN</small><b>10 segundos</b></div>
+      </div>
+      <div class="video-info-footer"><span>¿Tienes una idea similar?</span><button class="btn gold" id="videoQuote">Cotizar un proyecto similar ↗</button></div>
+    </section>
   </div>
 </div>
 <div class="modal-bg" id="modal"><div class="modal"><button class="close" id="close">×</button><div class="modal-art" id="modalArt"><small>DEMO VISUAL</small><h2 id="modalTitle">Animación 3D</h2><p>VIDEO DE MUESTRA EN PREPARACIÓN</p></div><div class="modal-body"><p id="modalText">Estamos preparando una muestra audiovisual original para esta categoría. Mientras tanto, puedes seleccionar este estilo y solicitar una cotización.</p><button class="btn gold" id="modalQuote">Cotizar este estilo ↗</button></div></div></div><div class="toast" id="toast"></div>
@@ -1039,31 +1089,65 @@ document.querySelectorAll(".nav a").forEach(a=>a.addEventListener("click",()=>do
 document.getElementById("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.querySelectorAll(".card,.work-card").forEach(c=>{c.dataset.filterHidden=b.dataset.filter!=="all"&&c.dataset.cat!==b.dataset.filter?"1":"0"});applyPortfolioSearch()});
 function setStyle(id){const s=styles[id];document.getElementById("style").value=id;document.getElementById("styleName").textContent=s[0];document.getElementById("styleImg").src=s[1]}
 
-const workTitles={
- "animacion-3d-narrativa":"Relato 3D estilizado",
- "animacion-infantil":"Animación infantil",
- "mundo-submarino":"Mundo submarino",
- "relato-cinematografico":"Relato cinematográfico",
- "flujo-produccion-ia":"Flujo de producción con IA",
- "motion-publicitario":"Motion graphics publicitario"
+const workInfo={
+ "animacion-3d-narrativa":{
+  title:"Relato 3D estilizado",category:"ANIMACIÓN 3D",
+  description:"Un vistazo a personajes, escenarios y movimiento en un lenguaje tridimensional estilizado.",
+  detail:"Esta muestra permite apreciar el tratamiento de los volúmenes, la construcción de escenarios y la narración visual mediante animación 3D.",
+  tags:["Animación 3D","Personajes","Storytelling"]
+ },
+ "animacion-infantil":{
+  title:"Animación infantil",category:"ANIMACIÓN · INFANTIL",
+  description:"Una pieza de tono amable y visual colorido, pensada para contar historias y acercar ideas a públicos jóvenes.",
+  detail:"La muestra presenta el lenguaje de animación infantil de CINEIA: personajes expresivos, composición sencilla y narración visual clara.",
+  tags:["Infantil","Personajes","Narrativa educativa"]
+ },
+ "mundo-submarino":{
+  title:"Mundo submarino",category:"UNIVERSOS 3D",
+  description:"Una exploración visual de un entorno bajo el agua, con escenarios tridimensionales y atmósfera inmersiva.",
+  detail:"Un fragmento para observar cómo construimos ambientes, profundidad y sensación de descubrimiento en mundos 3D.",
+  tags:["Mundos 3D","Ambientación","Exploración"]
+ },
+ "relato-cinematografico":{
+  title:"Relato cinematográfico",category:"REALISMO CINEMATOGRÁFICO",
+  description:"Un fragmento narrativo con tratamiento visual realista y composición de estética cinematográfica.",
+  detail:"La muestra destaca el encuadre, la atmósfera y la continuidad visual para transmitir una escena con intención narrativa.",
+  tags:["Cine","Realismo","Narrativa visual"]
+ },
+ "flujo-produccion-ia":{
+  title:"Flujo de producción con IA",category:"PROCESO CREATIVO · IA",
+  description:"Una demostración del flujo de trabajo y de las herramientas digitales que apoyan la creación audiovisual.",
+  detail:"Un vistazo al proceso creativo asistido por inteligencia artificial: organización de recursos, exploración visual y desarrollo de piezas.",
+  tags:["Inteligencia artificial","Proceso","Herramientas creativas"]
+ },
+ "motion-publicitario":{
+  title:"Motion graphics publicitario",category:"MOTION · PUBLICIDAD",
+  description:"Una pieza breve de comunicación visual centrada en animación gráfica y presentación de producto o marca.",
+  detail:"La muestra permite ver cómo el movimiento, la composición y los recursos gráficos ayudan a comunicar un mensaje comercial.",
+  tags:["Motion graphics","Marca","Publicidad"]
+ }
 };
 const player=document.getElementById("workPlayer");
 const videoModal=document.getElementById("videoModal");
 function closeWorkPreview(){
- player.pause();player.removeAttribute("src");player.load();
+ player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();
  videoModal.classList.remove("show");videoModal.setAttribute("aria-hidden","true");
 }
 document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("click",()=>{
- const name=btn.dataset.preview;
- document.getElementById("videoTitle").textContent=workTitles[name]||"Muestra audiovisual";
- player.src=MEDIA_BASE+name+".mp4";player.currentTime=0;
+ const name=btn.dataset.preview,info=workInfo[name]||{title:"Muestra audiovisual",category:"PORTAFOLIO",description:"Una muestra audiovisual de CINEIA STUDIOS.",detail:"Fragmento breve de nuestro portafolio creativo.",tags:["CINEIA STUDIOS"]};
+ document.getElementById("videoTitle").textContent=info.title;
+ document.getElementById("videoCategory").textContent=info.category;
+ document.getElementById("videoDescription").textContent=info.description;
+ document.getElementById("videoDetail").textContent=info.detail;
+ document.getElementById("videoTags").innerHTML=info.tags.map(tag=>'<span class="video-info-tag">'+tag+'</span>').join("");
+ player.pause();player.src=MEDIA_BASE+name+".mp4";player.poster=MEDIA_BASE+name+".jpg";player.load();player.currentTime=0;
  videoModal.classList.add("show");videoModal.setAttribute("aria-hidden","false");
  const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});
 }));
 document.getElementById("videoClose").onclick=closeWorkPreview;
 videoModal.addEventListener("click",e=>{if(e.target===videoModal)closeWorkPreview()});
 player.addEventListener("timeupdate",()=>{if(player.currentTime>=10){player.pause();player.currentTime=10}});
-player.addEventListener("error",()=>{closeWorkPreview();notify("No se pudo cargar este avance. Comprueba que el archivo MP4 esté publicado en /media/cineia_previews_10s/cineia-studios/media/.");});
+player.addEventListener("error",()=>{notify("No se pudo cargar este avance. Comprueba que el archivo MP4 esté publicado en /media/cineia_previews_10s/cineia-studios/media/.");});
 player.addEventListener("contextmenu",e=>e.preventDefault());
 document.getElementById("videoQuote").onclick=()=>{closeWorkPreview();go("cotizar")};
 
@@ -1071,7 +1155,7 @@ document.querySelectorAll("[data-demo]").forEach(b=>b.addEventListener("click",(
 document.querySelectorAll("[data-choose]").forEach(b=>b.addEventListener("click",()=>{setStyle(b.dataset.choose);go("cotizar")}));
 document.getElementById("close").onclick=()=>document.getElementById("modal").classList.remove("show");
 document.getElementById("modal").onclick=e=>{if(e.target.id==="modal")document.getElementById("modal").classList.remove("show")};
-document.addEventListener("keydown",e=>{if(e.key==="Escape")document.getElementById("modal").classList.remove("show")});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeWorkPreview();document.getElementById("modal").classList.remove("show");document.getElementById("novelDetailModal")?.classList.remove("show")}});
 document.getElementById("modalQuote").onclick=()=>{document.getElementById("modal").classList.remove("show");go("cotizar")};
 document.getElementById("productionChoices").addEventListener("click",e=>{const b=e.target.closest(".choice");if(!b)return;production=b.textContent;document.querySelectorAll(".choice").forEach(x=>x.classList.remove("active"));b.classList.add("active")});
 document.getElementById("style").onchange=e=>setStyle(e.target.value);
