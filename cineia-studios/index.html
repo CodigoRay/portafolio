@@ -765,6 +765,37 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .novel-character-list{grid-template-columns:1fr}
 }
 
+
+/* Voice samples generated locally by the visitor's browser speech engine */
+.voice-demo-panel{display:grid;grid-template-columns:1fr minmax(180px,230px);gap:10px 18px;align-items:center;padding:15px 0 17px;border-bottom:1px solid #e8e9eb}
+.voice-demo-panel>div{display:flex;flex-direction:column;gap:5px}
+.voice-demo-panel>div b{font-size:8px;letter-spacing:.15em;color:#92742f}
+.voice-demo-panel>div small{font-size:9px;line-height:1.5;color:#777b82}
+.voice-demo-selector{display:flex;flex-direction:column;gap:5px;font-size:8px;color:#666b72}
+.voice-demo-selector select{width:100%;padding:9px 10px;border:1px solid #dedfe3;border-radius:6px;background:#fff;color:#31343a;font:inherit;font-size:9px}
+#voiceDemoNote{grid-column:1/-1;font-size:8px;color:#8a8e94;margin:0}
+.voice-demo-button{min-width:104px;padding:9px 10px;border:1px solid #d9d0eb;border-radius:6px;background:#f7f3ff;color:#7757b8;font-size:8px;font-weight:800;cursor:pointer;white-space:nowrap;transition:background .18s,color .18s,border-color .18s}
+.voice-demo-button:hover,.voice-demo-button:focus-visible{background:#8664cf;border-color:#8664cf;color:#fff;outline:none}
+.voice-demo-button.is-playing{background:#2e2b38;border-color:#2e2b38;color:#fff}
+.voice-demo-button:disabled{opacity:.45;cursor:not-allowed}
+.voice{grid-template-columns:30px minmax(0,1fr) 112px 120px}
+.voice .wave.is-active i{animation:voiceWave .55s ease-in-out infinite alternate}
+.voice .wave.is-active i:nth-child(2n){animation-delay:.12s}
+.voice .wave.is-active i:nth-child(3n){animation-delay:.24s}
+@keyframes voiceWave{from{transform:scaleY(.5);opacity:.55}to{transform:scaleY(1.25);opacity:1}}
+@media(max-width:740px){
+ .voice-demo-panel{grid-template-columns:1fr}
+ .voice-demo-selector{max-width:none}
+ .voice{grid-template-columns:24px minmax(0,1fr) 94px;gap:9px}
+ .voice .wave{display:none}
+ .voice-demo-button{min-width:0;width:100%;padding:9px 5px;font-size:7px}
+}
+@media(max-width:430px){
+ .voice{grid-template-columns:22px minmax(0,1fr) 86px;gap:7px}
+ .voice-name b{font-size:10px}
+ .voice-name small{font-size:8px}
+ .voice-demo-button{font-size:6px}
+}
 </style>
 </head>
 <body>
@@ -909,12 +940,13 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 </div>
 
 <section class="voices" id="voces"><div class="wrap voice-layout"><div class="voice-copy"><div class="eyebrow gold-eye">02 / DISEÑO SONORO</div><h2>Una historia también se <em>escucha.</em></h2><p>La voz correcta transforma una escena. Elige la intención narrativa que mejor acompaña tu proyecto.</p><button class="btn outline" onclick="setVoice('Quiero escuchar opciones')">Elegir narración ↗</button></div><div class="voice-list">
-<div class="voice"><span class="voice-num">01</span><div class="voice-name"><b>Voz cinematográfica masculina</b><small>Grave, profunda y envolvente</small></div><div class="wave"><i style="height:15px"></i><i style="height:27px"></i><i style="height:12px"></i><i style="height:24px"></i><i style="height:30px"></i><i style="height:18px"></i><i style="height:27px"></i><i style="height:13px"></i><i style="height:25px"></i><i style="height:18px"></i><i style="height:28px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
-<div class="voice"><span class="voice-num">02</span><div class="voice-name"><b>Voz cinematográfica femenina</b><small>Presencia, emoción y claridad</small></div><div class="wave"><i style="height:19px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:31px"></i><i style="height:16px"></i><i style="height:23px"></i><i style="height:30px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:17px"></i><i style="height:27px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
-<div class="voice"><span class="voice-num">03</span><div class="voice-name"><b>Narración documental</b><small>Cercana, informativa y natural</small></div><div class="wave"><i style="height:13px"></i><i style="height:21px"></i><i style="height:29px"></i><i style="height:14px"></i><i style="height:25px"></i><i style="height:17px"></i><i style="height:30px"></i><i style="height:12px"></i><i style="height:24px"></i><i style="height:18px"></i><i style="height:26px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
-<div class="voice"><span class="voice-num">04</span><div class="voice-name"><b>Voz comercial</b><small>Directa, energética y persuasiva</small></div><div class="wave"><i style="height:24px"></i><i style="height:14px"></i><i style="height:28px"></i><i style="height:19px"></i><i style="height:31px"></i><i style="height:15px"></i><i style="height:23px"></i><i style="height:29px"></i><i style="height:14px"></i><i style="height:21px"></i><i style="height:26px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
-<div class="voice"><span class="voice-num">05</span><div class="voice-name"><b>Narración épica</b><small>Intensidad para grandes historias</small></div><div class="wave"><i style="height:16px"></i><i style="height:29px"></i><i style="height:17px"></i><i style="height:31px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:18px"></i><i style="height:29px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:30px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
-<div class="voice"><span class="voice-num">06</span><div class="voice-name"><b>Suspenso & tráiler</b><small>Tensión, ritmo y expectativa</small></div><div class="wave"><i style="height:22px"></i><i style="height:12px"></i><i style="height:30px"></i><i style="height:17px"></i><i style="height:25px"></i><i style="height:13px"></i><i style="height:29px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:13px"></i><i style="height:31px"></i></div><span class="pending">AUDIO PENDIENTE</span></div>
+<div class="voice-demo-panel"><div><b>MUESTRAS DE VOZ</b><small>Escucha ejemplos con las voces disponibles en tu navegador o dispositivo.</small></div><label class="voice-demo-selector">Voz disponible<select id="voiceDemoSelect" aria-label="Seleccionar voz de demostración"><option value="">Cargando voces…</option></select></label><p id="voiceDemoNote" aria-live="polite">Las muestras se generan al reproducirlas. No son locuciones finales.</p></div>
+<div class="voice"><span class="voice-num">01</span><div class="voice-name"><b>Voz cinematográfica masculina</b><small>Grave, profunda y envolvente</small></div><div class="wave"><i style="height:15px"></i><i style="height:27px"></i><i style="height:12px"></i><i style="height:24px"></i><i style="height:30px"></i><i style="height:18px"></i><i style="height:27px"></i><i style="height:13px"></i><i style="height:25px"></i><i style="height:18px"></i><i style="height:28px"></i></div><button class="voice-demo-button" type="button" data-voice-demo="cinematic-male" data-form-voice="Narración cinematográfica masculina" aria-label="Escuchar muestra: Voz cinematográfica masculina">▶ Escuchar demo</button></div>
+<div class="voice"><span class="voice-num">02</span><div class="voice-name"><b>Voz cinematográfica femenina</b><small>Presencia, emoción y claridad</small></div><div class="wave"><i style="height:19px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:31px"></i><i style="height:16px"></i><i style="height:23px"></i><i style="height:30px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:17px"></i><i style="height:27px"></i></div><button class="voice-demo-button" type="button" data-voice-demo="cinematic-female" data-form-voice="Narración cinematográfica femenina" aria-label="Escuchar muestra: Voz cinematográfica femenina">▶ Escuchar demo</button></div>
+<div class="voice"><span class="voice-num">03</span><div class="voice-name"><b>Narración documental</b><small>Cercana, informativa y natural</small></div><div class="wave"><i style="height:13px"></i><i style="height:21px"></i><i style="height:29px"></i><i style="height:14px"></i><i style="height:25px"></i><i style="height:17px"></i><i style="height:30px"></i><i style="height:12px"></i><i style="height:24px"></i><i style="height:18px"></i><i style="height:26px"></i></div><button class="voice-demo-button" type="button" data-voice-demo="documentary" data-form-voice="Voz documental" aria-label="Escuchar muestra: Narración documental">▶ Escuchar demo</button></div>
+<div class="voice"><span class="voice-num">04</span><div class="voice-name"><b>Voz comercial</b><small>Directa, energética y persuasiva</small></div><div class="wave"><i style="height:24px"></i><i style="height:14px"></i><i style="height:28px"></i><i style="height:19px"></i><i style="height:31px"></i><i style="height:15px"></i><i style="height:23px"></i><i style="height:29px"></i><i style="height:14px"></i><i style="height:21px"></i><i style="height:26px"></i></div><button class="voice-demo-button" type="button" data-voice-demo="commercial" data-form-voice="Voz comercial" aria-label="Escuchar muestra: Voz comercial">▶ Escuchar demo</button></div>
+<div class="voice"><span class="voice-num">05</span><div class="voice-name"><b>Narración épica</b><small>Intensidad para grandes historias</small></div><div class="wave"><i style="height:16px"></i><i style="height:29px"></i><i style="height:17px"></i><i style="height:31px"></i><i style="height:12px"></i><i style="height:26px"></i><i style="height:18px"></i><i style="height:29px"></i><i style="height:14px"></i><i style="height:22px"></i><i style="height:30px"></i></div><button class="voice-demo-button" type="button" data-voice-demo="epic" data-form-voice="Voz épica / tráiler" aria-label="Escuchar muestra: Narración épica">▶ Escuchar demo</button></div>
+<div class="voice"><span class="voice-num">06</span><div class="voice-name"><b>Suspenso & tráiler</b><small>Tensión, ritmo y expectativa</small></div><div class="wave"><i style="height:22px"></i><i style="height:12px"></i><i style="height:30px"></i><i style="height:17px"></i><i style="height:25px"></i><i style="height:13px"></i><i style="height:29px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:13px"></i><i style="height:31px"></i></div><button class="voice-demo-button" type="button" data-voice-demo="suspense" data-form-voice="Voz de suspenso y tráiler" aria-label="Escuchar muestra: Suspenso & tráiler">▶ Escuchar demo</button></div>
 </div></div></section>
 <section class="section services" id="servicios"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">03 / LO QUE HACEMOS</div><h2>Producción para cada <em>formato.</em></h2></div><p>Desde una pieza de pocos segundos hasta un universo narrativo por episodios: desarrollamos producciones a la medida de cada idea.</p></div><div class="service-grid">
 <div class="service"><span>01</span><div><h3>Novelas & telenovelas</h3><p>Historias por capítulos, personajes recurrentes y universos narrativos.</p></div><b>↗</b></div>
@@ -955,7 +987,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <div class="form-title"><span>01</span><b>¿Qué quieres producir?</b></div><div class="choices" id="productionChoices"><button type="button" class="choice active">Cortometraje</button><button type="button" class="choice">Película</button><button type="button" class="choice">Serie</button><button type="button" class="choice">Novela</button><button type="button" class="choice">Video publicitario</button><button type="button" class="choice">Trailer</button><button type="button" class="choice">Videoclip</button><button type="button" class="choice">Animación</button><button type="button" class="choice">Otro</button></div>
 <div class="form-title"><span>02</span><b>Selecciona el estilo visual</b></div><select class="field" id="style"><option value="3d">Animación 3D</option><option value="25d">Animación 2.5D</option><option value="2d">Animación 2D</option><option value="anime">Anime</option><option value="real">Realismo cinematográfico</option><option value="lowpoly">Low Poly & Dioramas</option><option value="kids">Animación infantil</option><option value="motion">Motion & publicidad</option><option value="fantasy">Fantasía & ciencia ficción</option></select><div class="selected"><img id="styleImg" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=300&q=75" alt=""><div><small>ESTILO SELECCIONADO</small><b id="styleName">Animación 3D</b></div></div>
 <div class="rows"><label>03 · Duración estimada<select class="field" id="duration"><option value="15">15 segundos</option><option value="30">30 segundos</option><option value="60" selected>1 minuto</option><option value="180">3 minutos</option><option value="300">5 minutos</option><option value="600">10 minutos</option><option value="900">15 minutos</option></select></label><label>04 · Desarrollo del guion<select class="field" id="script"><option>Tengo una idea y quiero desarrollarla</option><option>Ya tengo mi guion</option><option>Necesito un guion desde cero</option></select></label></div>
-<div class="rows"><label>05 · Narración<select class="field" id="voice"><option>Narración cinematográfica masculina</option><option>Narración cinematográfica femenina</option><option>Voz documental</option><option>Voz comercial</option><option>Voz épica / tráiler</option><option>Sin narración</option><option>Quiero escuchar opciones</option></select></label><label>06 · Complejidad<select class="field" id="complexity"><option>Básica</option><option selected>Intermedia</option><option>Avanzada</option><option>Cinematográfica premium</option></select></label></div>
+<div class="rows"><label>05 · Narración<select class="field" id="voice"><option>Narración cinematográfica masculina</option><option>Narración cinematográfica femenina</option><option>Voz documental</option><option>Voz comercial</option><option>Voz épica / tráiler</option><option>Voz de suspenso y tráiler</option><option>Sin narración</option><option>Quiero escuchar opciones</option></select></label><label>06 · Complejidad<select class="field" id="complexity"><option>Básica</option><option selected>Intermedia</option><option>Avanzada</option><option>Cinematográfica premium</option></select></label></div>
 <div class="rows"><label>Personajes recurrentes<select class="field" id="characters"><option>Sí</option><option>No</option><option>Por definir</option></select></label><label>Música y efectos<select class="field" id="music"><option>Sí</option><option>No</option><option>Por definir</option></select></label></div>
 <label>Formato de entrega<select class="field" id="format"><option>16:9 · Horizontal</option><option>9:16 · Vertical</option><option>1:1 · Cuadrado</option><option>Por definir</option></select></label>
 <div class="estimate"><div><small>REFERENCIA INICIAL*</small><b id="estimate">$5.00 USD</b></div><p>*Cálculo base de duración a partir de USD 5 por minuto. No incluye recargos ni sustituye una cotización formal. La complejidad y los adicionales se evalúan por separado.</p></div>
@@ -964,7 +996,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <div class="rows"><label>País<input class="field" id="country" value="Colombia"></label><label>WhatsApp<input class="field" id="phone" placeholder="+57 ..."></label></div>
 <label>Presupuesto aproximado<select class="field" id="budget"><option>Por definir</option><option>Menos de $100 USD</option><option>$100 – $500 USD</option><option>$500 – $1.000 USD</option><option>$1.000 – $5.000 USD</option><option>Más de $5.000 USD</option></select></label>
 <label>Describe tu idea<textarea class="field textarea" id="description" placeholder="¿Qué historia quieres contar? ¿Qué referencias tienes? ¿Para quién es el proyecto?"></textarea></label>
-<button class="btn gold submit" type="submit">Preparar mi solicitud ↗</button><p class="privacy">Al continuar, tus datos se incluirán en el mensaje de solicitud que prepares para CINEIA. No se realiza ningún cobro desde este formulario.</p></form></div></section>
+<button class="btn gold submit" type="submit">Enviar solicitud por WhatsApp ↗</button><p class="privacy">Al continuar, se abrirá WhatsApp dirigido a <strong>+57 301 718 2357</strong> con los datos de tu proyecto. Revisa el mensaje y pulsa Enviar en WhatsApp. No se realiza ningún cobro desde este formulario.</p></form></div></section>
 <section class="about" id="estudio"><div class="wrap about-layout"><div class="about-art"><b>CINE<span>IA</span></b><small>PRODUCCIÓN AUDIOVISUAL CON IA</small></div><div class="about-copy"><div class="eyebrow gold-eye">06 / EL ESTUDIO</div><h2>Somos el punto donde la imaginación encuentra <em>forma.</em></h2><p>CINEIA STUDIOS es una productora audiovisual enfocada en transformar ideas en historias visuales mediante creatividad, narrativa y herramientas de inteligencia artificial.</p><p>Trabajamos con creadores, empresas y productores que buscan desarrollar novelas, series, películas, animaciones, trailers y contenido audiovisual personalizado.</p><div class="about-points"><span>✦ Dirección creativa</span><span>✦ Historias originales o adaptadas</span><span>✦ Producciones personalizadas</span><span>✦ Proyectos internacionales</span></div></div></div></section>
 <section class="faq"><div class="wrap faq-layout"><div class="faq-title"><div class="eyebrow gold-eye">07 / PREGUNTAS FRECUENTES</div><h2>Antes de dar<br>el <em>primer paso.</em></h2></div><div class="faq-list">
 <details><summary>¿Necesito tener un guion? <span>+</span></summary><p>No. Puedes presentar una idea inicial, compartir un guion existente o solicitar apoyo para desarrollarlo.</p></details>
@@ -1179,6 +1211,65 @@ document.getElementById("style").onchange=e=>setStyle(e.target.value);
 document.getElementById("duration").onchange=calc;
 function calc(){const s=Number(document.getElementById("duration").value);document.getElementById("estimate").textContent="$"+((s/60)*5).toFixed(2)+" USD"}
 function setVoice(v){document.getElementById("voice").value=v;go("cotizar")}
+const voiceDemoSamples={
+ "cinematic-male":{text:"Hay historias que nacen de una decisión. Y destinos que cambian para siempre cuando alguien se atreve a contarla.",pitch:.82,rate:.88},
+ "cinematic-female":{text:"A veces, el recuerdo más hermoso esconde una verdad que nadie estaba preparado para escuchar.",pitch:1.12,rate:.92},
+ "documentary":{text:"Cada proyecto comienza con una idea. Nuestro trabajo consiste en convertirla en una experiencia visual clara, cercana y memorable.",pitch:1,rate:.94},
+ "commercial":{text:"Haz que tu marca destaque. Creamos piezas audiovisuales que conectan tu mensaje con las personas indicadas.",pitch:1.12,rate:1.04},
+ "epic":{text:"Cuando todo parece perdido, una sola historia puede despertar el valor necesario para cambiar el destino.",pitch:.76,rate:.82},
+ "suspense":{text:"La puerta estaba cerrada. La casa, en silencio. Entonces sonó el teléfono… y alguien pronunció su nombre.",pitch:.84,rate:.86}
+};
+const voiceDemoSelect=document.getElementById("voiceDemoSelect");
+const voiceDemoNote=document.getElementById("voiceDemoNote");
+let voiceDemoVoices=[];
+let activeVoiceDemoButton=null;
+function refreshVoiceDemoVoices(){
+ if(!("speechSynthesis" in window)){voiceDemoNote.textContent="Este navegador no admite reproducción de voz sintetizada. Prueba con Chrome o Edge.";document.querySelectorAll("[data-voice-demo]").forEach(b=>b.disabled=true);return}
+ const all=window.speechSynthesis.getVoices();
+ if(!all.length){voiceDemoSelect.innerHTML='<option value="">Voz predeterminada del dispositivo</option>';return}
+ const spanish=all.filter(v=>/^es([_-]|$)/i.test(v.lang));
+ voiceDemoVoices=spanish.length?spanish:all;
+ const current=voiceDemoSelect.value;
+ voiceDemoSelect.innerHTML="";
+ voiceDemoVoices.forEach((v,i)=>{
+  const option=document.createElement("option");
+  option.value=String(i);
+  option.textContent=v.name+" · "+v.lang;
+  voiceDemoSelect.appendChild(option);
+ });
+ if(current&&Number(current)<voiceDemoVoices.length)voiceDemoSelect.value=current;
+ voiceDemoNote.textContent=spanish.length
+  ?"Muestras de demostración generadas en tu navegador con voces en español. La voz depende de tu dispositivo."
+  :"No se encontró una voz en español instalada. Se muestran las voces disponibles en este dispositivo.";
+}
+refreshVoiceDemoVoices();
+if("speechSynthesis" in window)window.speechSynthesis.addEventListener?.("voiceschanged",refreshVoiceDemoVoices);
+function stopVoiceDemo(){
+ if("speechSynthesis" in window)window.speechSynthesis.cancel();
+ if(activeVoiceDemoButton){activeVoiceDemoButton.classList.remove("is-playing");activeVoiceDemoButton.textContent="▶ Escuchar demo";activeVoiceDemoButton.closest(".voice")?.querySelector(".wave")?.classList.remove("is-active");activeVoiceDemoButton=null}
+}
+document.querySelectorAll("[data-voice-demo]").forEach(button=>button.addEventListener("click",()=>{
+ if(!("speechSynthesis" in window)){notify("Tu navegador no dispone de reproducción de voz. Prueba en Chrome o Edge.");return}
+ if(activeVoiceDemoButton===button){stopVoiceDemo();return}
+ stopVoiceDemo();
+ const sample=voiceDemoSamples[button.dataset.voiceDemo];
+ if(!sample)return;
+ const utterance=new SpeechSynthesisUtterance(sample.text);
+ const voiceIndex=voiceDemoSelect.value===""?0:Number(voiceDemoSelect.value);
+ const selectedVoice=voiceDemoVoices[voiceIndex];
+ if(selectedVoice){utterance.voice=selectedVoice;utterance.lang=selectedVoice.lang}
+ else utterance.lang="es-CO";
+ utterance.pitch=sample.pitch;utterance.rate=sample.rate;utterance.volume=1;
+ utterance.onstart=()=>{
+  activeVoiceDemoButton=button;button.classList.add("is-playing");button.textContent="■ Detener demo";
+  button.closest(".voice")?.querySelector(".wave")?.classList.add("is-active");
+ };
+ utterance.onend=stopVoiceDemo;
+ utterance.onerror=()=>{stopVoiceDemo();notify("No se pudo reproducir la voz seleccionada. Prueba otra voz del selector.")};
+ const formVoice=document.getElementById("voice");
+ if(formVoice&&[...formVoice.options].some(o=>o.value===button.dataset.formVoice))formVoice.value=button.dataset.formVoice;
+ window.speechSynthesis.speak(utterance);
+}));
 function quoteText(){const s=styles[document.getElementById("style").value];const duration=Number(document.getElementById("duration").value);const val=(duration/60*5).toFixed(2);return [
 "Hola, CINEIA STUDIOS. Quiero solicitar una cotización para mi proyecto.","",
 "Nombre: "+document.getElementById("name").value,
@@ -1199,7 +1290,7 @@ function quoteText(){const s=styles[document.getElementById("style").value];cons
 "Referencia base calculada: desde $"+val+" USD",
 "El valor final requiere evaluación del equipo creativo."
 ].join("\n")}
-document.getElementById("quoteForm").addEventListener("submit",async e=>{e.preventDefault();if(!e.target.reportValidity())return;const message=quoteText();if(WA_NUMBER){window.open("https://wa.me/"+WA_NUMBER.replace(/\D/g,"")+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");notify("Tu solicitud está lista para enviar por WhatsApp.");return}try{await navigator.clipboard.writeText(message);notify("Solicitud copiada. El WhatsApp oficial de CINEIA aún debe configurarse para activar el envío directo.")}catch(err){notify("No se pudo copiar automáticamente. Revisa los datos e inténtalo nuevamente.")}});
+document.getElementById("quoteForm").addEventListener("submit",async e=>{e.preventDefault();if(!e.target.reportValidity())return;const message=quoteText();if(WA_NUMBER){window.open("https://wa.me/"+WA_NUMBER.replace(/\D/g,"")+"?text="+encodeURIComponent(message),"_blank","noopener,noreferrer");notify("Tu solicitud está lista para enviar por WhatsApp.");return}try{await navigator.clipboard.writeText(message);notify("La solicitud se copió. Abre WhatsApp y envíala al +57 301 718 2357.")}catch(err){notify("No se pudo copiar automáticamente. Revisa los datos e inténtalo nuevamente.")}});
 
 document.getElementById("portfolioSearch")?.addEventListener("input",()=>{
  const g=document.getElementById("globalSearch");if(g)g.value=document.getElementById("portfolioSearch").value;
