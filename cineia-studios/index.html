@@ -929,10 +929,107 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .work-poster{height:210px}
  .hero-actions .btn{min-height:43px}
 }
+/* Unified CINEIA showreel gallery */
+.portfolio-unified{background:#f5f5f2;padding-top:82px;padding-bottom:82px}
+.portfolio-unified-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:34px;margin-bottom:28px}
+.portfolio-unified-heading h2{font:900 clamp(34px,4.7vw,54px)/1.02 Roboto,Arial,sans-serif;letter-spacing:-.065em;color:#202226;margin:14px 0 0}
+.portfolio-unified-heading h2 em{font-style:normal;color:#98732e}
+.portfolio-unified-heading>p{max-width:410px;margin:0 0 4px;font-size:12px;line-height:1.8;color:#6d7278}
+.portfolio-filter-row{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 19px}
+.portfolio-filter{display:inline-flex;align-items:center;gap:9px;padding:10px 14px;border:1px solid #dedfdc;border-radius:999px;background:#fff;color:#595d63;font:700 10px Roboto,Arial,sans-serif;transition:background .22s,color .22s,border-color .22s,transform .22s}
+.portfolio-filter:hover{transform:translateY(-2px);border-color:#bba16a}
+.portfolio-filter span{display:inline-grid;place-items:center;min-width:19px;height:19px;padding:0 5px;border-radius:999px;background:#f0f0ed;color:#777b80;font-size:8px}
+.portfolio-filter.active{background:#242629;color:#fff;border-color:#242629;box-shadow:0 5px 13px #20212418}
+.portfolio-filter.active span{background:#d9bb77;color:#28251f}
+.portfolio-unified-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+.portfolio-show-card{min-width:0;overflow:hidden;border:1px solid #e1e2df;border-radius:12px;background:#fff;box-shadow:0 5px 18px #20212409;animation:portfolioCardReveal .72s cubic-bezier(.2,.75,.25,1) both;transition:transform .28s,box-shadow .28s,border-color .28s}
+.portfolio-show-card:nth-child(2){animation-delay:.04s}.portfolio-show-card:nth-child(3){animation-delay:.08s}.portfolio-show-card:nth-child(4){animation-delay:.12s}.portfolio-show-card:nth-child(5){animation-delay:.16s}.portfolio-show-card:nth-child(6){animation-delay:.20s}.portfolio-show-card:nth-child(7){animation-delay:.24s}.portfolio-show-card:nth-child(8){animation-delay:.28s}.portfolio-show-card:nth-child(9){animation-delay:.32s}.portfolio-show-card:nth-child(10){animation-delay:.36s}.portfolio-show-card:nth-child(11){animation-delay:.40s}
+@keyframes portfolioCardReveal{from{opacity:0;transform:translateY(20px) scale(.985);filter:blur(3px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+.portfolio-show-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px #20212418;border-color:#d4c39c}
+.portfolio-card-trigger{position:relative;display:block;width:100%;aspect-ratio:16/11;overflow:hidden;padding:0;border:0;background:#15171b;cursor:pointer;text-align:left;isolation:isolate}
+.portfolio-card-trigger:before{content:"";position:absolute;inset:0;z-index:-2;background-image:linear-gradient(180deg,#08090b28 0%,#08090b05 40%,#08090bd9 100%),var(--portfolio-poster,linear-gradient(135deg,#242731,#111318));background-position:center;background-size:cover;transition:transform .8s cubic-bezier(.2,.65,.25,1),filter .5s}
+.portfolio-card-trigger:after{content:"";position:absolute;inset:0;z-index:-1;border:1px solid #ffffff16;background:linear-gradient(135deg,#ffffff13,transparent 35%,#0003);pointer-events:none}
+.portfolio-show-card[data-media-category="tiktok"] .portfolio-card-trigger:before{background-image:radial-gradient(ellipse at 80% 18%,#32d6c335,transparent 32%),radial-gradient(ellipse at 18% 78%,#ec3e7950,transparent 36%),linear-gradient(135deg,#1e202b,#0b0d13)}
+.portfolio-show-card[data-media-category="novelas"] .portfolio-card-trigger:before{background-image:linear-gradient(180deg,#11121b12,#10121bdc),var(--portfolio-poster)}
+.portfolio-card-trigger:hover:before{transform:scale(1.07);filter:saturate(1.13) brightness(1.07)}
+.portfolio-card-top{position:absolute;top:12px;left:12px;right:12px;display:flex;align-items:center;justify-content:space-between;gap:6px;color:#fff}
+.portfolio-card-top b{padding:7px 9px;border:1px solid #ffffff35;border-radius:5px;background:#101114b8;font-size:7px;letter-spacing:.14em}
+.portfolio-card-top i{font-style:normal;font-size:6px;font-weight:800;letter-spacing:.12em;color:#fffC;text-align:right}
+.portfolio-card-center{position:absolute;left:50%;top:50%;transform:translate(-50%,-42%);display:flex;flex-direction:column;align-items:center;gap:10px;color:#fff;transition:transform .28s}
+.portfolio-card-play{width:47px;height:47px;display:grid;place-items:center;padding-left:3px;border-radius:50%;border:1px solid #f0d28a;background:#f0d28a;color:#242321;box-shadow:0 6px 20px #0005;font-size:15px;transition:transform .28s,box-shadow .28s}
+.portfolio-card-center>b{font-size:7px;letter-spacing:.18em;text-shadow:0 1px 5px #000}
+.portfolio-card-trigger:hover .portfolio-card-center{transform:translate(-50%,-48%)}
+.portfolio-card-trigger:hover .portfolio-card-play{transform:scale(1.12);box-shadow:0 0 0 9px #f0d28a25,0 6px 24px #0008}
+.portfolio-card-watermark{position:absolute;right:12px;bottom:10px;color:#ffffffcf;font-size:6px;font-weight:800;letter-spacing:.18em;text-shadow:0 1px 5px #000}
+.portfolio-card-art-number{position:absolute;left:22px;top:45px;font:900 clamp(65px,8vw,100px)/1 Roboto,Arial,sans-serif;letter-spacing:-.09em;color:#ffffff12}
+.portfolio-card-art-word{position:absolute;left:23px;bottom:39px;font:900 23px/.93 Roboto,Arial,sans-serif;letter-spacing:-.055em;color:#ffffffe8}
+.portfolio-card-info{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;min-height:84px;padding:13px 13px 14px}
+.portfolio-card-info small{font-size:7px;font-weight:900;letter-spacing:.13em;color:#9a7938}
+.portfolio-card-info h3{font:800 12px/1.25 Roboto,Arial,sans-serif;letter-spacing:-.025em;color:#272a2e;margin:5px 0 5px}
+.portfolio-card-info p{font-size:9px;line-height:1.55;color:#747980;margin:0}
+.portfolio-card-arrow{flex:none;width:25px;height:25px;display:grid;place-items:center;border-radius:50%;border:1px solid #e4e3df;color:#a17e3c;font-size:12px}
+.portfolio-search-row{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:19px}
+.portfolio-search-row .discovery-search{max-width:440px;flex:1}
+.portfolio-search-row .result-count{font-size:9px;color:#74787e;white-space:nowrap}
+.portfolio-empty{padding:25px 15px;text-align:center;border:1px dashed #d5d6d3;border-radius:10px;color:#73777d;font-size:11px}
+.portfolio-conversion{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:25px 0 10px;padding:21px 23px;border:1px solid #e3ddcf;border-radius:12px;background:linear-gradient(110deg,#fff,#f4f0e7)}
+.portfolio-conversion>div{display:flex;flex-direction:column;gap:5px}
+.portfolio-conversion small{font-size:7px;letter-spacing:.16em;color:#967439;font-weight:900}
+.portfolio-conversion b{font-size:16px;letter-spacing:-.035em;color:#282a2f}
+.portfolio-conversion p{font-size:10px;line-height:1.55;color:#6f747b;margin:0}
+.portfolio-conversion .btn{flex:none}
+.portfolio .novel-hub{padding:53px 0 12px;background:transparent;border:0}
+.portfolio .novel-hub-head{padding-top:28px;border-top:1px solid #e0e1de}
+.portfolio .novel-story{box-shadow:0 8px 30px #2021240b}
+.portfolio .novel-bottom-note{padding-top:12px}
+.video-modal-bg.show{animation:portfolioBackdropIn .28s ease both}
+.video-modal{animation:portfolioPreviewIn .48s cubic-bezier(.2,.8,.2,1) both;transform-origin:50% 45%}
+@keyframes portfolioBackdropIn{from{opacity:0}to{opacity:1}}
+@keyframes portfolioPreviewIn{from{opacity:0;transform:translateY(18px) scale(.965);filter:blur(5px)}to{opacity:1;transform:translateY(0) scale(1);filter:blur(0)}}
+.video-stage{background:radial-gradient(ellipse at 50% 40%,#242833,#090a0d 70%)}
+.video-stage:after{content:"";position:absolute;inset:0;pointer-events:none;border:1px solid #ffffff12;box-shadow:inset 0 0 70px #0005}
+.video-modal[data-orientation="portrait"]{grid-template-columns:minmax(270px,.78fr) minmax(0,1.22fr)}
+.video-modal[data-orientation="portrait"] .video-stage{min-height:550px}
+.video-modal[data-orientation="portrait"] .video-stage iframe{width:auto;height:100%;max-width:100%;min-height:0;aspect-ratio:9/16;justify-self:center}
+@media(max-width:1050px){.portfolio-unified-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:740px){
+ .portfolio-unified{padding-top:59px;padding-bottom:59px}
+ .portfolio-unified-heading{display:block;margin-bottom:22px}
+ .portfolio-unified-heading h2{font-size:35px}
+ .portfolio-unified-heading>p{margin-top:14px;font-size:11px}
+ .portfolio-filter-row{flex-wrap:nowrap;overflow-x:auto;padding:2px 0 9px}
+ .portfolio-filter{flex:none;padding:9px 12px}
+ .portfolio-unified-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .portfolio-card-trigger{aspect-ratio:4/3}
+ .portfolio-card-info{min-height:90px;padding:11px 10px}
+ .portfolio-card-info h3{font-size:11px}
+ .portfolio-card-info p{font-size:8px}
+ .portfolio-card-top{top:8px;left:8px;right:8px}
+ .portfolio-card-top b{font-size:6px;padding:6px 7px}
+ .portfolio-card-top i{font-size:5px}
+ .portfolio-card-play{width:39px;height:39px}
+ .portfolio-card-center>b{font-size:6px}
+ .portfolio-card-art-word{left:12px;font-size:18px}
+ .portfolio-card-art-number{left:11px;top:41px}
+ .portfolio-search-row{align-items:stretch;flex-direction:column}
+ .portfolio-search-row .discovery-search{max-width:none}
+ .portfolio-search-row .result-count{text-align:right}
+ .portfolio-conversion{align-items:stretch;flex-direction:column;padding:17px}
+ .portfolio-conversion .btn{width:100%}
+ .portfolio .novel-hub{padding:38px 0 4px}
+ .video-modal[data-orientation="portrait"]{grid-template-columns:1fr;grid-template-rows:minmax(250px,56vh) auto}
+ .video-modal[data-orientation="portrait"] .video-stage{min-height:250px;max-height:56vh}
+ .video-modal[data-orientation="portrait"] .video-stage iframe{height:100%;max-width:100%;width:auto;min-height:0;aspect-ratio:9/16}
+}
+@media(max-width:420px){.portfolio-unified-grid{grid-template-columns:1fr}.portfolio-card-trigger{aspect-ratio:16/10}}
+@media(prefers-reduced-motion:reduce){
+ .portfolio-show-card,.video-modal-bg.show,.video-modal{animation:none!important;transition:none!important}
+ .portfolio-card-trigger:before,.portfolio-card-center,.portfolio-card-play{transition:none!important}
+}
 </style>
 </head>
 <body>
-<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#tiktok">TikTok</a><a href="#novelas-ia">Novelas IA</a><a href="#laboratorio">Juega</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
+<header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio audiovisual</a><a href="#laboratorio">Juega</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
 <section class="hero" id="inicio">
  <div class="wrap hero-layout">
@@ -976,70 +1073,132 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  </div>
 </section>
 
-<section class="section portfolio" id="portafolio"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">01 / MUESTRAS EN PANTALLA</div><h2>Mira lo que podemos <em>crear contigo.</em></h2></div><p>Explora ejemplos de narrativa y contenido audiovisual. Cada proyecto se plantea según tu objetivo, tu audiencia y el canal donde quieres publicarlo.</p></div>
-<div class="work-heading"><div class="eyebrow gold-eye">MUESTRA DESTACADA · YOUTUBE</div><p>Reproduce la pieza, observa el lenguaje visual y dinos qué te gustaría contar.</p></div>
-<div class="work-showcase">
-  <article class="work-card" data-cat="youtube">
-   <button class="work-poster" data-preview="youtube-nueva-muestra" style="--poster:url('https://img.youtube.com/vi/yczmLhAsrfs/hqdefault.jpg')" aria-label="Ver preview de nueva muestra audiovisual en YouTube">
-    <span class="work-badge">VIDEO · YOUTUBE</span><span class="work-play">▶</span><span class="work-preview-label">VER PREVIEW</span><span class="work-watermark">CINEIA STUDIOS</span>
-   </button>
-   <div class="work-meta"><div><h3>La casa que siempre fue suya</h3><p>Muestra narrativa audiovisual. Reprodúcela para conocer la pieza completa.</p></div><span>YOUTUBE</span></div>
-  </article>
-</div>
-<div class="work-disclaimer">Las muestras se presentan como referencias audiovisuales. Los nombres, marcas o interfaces que aparezcan dentro de los videos pertenecen a sus respectivos titulares y no implican una relación comercial o patrocinio.</div>
-<div class="discovery-tools"><div class="discovery-search"><span>⌕</span><input id="portfolioSearch" type="search" placeholder="Busca un video, una técnica o un estilo..." aria-label="Buscar en el portafolio"><kbd>⌕</kbd></div><span class="result-count" id="resultCount">1 muestra</span></div></div></section>
-
-<section class="shorts-section" id="shorts">
+<section class="section portfolio portfolio-unified" id="portafolio">
  <div class="wrap">
-  <div class="heading shorts-heading">
-   <div><div class="eyebrow">CONTENIDO VERTICAL · YOUTUBE</div><h2>Ideas que se cuentan en <em>segundos.</em></h2></div>
-   <p>Explora ejemplos de ritmo, encuadre y narración en formato corto. Un formato pensado para captar atención y llevar el mensaje directo a tu audiencia.</p>
+  <div class="portfolio-unified-heading">
+   <div>
+    <div class="eyebrow gold-eye">CINEIA STUDIOS · SHOWREEL</div>
+    <h2>Un solo lugar.<br><em>Todo lo que podemos crear.</em></h2>
+   </div>
+   <p>Historias, contenido vertical y piezas creadas con IA. Explora el trabajo, reproduce cada muestra y descubre cómo podemos transformar tu idea en una producción audiovisual.</p>
   </div>
-  <div class="shorts-grid">
-   <article class="short-card">
-    <div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/-o0vcUQKg7A?rel=0" title="CINEIA STUDIOS — YouTube Short 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>YOUTUBE SHORT · 01</small><h3>Producción audiovisual</h3></div><a href="https://www.youtube.com/shorts/-o0vcUQKg7A" target="_blank" rel="noopener noreferrer" aria-label="Abrir Short 1 en YouTube">↗</a></div>
+  <div class="portfolio-filter-row" role="group" aria-label="Filtrar muestras audiovisuales">
+   <button class="portfolio-filter active" type="button" data-gallery-filter="all">Todo el contenido <span>11</span></button>
+   <button class="portfolio-filter" type="button" data-gallery-filter="youtube">YouTube <span>4</span></button>
+   <button class="portfolio-filter" type="button" data-gallery-filter="tiktok">TikTok <span>3</span></button>
+   <button class="portfolio-filter" type="button" data-gallery-filter="novelas">Novelas IA <span>4</span></button>
+  </div>
+  <div class="portfolio-unified-grid" id="portfolioShowcaseGrid">
+   <article class="portfolio-show-card" data-media-category="youtube">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('https://img.youtube.com/vi/yczmLhAsrfs/hqdefault.jpg')" type="button" data-preview="youtube-nueva-muestra" aria-label="Reproducir La casa que siempre fue suya">
+     
+     <span class="portfolio-card-top"><b>YOUTUBE</b><i>VIDEO NARRATIVO</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>YOUTUBE</small><h3>La casa que siempre fue suya</h3><p>Una historia audiovisual completa.</p></div><span class="portfolio-card-arrow">↗</span></div>
    </article>
-   <article class="short-card">
-    <div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/dSE6JdzhgS8?rel=0" title="CINEIA STUDIOS — YouTube Short 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>YOUTUBE SHORT · 02</small><h3>Creación audiovisual</h3></div><a href="https://www.youtube.com/shorts/dSE6JdzhgS8" target="_blank" rel="noopener noreferrer" aria-label="Abrir Short 2 en YouTube">↗</a></div>
+   <article class="portfolio-show-card" data-media-category="youtube">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('https://img.youtube.com/vi/-o0vcUQKg7A/hqdefault.jpg')" type="button" data-preview="youtube-short-01" aria-label="Reproducir Producción audiovisual">
+     
+     <span class="portfolio-card-top"><b>YOUTUBE SHORT</b><i>FORMATO VERTICAL</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>YOUTUBE SHORT</small><h3>Producción audiovisual</h3><p>Una pieza breve para contar con imágenes.</p></div><span class="portfolio-card-arrow">↗</span></div>
    </article>
-   <article class="short-card">
-    <div class="short-frame"><iframe src="https://www.youtube-nocookie.com/embed/E4sQXuQKNjA?rel=0" title="CINEIA STUDIOS — YouTube Short 3" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>YOUTUBE SHORT · 03</small><h3>Historias en formato vertical</h3></div><a href="https://www.youtube.com/shorts/E4sQXuQKNjA" target="_blank" rel="noopener noreferrer" aria-label="Abrir Short 3 en YouTube">↗</a></div>
+   <article class="portfolio-show-card" data-media-category="youtube">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('https://img.youtube.com/vi/dSE6JdzhgS8/hqdefault.jpg')" type="button" data-preview="youtube-short-02" aria-label="Reproducir Creación audiovisual">
+     
+     <span class="portfolio-card-top"><b>YOUTUBE SHORT</b><i>FORMATO VERTICAL</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>YOUTUBE SHORT</small><h3>Creación audiovisual</h3><p>Contenido visual para captar atención.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="youtube">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('https://img.youtube.com/vi/E4sQXuQKNjA/hqdefault.jpg')" type="button" data-preview="youtube-short-03" aria-label="Reproducir Historias en formato vertical">
+     
+     <span class="portfolio-card-top"><b>YOUTUBE SHORT</b><i>FORMATO VERTICAL</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>YOUTUBE SHORT</small><h3>Historias en formato vertical</h3><p>Narrativa diseñada para pantallas móviles.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="tiktok">
+    <button class="portfolio-card-trigger" type="button" data-preview="tiktok-01" aria-label="Reproducir Muestra TikTok 01">
+     <span class="portfolio-card-art-number">01</span><span class="portfolio-card-art-word">TIKTOK<br>STORIES</span>
+     <span class="portfolio-card-top"><b>TIKTOK</b><i>CONTENIDO VERTICAL</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>TIKTOK</small><h3>Muestra TikTok 01</h3><p>Video vertical publicado en TikTok.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="tiktok">
+    <button class="portfolio-card-trigger" type="button" data-preview="tiktok-02" aria-label="Reproducir Muestra TikTok 02">
+     <span class="portfolio-card-art-number">02</span><span class="portfolio-card-art-word">TIKTOK<br>STORIES</span>
+     <span class="portfolio-card-top"><b>TIKTOK</b><i>CONTENIDO VERTICAL</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>TIKTOK</small><h3>Muestra TikTok 02</h3><p>Video vertical publicado en TikTok.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="tiktok">
+    <button class="portfolio-card-trigger" type="button" data-preview="tiktok-03" aria-label="Reproducir Muestra TikTok 03">
+     <span class="portfolio-card-art-number">03</span><span class="portfolio-card-art-word">TIKTOK<br>STORIES</span>
+     <span class="portfolio-card-top"><b>TIKTOK</b><i>CONTENIDO VERTICAL</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>TIKTOK</small><h3>Muestra TikTok 03</h3><p>Video vertical publicado en TikTok.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="novelas">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-01.jpg')" type="button" data-preview="novela-01" aria-label="Reproducir Novela IA · Muestra 01">
+     
+     <span class="portfolio-card-top"><b>NOVELAS IA</b><i>AVANCE · 10 SEGUNDOS</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>NOVELAS IA</small><h3>Novela IA · Muestra 01</h3><p>Personajes, ambientación y audio original.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="novelas">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-02.jpg')" type="button" data-preview="novela-02" aria-label="Reproducir Novela IA · Muestra 02">
+     
+     <span class="portfolio-card-top"><b>NOVELAS IA</b><i>AVANCE · 10 SEGUNDOS</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>NOVELAS IA</small><h3>Novela IA · Muestra 02</h3><p>Un fragmento de narrativa audiovisual.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="novelas">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-03.jpg')" type="button" data-preview="novela-03" aria-label="Reproducir Novela IA · Muestra 03">
+     
+     <span class="portfolio-card-top"><b>NOVELAS IA</b><i>AVANCE · 10 SEGUNDOS</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>NOVELAS IA</small><h3>Novela IA · Muestra 03</h3><p>Una escena breve con lenguaje cinematográfico.</p></div><span class="portfolio-card-arrow">↗</span></div>
+   </article>
+   <article class="portfolio-show-card" data-media-category="novelas">
+    <button class="portfolio-card-trigger" style="--portfolio-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-04.jpg')" type="button" data-preview="novela-04" aria-label="Reproducir Novela IA · Muestra 04">
+     
+     <span class="portfolio-card-top"><b>NOVELAS IA</b><i>AVANCE · 10 SEGUNDOS</i></span>
+     <span class="portfolio-card-center"><span class="portfolio-card-play">▶</span><b>REPRODUCIR</b></span>
+     <span class="portfolio-card-watermark">CINEIA STUDIOS</span>
+    </button>
+    <div class="portfolio-card-info"><div><small>NOVELAS IA</small><h3>Novela IA · Muestra 04</h3><p>Otro universo narrativo en formato vertical.</p></div><span class="portfolio-card-arrow">↗</span></div>
    </article>
   </div>
-  <div class="shorts-footer"><span>¿Quieres una producción con este lenguaje visual?</span><a href="#cotizar">Cuéntanos tu idea ↗</a></div>
- </div>
-
-</section>
-
-<section class="shorts-section tiktok-section" id="tiktok">
- <div class="wrap">
-  <div class="heading shorts-heading">
-   <div><div class="eyebrow">FORMATO VERTICAL · TIKTOK</div><h2>Contenido que pide <em>ser descubierto.</em></h2></div>
-   <p>Una selección de videos verticales para explorar recursos de ritmo, presentación y narrativa. Mira las piezas y conversemos sobre la idea que quieres comunicar.</p>
+  <p class="portfolio-empty" id="portfolioEmpty" hidden>No encontramos muestras con ese filtro. Prueba otra categoría o búsqueda.</p>
+  <div class="portfolio-search-row">
+   <div class="discovery-search"><span>⌕</span><input id="portfolioSearch" type="search" placeholder="Buscar una muestra o formato..." aria-label="Buscar en el portafolio"><kbd>⌕</kbd></div>
+   <span class="result-count" id="resultCount">11 piezas audiovisuales</span>
   </div>
-  <div class="shorts-grid">
-   <article class="short-card">
-    <div class="short-frame tiktok-frame"><iframe src="https://www.tiktok.com/player/v1/7711882751808376086?music_info=1&description=1" title="CINEIA STUDIOS — TikTok 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>TIKTOK · VIDEO 01</small><h3>Muestra de TikTok 01</h3></div></div>
-   </article>
-   <article class="short-card">
-    <div class="short-frame tiktok-frame"><iframe src="https://www.tiktok.com/player/v1/7712272112991358230?music_info=1&description=1" title="CINEIA STUDIOS — TikTok 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>TIKTOK · VIDEO 02</small><h3>Muestra de TikTok 02</h3></div></div>
-   </article>
-   <article class="short-card">
-    <div class="short-frame tiktok-frame"><iframe src="https://www.tiktok.com/player/v1/7712974276084796674?music_info=1&description=1" title="CINEIA STUDIOS — TikTok 03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>TIKTOK · VIDEO 03</small><h3>Muestra de TikTok 03</h3></div></div>
-   </article>
+  <div class="portfolio-conversion">
+   <div><small>¿TIENES UNA IDEA EN MENTE?</small><b>Hagamos que se vea como la imaginaste.</b><p>Cuéntanos qué quieres promocionar, contar o producir. Te ayudamos a aterrizar la idea.</p></div>
+   <button class="btn gold" type="button" onclick="selectPromoQuote()">Quiero crear mi video ↗</button>
   </div>
-  <div class="shorts-footer"><span>¿Tienes un producto, servicio o historia para mostrar?</span><button class="btn gold" type="button" onclick="selectPromoQuote()">Hablemos de tu video ↗</button></div>
- </div>
-</section>
-
-
-<section class="novel-hub" id="novelas-ia">
+<div class="novel-hub" id="novelas-ia">
  <div class="wrap">
   <div class="novel-hub-head">
    <div>
@@ -1048,15 +1207,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
     <p>Explora universos, géneros y personajes. Desarrollamos novelas audiovisuales desde la idea inicial hasta sus capítulos, con una identidad visual propia.</p>
    </div>
    <div class="novel-hub-stamp"><span>✦</span><b>CINEIA</b><small>STORY UNIVERSE</small></div>
-  </div>
-  <div class="novel-category-bar" role="group" aria-label="Filtrar novelas por género">
-   <button class="novel-category active" data-novel-filter="all"><span>✦</span> Todas</button>
-   <button class="novel-category romance" data-novel-filter="romance"><span>♥</span> Romance</button>
-   <button class="novel-category drama" data-novel-filter="drama"><span>◈</span> Drama</button>
-   <button class="novel-category suspense" data-novel-filter="suspenso"><span>◉</span> Suspenso</button>
-   <button class="novel-category fantasy" data-novel-filter="fantasia"><span>✧</span> Fantasía</button>
-   <button class="novel-category scifi" data-novel-filter="scifi"><span>⌁</span> Ciencia ficción</button>
-   <button class="novel-category action" data-novel-filter="accion"><span>✦</span> Acción</button>
   </div>
   <div class="novel-showcase" id="novelShowcase">
    <div class="novel-cover">
@@ -1099,43 +1249,12 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <div class="novel-empty" id="novelEmpty" hidden>
    <span>✧</span><b>Estamos preparando historias de esta categoría.</b><p>¿Tienes una idea para este género? Podemos desarrollarla contigo.</p><button class="btn novel-primary" id="novelEmptyQuote">Proponer una historia ↗</button>
   </div>
-  <div class="novel-teaser-heading"><div><div class="eyebrow">AVANCES DE PRUEBA · 10 SEGUNDOS</div><h3>Pequeñas historias. <em>Grandes universos.</em></h3><p>Cuatro conceptos originales en formato de microavance animado. Pulsa reproducir para ver cada muestra completa.</p></div><span class="novel-teaser-count">4<small>DEMO CLIPS</small></span></div>
-  <div class="novel-teaser-grid" id="novelTeaserGrid">
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-01" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-01.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 01"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 01</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
-   </article>
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-02" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-02.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 02"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 02</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
-   </article>
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-03" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-03.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 03"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 03</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
-   </article>
-   <article class="novel-teaser" data-novel-teaser data-novel-genre="drama">
-    <div class="novel-teaser-visual"><button class="novel-real-poster" type="button" data-preview="novela-04" style="--novel-poster:url('/media/cineia_previews_10s/cineia-studios/media/novela-04.jpg')" aria-label="Abrir vista previa de Novela IA, muestra 04"><span class="novel-real-poster-play">▶</span><span class="novel-real-poster-label">VER PREVIEW</span></button><span class="novel-teaser-duration">10 S</span></div>
-    <div class="novel-teaser-body"><div class="novel-teaser-tags"><span class="genre-tag tag-drama">Novela IA</span><span class="novel-teaser-demo">MUESTRA REAL</span></div><h4>Novela IA · Muestra 04</h4><p>Fragmento audiovisual vertical con personajes, narración visual y audio original.</p><div class="novel-teaser-controls"><span>Abre la ficha de la producción</span></div></div>
-   </article>
-  </div>
-  <div class="novel-bottom-note"><span>✦</span> Una novela puede combinar varios géneros. Selecciona el universo que imaginas y cotiza tu proyecto.</div>
- </div>
-</section>
-<div class="novel-detail-modal" id="novelDetailModal" aria-hidden="true">
- <div class="novel-detail-box" role="dialog" aria-modal="true" aria-labelledby="novelDetailTitle">
-  <button class="novel-detail-close" id="novelDetailClose" aria-label="Cerrar">×</button>
-  <div class="novel-detail-eyebrow">CINEIA ORIGINALS · PROYECTO DE PRUEBA</div>
-  <h3 id="novelDetailTitle">El último recuerdo</h3>
-  <p>Formato de demostración: miniserie de seis episodios, con desarrollo de guion, diseño de personajes, dirección visual, escenas generadas con IA, narración y edición.</p>
-  <div class="novel-detail-grid">
-   <div><small>GÉNEROS</small><b>Drama · Romance · Suspenso</b></div>
-   <div><small>FORMATO</small><b>Miniserie · 6 episodios</b></div>
-   <div><small>ESTADO</small><b>Concepto demostrativo</b></div>
-   <div><small>PRODUCCIÓN</small><b>Personalizable</b></div>
-  </div>
-  <button class="btn novel-primary" id="novelModalQuote">Cotizar una novela IA ↗</button>
+  <div class="novel-bottom-note"><span>✦</span> Los cuatro avances de Novelas IA ya forman parte de la galería audiovisual superior. Explora el filtro «Novelas IA» para reproducirlos.</div>
  </div>
 </div>
+
+ </div>
+</section>
 
 <section class="story-lab" id="laboratorio">
  <div class="wrap">
@@ -1287,16 +1406,26 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 const MEDIA_BASE="/media/cineia_previews_10s/cineia-studios/media/";
 function applyPortfolioSearch(){
  const q=(document.getElementById("portfolioSearch")?.value||document.getElementById("globalSearch")?.value||"").trim().toLowerCase();
+ const category=document.querySelector(".portfolio-filter.active")?.dataset.galleryFilter||"all";
+ const cards=[...document.querySelectorAll(".portfolio-show-card")];
  let visible=0;
- document.querySelectorAll(".work-card").forEach(card=>{
-   const match=!q||card.innerText.toLowerCase().includes(q);
-   card.dataset.searchHidden=match?"0":"1";
-   card.style.display=match?"":"none";
-   if(match)visible++;
+ cards.forEach(card=>{
+   const categoryMatch=category==="all"||card.dataset.mediaCategory===category;
+   const searchMatch=!q||card.innerText.toLowerCase().includes(q);
+   const show=categoryMatch&&searchMatch;
+   card.style.display=show?"":"none";
+   if(show)visible++;
  });
  const count=document.getElementById("resultCount");
- if(count)count.textContent=visible+" resultados";
+ if(count)count.textContent=visible+" de "+cards.length+" piezas";
+ const empty=document.getElementById("portfolioEmpty");
+ if(empty)empty.hidden=visible>0;
 }
+document.querySelectorAll(".portfolio-filter").forEach(button=>button.addEventListener("click",()=>{
+ document.querySelectorAll(".portfolio-filter").forEach(item=>item.classList.remove("active"));
+ button.classList.add("active");
+ applyPortfolioSearch();
+}));
 
 
 const novelTabContent=document.getElementById("novelTabContent");
@@ -1435,20 +1564,65 @@ const workInfo={
   detail:"Este fragmento forma parte de la galería de muestras reales. La producción completa puede incluir desarrollo de historia, diseño de personajes, voces, música y edición.",
   tags:["Novela IA","Miniserie","Producción audiovisual"]
  },
+ "youtube-short-01":{
+  title:"Producción audiovisual",category:"YOUTUBE SHORT · 01",
+  description:"Una muestra de contenido breve y vertical.",
+  detail:"Reproduce la pieza para observar el ritmo, el encuadre y la forma de presentar una idea en pocos segundos.",
+  tags:["YouTube Shorts","Video vertical","Narrativa"],
+  embedUrl:"https://www.youtube-nocookie.com/embed/-o0vcUQKg7A?autoplay=1&rel=0",format:"YouTube Shorts",duration:"Formato vertical",previewLabel:"REPRODUCCIÓN · YOUTUBE",orientation:"portrait"
+ },
+ "youtube-short-02":{
+  title:"Creación audiovisual",category:"YOUTUBE SHORT · 02",
+  description:"Una muestra de creación audiovisual en formato corto.",
+  detail:"Una pieza vertical para explorar recursos visuales y una comunicación breve para plataformas digitales.",
+  tags:["YouTube Shorts","Contenido digital","Video vertical"],
+  embedUrl:"https://www.youtube-nocookie.com/embed/dSE6JdzhgS8?autoplay=1&rel=0",format:"YouTube Shorts",duration:"Formato vertical",previewLabel:"REPRODUCCIÓN · YOUTUBE",orientation:"portrait"
+ },
+ "youtube-short-03":{
+  title:"Historias en formato vertical",category:"YOUTUBE SHORT · 03",
+  description:"Una pieza vertical centrada en la narrativa visual.",
+  detail:"Una muestra para observar cómo una historia puede conectar con la audiencia en una duración breve.",
+  tags:["YouTube Shorts","Storytelling","Video vertical"],
+  embedUrl:"https://www.youtube-nocookie.com/embed/E4sQXuQKNjA?autoplay=1&rel=0",format:"YouTube Shorts",duration:"Formato vertical",previewLabel:"REPRODUCCIÓN · YOUTUBE",orientation:"portrait"
+ },
+ "tiktok-01":{
+  title:"Muestra TikTok 01",category:"TIKTOK · VIDEO 01",
+  description:"Una pieza de contenido vertical publicada en TikTok.",
+  detail:"Reproduce el video dentro de la vista previa de CINEIA. Observa su presentación y lenguaje de formato corto.",
+  tags:["TikTok","Video vertical","Contenido social"],
+  embedUrl:"https://www.tiktok.com/player/v1/7711882751808376086?music_info=1&description=1&autoplay=1",format:"TikTok",duration:"Formato vertical",previewLabel:"REPRODUCCIÓN · TIKTOK",orientation:"portrait"
+ },
+ "tiktok-02":{
+  title:"Muestra TikTok 02",category:"TIKTOK · VIDEO 02",
+  description:"Una pieza de contenido vertical publicada en TikTok.",
+  detail:"Reproduce el video dentro de la vista previa de CINEIA. Observa su presentación y lenguaje de formato corto.",
+  tags:["TikTok","Video vertical","Contenido social"],
+  embedUrl:"https://www.tiktok.com/player/v1/7712272112991358230?music_info=1&description=1&autoplay=1",format:"TikTok",duration:"Formato vertical",previewLabel:"REPRODUCCIÓN · TIKTOK",orientation:"portrait"
+ },
+ "tiktok-03":{
+  title:"Muestra TikTok 03",category:"TIKTOK · VIDEO 03",
+  description:"Una pieza de contenido vertical publicada en TikTok.",
+  detail:"Reproduce el video dentro de la vista previa de CINEIA. Observa su presentación y lenguaje de formato corto.",
+  tags:["TikTok","Video vertical","Contenido social"],
+  embedUrl:"https://www.tiktok.com/player/v1/7712974276084796674?music_info=1&description=1&autoplay=1",format:"TikTok",duration:"Formato vertical",previewLabel:"REPRODUCCIÓN · TIKTOK",orientation:"portrait"
+ },
  "youtube-nueva-muestra":{
   title:"La casa que siempre fue suya",category:"MUESTRA NARRATIVA",
   description:"Una pieza audiovisual narrativa para mostrar cómo una historia puede tomar forma en pantalla.",
   detail:"Reproduce el video completo y observa su tratamiento visual y narrativo. Si buscas una pieza para tu marca, producto o proyecto, podemos desarrollar una propuesta con un enfoque propio.",
-  tags:["Narrativa audiovisual","YouTube","Producción"]
+  tags:["Narrativa audiovisual","YouTube","Producción"],
+  embedUrl:"https://www.youtube-nocookie.com/embed/yczmLhAsrfs?autoplay=1&rel=0",format:"YouTube",duration:"Video completo",previewLabel:"REPRODUCCIÓN · YOUTUBE",orientation:"landscape"
  }
 };
 let activePreviewName="";
 const player=document.getElementById("workPlayer");
 const videoModal=document.getElementById("videoModal");
 const youtubePlayer=document.getElementById("workYoutubePlayer");
+const videoModalCard=videoModal.querySelector(".video-modal");
 function closeWorkPreview(){
  player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();
  youtubePlayer.src="about:blank";youtubePlayer.hidden=true;player.hidden=false;
+ videoModalCard.dataset.orientation="landscape";
  videoModal.classList.remove("show");videoModal.setAttribute("aria-hidden","true");
 }
 document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("click",()=>{
@@ -1459,21 +1633,23 @@ document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("c
  document.getElementById("videoDescription").textContent=info.description;
  document.getElementById("videoDetail").textContent=info.detail;
  document.getElementById("videoTags").innerHTML=info.tags.map(tag=>'<span class="video-info-tag">'+tag+'</span>').join("");
- const isYoutube=name==="youtube-nueva-muestra";
+ const isExternal=Boolean(info.embedUrl);
  const previewLabel=document.getElementById("videoPreviewLabel");
- document.getElementById("videoFormat").textContent=isYoutube?"YouTube":"Avance audiovisual";
- document.getElementById("videoDuration").textContent=isYoutube?"Reproducción completa":"10 segundos";
- previewLabel.textContent=isYoutube?"VIDEO COMPLETO · YOUTUBE":"AVANCE · MÁXIMO 10 SEGUNDOS";
- if(isYoutube){
+ document.getElementById("videoFormat").textContent=info.format||(isExternal?"Reproductor externo":"Video local");
+ document.getElementById("videoDuration").textContent=info.duration||(isExternal?"Reproducción completa":"10 segundos");
+ previewLabel.textContent=info.previewLabel||(isExternal?"REPRODUCCIÓN · VIDEO EXTERNO":"AVANCE · MÁXIMO 10 SEGUNDOS");
+ videoModalCard.dataset.orientation=info.orientation||"landscape";
+ youtubePlayer.title="Reproductor de "+info.title+" — CINEIA STUDIOS";
+ if(isExternal){
   player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();player.hidden=true;
   youtubePlayer.hidden=false;
-  youtubePlayer.src="https://www.youtube-nocookie.com/embed/yczmLhAsrfs?autoplay=1&rel=0";
+  youtubePlayer.src=info.embedUrl;
  }else{
   youtubePlayer.src="about:blank";youtubePlayer.hidden=true;player.hidden=false;
   player.pause();player.src=MEDIA_BASE+name+".mp4";player.poster=MEDIA_BASE+name+".jpg";player.load();player.currentTime=0;
  }
  videoModal.classList.add("show");videoModal.setAttribute("aria-hidden","false");
- if(!isYoutube){const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});}
+ if(!isExternal){const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});}
 }));
 document.getElementById("videoClose").onclick=closeWorkPreview;
 videoModal.addEventListener("click",e=>{if(e.target===videoModal)closeWorkPreview()});
