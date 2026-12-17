@@ -1198,61 +1198,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
    <div><small>¿TIENES UNA IDEA EN MENTE?</small><b>Hagamos que se vea como la imaginaste.</b><p>Cuéntanos qué quieres promocionar, contar o producir. Te ayudamos a aterrizar la idea.</p></div>
    <button class="btn gold" type="button" onclick="selectPromoQuote()">Quiero crear mi video ↗</button>
   </div>
-<div class="novel-hub" id="novelas-ia">
- <div class="wrap">
-  <div class="novel-hub-head">
-   <div>
-    <div class="eyebrow">NUEVA CATEGORÍA · HISTORIAS GENERADAS CON IA</div>
-    <h2>Novelas IA: historias que <em>te atrapan.</em></h2>
-    <p>Explora universos, géneros y personajes. Desarrollamos novelas audiovisuales desde la idea inicial hasta sus capítulos, con una identidad visual propia.</p>
-   </div>
-   <div class="novel-hub-stamp"><span>✦</span><b>CINEIA</b><small>STORY UNIVERSE</small></div>
-  </div>
-  <div class="novel-showcase" id="novelShowcase">
-   <div class="novel-cover">
-    <div class="novel-cover-orbit"></div>
-    <div class="novel-cover-top"><span>CINEIA ORIGINALS</span><span>001 / DEMO</span></div>
-    <div class="novel-cover-center">
-     <small>UNA HISTORIA SOBRE LO QUE NO SE OLVIDA</small>
-     <h3>EL ÚLTIMO<br><em>RECUERDO</em></h3>
-     <span class="novel-cover-rule"></span>
-     <p>CUANDO EL PASADO VUELVE A LLAMAR</p>
-    </div>
-    <div class="novel-cover-bottom"><span>NOVELA IA</span><span>PROYECTO DE PRUEBA</span></div>
-   </div>
-   <div class="novel-story">
-    <div class="novel-story-label"><span class="live-dot"></span> PROYECTO DEMOSTRATIVO · NOVELA IA</div>
-    <h3>El último recuerdo</h3>
-    <p class="novel-logline">Al recibir una carta escrita con su propia letra, una mujer descubre que alguien ha estado reescribiendo los recuerdos de su familia.</p>
-    <div class="novel-tags">
-     <span class="genre-tag tag-romance">Romance</span>
-     <span class="genre-tag tag-drama">Drama</span>
-     <span class="genre-tag tag-suspense">Suspenso</span>
-     <span class="genre-tag tag-format">Miniserie · 6 episodios</span>
-    </div>
-    <div class="novel-tabs" role="tablist" aria-label="Detalles de la novela">
-     <button class="novel-tab active" data-novel-tab="sinopsis" role="tab" aria-selected="true">Sinopsis</button>
-     <button class="novel-tab" data-novel-tab="personajes" role="tab" aria-selected="false">Personajes</button>
-     <button class="novel-tab" data-novel-tab="episodios" role="tab" aria-selected="false">Episodios</button>
-    </div>
-    <div class="novel-tab-content" id="novelTabContent" role="tabpanel">
-     <p>Clara regresa al pueblo donde creció para vender la casa de su madre. Entre fotografías, cintas y cartas, encuentra una confesión que no debería existir. Cada pista abre una versión distinta de su infancia… y una pregunta: ¿qué pasa cuando el recuerdo más querido también es el más peligroso?</p>
-    </div>
-    <div class="novel-actions">
-     <button class="btn novel-primary" id="novelQuote">Quiero crear mi novela ↗</button>
-     <button class="btn novel-secondary" id="novelBrief">Ver ficha del proyecto</button>
-     <button class="btn novel-secondary" type="button" data-preview="novela-01">Ver preview ↗</button>
-    </div>
-    <small class="novel-demo-note">Historia ficticia creada para mostrar cómo podría presentarse una novela de CINEIA. No corresponde a una producción publicada.</small>
-   </div>
-  </div>
-  <div class="novel-empty" id="novelEmpty" hidden>
-   <span>✧</span><b>Estamos preparando historias de esta categoría.</b><p>¿Tienes una idea para este género? Podemos desarrollarla contigo.</p><button class="btn novel-primary" id="novelEmptyQuote">Proponer una historia ↗</button>
-  </div>
-  <div class="novel-bottom-note"><span>✦</span> Los cuatro avances de Novelas IA ya forman parte de la galería audiovisual superior. Explora el filtro «Novelas IA» para reproducirlos.</div>
- </div>
-</div>
-
  </div>
 </section>
 
@@ -1428,53 +1373,11 @@ document.querySelectorAll(".portfolio-filter").forEach(button=>button.addEventLi
 }));
 
 
-const novelTabContent=document.getElementById("novelTabContent");
-const novelTabData={
- sinopsis:'<p>Clara regresa al pueblo donde creció para vender la casa de su madre. Entre fotografías, cintas y cartas, encuentra una confesión que no debería existir. Cada pista abre una versión distinta de su infancia… y una pregunta: ¿qué pasa cuando el recuerdo más querido también es el más peligroso?</p>',
- personajes:'<div class="novel-character-list"><div class="novel-character"><b>Clara · Protagonista</b><span>Vuelve a casa buscando cerrar una etapa y descubre que su historia fue alterada.</span></div><div class="novel-character"><b>Mateo · El regreso</b><span>Un antiguo amor que conoce más de lo que se atreve a contar.</span></div><div class="novel-character"><b>Elena · La madre</b><span>Dejó cartas y señales que conducen al secreto familiar.</span></div><div class="novel-character"><b>Tomás · El testigo</b><span>Guarda la última pieza de una memoria compartida.</span></div></div>',
- episodios:'<div class="novel-episode-list"><div class="novel-episode"><b>01</b><span>La carta que no debía llegar</span></div><div class="novel-episode"><b>02</b><span>Fotografías de otra vida</span></div><div class="novel-episode"><b>03</b><span>El nombre borrado</span></div><div class="novel-episode"><b>04</b><span>Una promesa en silencio</span></div><div class="novel-episode"><b>05</b><span>La memoria prestada</span></div><div class="novel-episode"><b>06</b><span>El último recuerdo</span></div></div>'
-};
-document.querySelectorAll("[data-novel-tab]").forEach(tab=>tab.addEventListener("click",()=>{
- document.querySelectorAll("[data-novel-tab]").forEach(t=>{t.classList.remove("active");t.setAttribute("aria-selected","false")});
- tab.classList.add("active");tab.setAttribute("aria-selected","true");
- novelTabContent.innerHTML=novelTabData[tab.dataset.novelTab]||novelTabData.sinopsis;
-}));
-const novelDemoCard=document.getElementById("novelShowcase");
-const novelEmpty=document.getElementById("novelEmpty");
-document.querySelectorAll("[data-novel-filter]").forEach(btn=>btn.addEventListener("click",()=>{
- document.querySelectorAll("[data-novel-filter]").forEach(b=>b.classList.remove("active"));
- btn.classList.add("active");
- const genre=btn.dataset.novelFilter;
- const mainAvailable=genre==="all"||["romance","drama","suspenso"].includes(genre);
- novelDemoCard.hidden=!mainAvailable;
- let count=0;
- document.querySelectorAll("[data-novel-teaser]").forEach(card=>{
-  const show=genre==="all"||card.dataset.novelGenre.split(/\s+/).includes(genre);
-  card.hidden=!show;if(show)count++;
- });
- const any=mainAvailable||count>0;
- novelEmpty.hidden=any;
- if(!any)novelEmpty.querySelector("b").textContent="Próximamente: "+btn.textContent.trim()+".";
-}));
 function quoteNovel(){
  const novelChoice=[...document.querySelectorAll("#productionChoices .choice")].find(b=>b.textContent.trim().toLowerCase()==="novela");
  if(novelChoice)novelChoice.click();
  go("cotizar");
 }
-document.getElementById("novelQuote").onclick=quoteNovel;
-document.getElementById("novelEmptyQuote").onclick=quoteNovel;
-const novelModal=document.getElementById("novelDetailModal");
-document.getElementById("novelBrief").onclick=()=>{novelModal.classList.add("show");novelModal.setAttribute("aria-hidden","false")};
-document.getElementById("novelDetailClose").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")};
-novelModal.addEventListener("click",e=>{if(e.target===novelModal){novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")}});
-document.getElementById("novelModalQuote").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true");quoteNovel()};
-
-document.querySelectorAll(".novel-real-video").forEach(video=>{
- video.addEventListener("play",()=>{
-  document.querySelectorAll(".novel-real-video").forEach(other=>{if(other!==video)other.pause()});
- });
-});
-
 
 const WA_NUMBER="573017182357"; // WhatsApp oficial de CINEIA STUDIOS (Colombia, formato internacional).
 const styles={
