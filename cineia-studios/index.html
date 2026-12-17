@@ -891,21 +891,99 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .story-result-actions{flex-direction:column;align-items:stretch}
  .story-again,.story-to-quote{width:100%}
 }
+/* CINEIA conversion-focused landing refresh */
+.sales-section{padding:76px 0;background:#161719;color:#fff;border-block:1px solid #26282b}
+.sales-intro{max-width:780px;margin:0 auto 30px;text-align:center}
+.sales-intro .eyebrow{color:#d5bd84}
+.sales-intro h2{font:800 clamp(30px,4vw,45px)/1.08 Roboto,Arial,sans-serif;letter-spacing:-.055em;margin:17px 0 13px;color:#fff}
+.sales-intro h2 em{font-style:normal;color:#e0bf75}
+.sales-intro p{max-width:690px;margin:0 auto;color:#bfc0c2;font-size:12px;line-height:1.85}
+.sales-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sales-step{position:relative;min-height:190px;padding:21px 20px;background:linear-gradient(145deg,#242629,#1c1e20);border:1px solid #ffffff17;border-radius:12px;overflow:hidden}
+.sales-step>span{font-size:8px;letter-spacing:.16em;color:#d5b56d;font-weight:800}
+.sales-step-icon{display:grid;place-items:center;width:37px;height:37px;margin:17px 0 12px;border-radius:10px;background:#d8b8751c;border:1px solid #d8b87555;color:#e6c77f;font-size:17px}
+.sales-step h3{margin:0 0 7px;font-size:16px;color:#fff;letter-spacing:-.025em}
+.sales-step p{margin:0;color:#b5b7ba;font-size:10px;line-height:1.75;max-width:285px}
+.sales-bottom{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-top:17px;padding:19px 21px;background:#f7f6f3;border-radius:11px;color:#292b30}
+.sales-bottom>div{display:flex;flex-direction:column;gap:5px}
+.sales-bottom b{font-size:13px}
+.sales-bottom span{font-size:10px;line-height:1.6;color:#70747a}
+.sales-bottom .btn{flex:none}
+.portfolio .heading h2{max-width:550px}
+.work-card{border-radius:12px;overflow:hidden;background:#171819;border:1px solid #ffffff20;box-shadow:0 12px 30px #0002}
+.work-poster{height:270px}
+.work-meta{min-height:75px}
+.work-disclaimer{color:#9b9ca0}
+.shorts-heading h2{font-size:clamp(28px,3.3vw,38px)}
+.tiktok-section .shorts-footer .btn{min-height:39px;padding:11px 16px;font-size:9px}
+.service-grid .service:nth-child(8) h3{color:#b58c3e}
+@media(max-width:740px){
+ .sales-section{padding:55px 0}
+ .sales-intro{text-align:left;margin-bottom:22px}
+ .sales-intro p{margin:0}
+ .sales-steps{grid-template-columns:1fr;gap:10px}
+ .sales-step{min-height:0;padding:17px}
+ .sales-step-icon{margin:12px 0 10px}
+ .sales-bottom{align-items:stretch;flex-direction:column;padding:17px}
+ .sales-bottom .btn{width:100%}
+ .work-poster{height:210px}
+ .hero-actions .btn{min-height:43px}
+}
 </style>
 </head>
 <body>
 <header><div class="head"><a class="brand" href="#inicio"><b>CINE<span>IA</span></b><small>S T U D I O S</small></a><div class="global-search"><span>⌕</span><input id="globalSearch" type="search" placeholder="Buscar estilos, trabajos o servicios..." aria-label="Buscar en CINEIA"></div><nav class="nav" id="nav"><a href="#portafolio">Portafolio</a><a href="#shorts">YouTube Shorts</a><a href="#tiktok">TikTok</a><a href="#novelas-ia">Novelas IA</a><a href="#laboratorio">Juega</a><a href="#servicios">Servicios</a><a href="#arte-diseno">Arte & diseño</a><a href="#voces">Narraciones</a><a href="#proceso">Proceso</a><a href="#estudio">Estudio</a></nav><button class="btn gold" onclick="go('cotizar')">Cotizar ↗</button><button class="menu" id="menu" aria-label="Abrir menú">☰</button></div></header>
 <main>
-<section class="hero" id="inicio"><div class="wrap hero-layout"><div class="hero-content"><div class="eyebrow">ESTUDIO DE PRODUCCIÓN AUDIOVISUAL</div><div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div><h1>Ideas que se convierten<br><em>en historias visuales.</em></h1><p class="hero-copy">Películas, series, animaciones y producciones para marcas. Explora estilos, mira nuestras muestras y configura el proyecto que tienes en mente.</p><div class="hero-actions"><button class="btn gold" onclick="go('portafolio')">Explorar trabajos <span>↗</span></button><button class="btn outline" onclick="go('cotizar')">Solicitar cotización</button></div><div class="hero-tags"><span>Animación 3D</span><span>2.5D</span><span>Anime</span><span>Cine realista</span><span>Publicidad</span></div></div><div class="hero-showreel"><div class="showreel-frame"><div class="showreel-chip"><i></i> CINEIA · SHOWREEL</div><div class="showreel-copy"><small>CREATIVIDAD + TECNOLOGÍA</small><b>Tu próximo<br>universo comienza aquí.</b><button onclick="go('portafolio')" aria-label="Explorar trabajos">▶</button></div></div><div class="showreel-caption"><span>PORTAFOLIO AUDIOVISUAL</span><span>01 — 06</span></div></div></div></section>
-<div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>HISTORIAS QUE DEJAN HUELLA.</span></strong><div class="strip-divider"></div><p>Combinamos tecnología, dirección creativa y narrativa audiovisual para transformar conceptos en experiencias que se ven y se sienten como cine.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
-<section class="section portfolio" id="portafolio"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">01 / UNIVERSOS VISUALES</div><h2>Explora nuestro <em>portafolio.</em></h2></div><p>Explora nuestras muestras audiovisuales reales. Pulsa cualquier pieza para ver su preview, conocer el enfoque creativo y solicitar una producción similar.</p></div>
-<div class="work-heading"><div class="eyebrow gold-eye">MUESTRAS SELECCIONADAS</div><p>Una muestra audiovisual seleccionada. Abre la tarjeta para ver el video completo y sus detalles.</p></div>
+<section class="hero" id="inicio">
+ <div class="wrap hero-layout">
+  <div class="hero-content">
+   <div class="eyebrow">PRODUCCIÓN AUDIOVISUAL PARA MARCAS, CREADORES Y NEGOCIOS</div>
+   <div class="hero-brandline"><span class="hero-logo">CINE<span>IA</span></span><span class="hero-studios">S T U D I O S</span></div>
+   <h1>Que tu marca se vea.<br><em>Que tu mensaje conecte.</em></h1>
+   <p class="hero-copy">Creamos videos publicitarios, reels, trailers y piezas narrativas con estética cinematográfica e inteligencia artificial. Convertimos tu idea en un mensaje visual pensado para atraer atención, mostrar el valor de tu oferta y motivar el siguiente paso.</p>
+   <div class="hero-actions">
+    <button class="btn gold" onclick="selectPromoQuote()">Quiero promocionar mi marca <span>↗</span></button>
+    <button class="btn outline" onclick="go('portafolio')">Ver muestras reales</button>
+   </div>
+   <div class="hero-tags"><span>Videos publicitarios</span><span>Reels & Shorts</span><span>Producción con IA</span><span>Narrativa cinematográfica</span></div>
+  </div>
+  <div class="hero-showreel">
+   <div class="showreel-frame">
+    <div class="showreel-chip"><i></i> DE LA IDEA A LA PANTALLA</div>
+    <div class="showreel-copy"><small>ESTRATEGIA · CREATIVIDAD · PRODUCCIÓN</small><b>Una historia clara.<br>Una imagen que atrapa.</b><button onclick="go('portafolio')" aria-label="Ver muestras audiovisuales">▶</button></div>
+   </div>
+   <div class="showreel-caption"><span>PUBLICIDAD · REDES · HISTORIAS</span><span>CINEIA STUDIOS</span></div>
+  </div>
+ </div>
+</section>
+<div class="strip"><div class="wrap strip-grid"><strong>IDEAS QUE COBRAN VIDA.<br><span>MENSAJES QUE MUEVEN A LA ACCIÓN.</span></strong><div class="strip-divider"></div><p>Unimos estrategia creativa, narrativa y producción audiovisual para que tu producto, servicio o historia tenga una presentación que merezca atención.</p><div class="price"><small>PRODUCCIONES DESDE</small><b>$5 <span>USD</span></b><small>POR MINUTO · REFERENCIA BASE</small></div></div></div>
+<section class="sales-section" id="propuesta">
+ <div class="wrap">
+  <div class="sales-intro">
+   <div class="eyebrow">NO SOLO HACEMOS VIDEOS · DISEÑAMOS EL MENSAJE</div>
+   <h2>Tu video necesita un objetivo.<br><em>Y una razón para ser visto.</em></h2>
+   <p>Antes de producir, definimos qué quieres conseguir: presentar un producto, explicar un servicio, lanzar una marca, atraer consultas o contar una historia que conecte con tu audiencia.</p>
+  </div>
+  <div class="sales-steps">
+   <article class="sales-step"><span>01 / ATENCIÓN</span><div class="sales-step-icon">✦</div><h3>Detén el scroll</h3><p>Un inicio visual y un mensaje claro para despertar curiosidad desde los primeros segundos.</p></article>
+   <article class="sales-step"><span>02 / INTERÉS</span><div class="sales-step-icon">◈</div><h3>Muestra el valor</h3><p>Presentamos tu producto, servicio o idea con imágenes, ritmo y una historia fácil de entender.</p></article>
+   <article class="sales-step"><span>03 / ACCIÓN</span><div class="sales-step-icon">↗</div><h3>Guía el siguiente paso</h3><p>Terminamos con una invitación concreta: escribirte, cotizar, reservar, comprar o conocer más.</p></article>
+  </div>
+  <div class="sales-bottom">
+   <div><b>¿Qué necesitas promocionar?</b><span>Cuéntanos el objetivo. Nosotros te ayudamos a convertirlo en una propuesta audiovisual.</span></div>
+   <button class="btn gold" onclick="selectPromoQuote()">Crear mi video publicitario ↗</button>
+  </div>
+ </div>
+</section>
+
+<section class="section portfolio" id="portafolio"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">01 / MUESTRAS EN PANTALLA</div><h2>Mira lo que podemos <em>crear contigo.</em></h2></div><p>Explora ejemplos de narrativa y contenido audiovisual. Cada proyecto se plantea según tu objetivo, tu audiencia y el canal donde quieres publicarlo.</p></div>
+<div class="work-heading"><div class="eyebrow gold-eye">MUESTRA DESTACADA · YOUTUBE</div><p>Reproduce la pieza, observa el lenguaje visual y dinos qué te gustaría contar.</p></div>
 <div class="work-showcase">
   <article class="work-card" data-cat="youtube">
    <button class="work-poster" data-preview="youtube-nueva-muestra" style="--poster:url('https://img.youtube.com/vi/yczmLhAsrfs/hqdefault.jpg')" aria-label="Ver preview de nueva muestra audiovisual en YouTube">
     <span class="work-badge">VIDEO · YOUTUBE</span><span class="work-play">▶</span><span class="work-preview-label">VER PREVIEW</span><span class="work-watermark">CINEIA STUDIOS</span>
    </button>
-   <div class="work-meta"><div><h3>Nueva muestra audiovisual</h3><p>Video completo reproducible desde YouTube.</p></div><span>YOUTUBE</span></div>
+   <div class="work-meta"><div><h3>La casa que siempre fue suya</h3><p>Muestra narrativa audiovisual. Reprodúcela para conocer la pieza completa.</p></div><span>YOUTUBE</span></div>
   </article>
 </div>
 <div class="work-disclaimer">Las muestras se presentan como referencias audiovisuales. Los nombres, marcas o interfaces que aparezcan dentro de los videos pertenecen a sus respectivos titulares y no implican una relación comercial o patrocinio.</div>
@@ -914,8 +992,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <section class="shorts-section" id="shorts">
  <div class="wrap">
   <div class="heading shorts-heading">
-   <div><div class="eyebrow">CONTENIDO EN MOVIMIENTO · YOUTUBE</div><h2>Conoce nuestro trabajo en <em>formato Short.</em></h2></div>
-   <p>Una selección de piezas audiovisuales publicadas en YouTube. Reproduce cada video aquí o ábrelo directamente en su plataforma.</p>
+   <div><div class="eyebrow">CONTENIDO VERTICAL · YOUTUBE</div><h2>Ideas que se cuentan en <em>segundos.</em></h2></div>
+   <p>Explora ejemplos de ritmo, encuadre y narración en formato corto. Un formato pensado para captar atención y llevar el mensaje directo a tu audiencia.</p>
   </div>
   <div class="shorts-grid">
    <article class="short-card">
@@ -939,8 +1017,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <section class="shorts-section tiktok-section" id="tiktok">
  <div class="wrap">
   <div class="heading shorts-heading">
-   <div><div class="eyebrow">CONTENIDO EN MOVIMIENTO · TIKTOK</div><h2>Más contenido en <em>TikTok.</em></h2></div>
-   <p>Una selección de videos publicados en TikTok. Reprodúcelos aquí o ábrelos directamente en su publicación original.</p>
+   <div><div class="eyebrow">FORMATO VERTICAL · TIKTOK</div><h2>Contenido que pide <em>ser descubierto.</em></h2></div>
+   <p>Una selección de videos verticales para explorar recursos de ritmo, presentación y narrativa. Mira las piezas y conversemos sobre la idea que quieres comunicar.</p>
   </div>
   <div class="shorts-grid">
    <article class="short-card">
@@ -956,7 +1034,7 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
     <div class="short-card-info"><div><small>TIKTOK · VIDEO 03</small><h3>Muestra de TikTok 03</h3></div></div>
    </article>
   </div>
-  <div class="shorts-footer"><span>¿Quieres una producción con este lenguaje visual?</span><a href="#cotizar">Cuéntanos tu idea ↗</a></div>
+  <div class="shorts-footer"><span>¿Tienes un producto, servicio o historia para mostrar?</span><button class="btn gold" type="button" onclick="selectPromoQuote()">Hablemos de tu video ↗</button></div>
  </div>
 </section>
 
@@ -1124,7 +1202,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <div class="service"><span>05</span><div><h3>Trailers & avances</h3><p>Piezas promocionales que despiertan curiosidad y anticipación.</p></div><b>↗</b></div>
 <div class="service"><span>06</span><div><h3>Videoclips & contenido</h3><p>Producciones visuales para música, creadores y plataformas digitales.</p></div><b>↗</b></div>
 <div class="service"><span>07</span><div><h3>Guiones & adaptaciones</h3><p>Desarrollo de historias originales o adaptación del material del cliente.</p></div><b>↗</b></div>
-<div class="service"><span>08</span><div><h3>Publicidad para marcas</h3><p>Videos de producto, campañas, explicadores y piezas corporativas.</p></div><b>↗</b></div>
+<div class="service"><span>08</span><div><h3>Videos publicitarios para negocios</h3><p>Piezas para presentar productos, explicar servicios y motivar consultas o compras.</p></div><b>↗</b></div>
+<div class="service"><span>09</span><div><h3>Reels, Shorts & TikTok</h3><p>Contenido vertical adaptado al ritmo y a la forma de consumo de las redes sociales.</p></div><b>↗</b></div>
 </div></div></section>
 
 <section class="art-expansion" id="arte-diseno">
@@ -1150,9 +1229,9 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 <section class="section process" id="proceso"><div class="wrap"><div class="heading"><div><div class="eyebrow gold-eye">04 / DEL CONCEPTO A LA PANTALLA</div><h2>Así hacemos <em>que suceda.</em></h2></div><p>Un proceso claro para que sepas qué ocurre con tu proyecto en cada etapa.</p></div><div class="steps">
 <div class="step"><span class="num">01</span><h3>Nos cuentas tu idea</h3><p>Escuchamos tu concepto, referencias, objetivos y público.</p></div><div class="step"><span class="num">02</span><h3>Damos forma al guion</h3><p>Definimos estructura, tono, personajes y lenguaje visual.</p></div><div class="step"><span class="num">03</span><h3>Producimos con IA</h3><p>Construimos escenas, animación, voces y recursos visuales.</p></div><div class="step"><span class="num">04</span><h3>Editamos y afinamos</h3><p>Revisamos ritmo, continuidad, sonido y detalles acordados.</p></div><div class="step"><span class="num">05</span><h3>Entregamos tu pieza</h3><p>Recibes el material final en el formato definido para tu proyecto.</p></div>
 </div></div></section>
-<section class="quote" id="cotizar"><div class="wrap quote-layout"><div class="quote-intro"><div class="eyebrow gold-eye">05 / EMPECEMOS A CREAR</div><h2>Tu próxima historia<br>empieza <em>aquí.</em></h2><p>Configura una primera idea y envíanos los detalles para que nuestro equipo pueda evaluarla.</p><div class="price-box"><small>INVERSIÓN BASE DE REFERENCIA</small><b>$5 <span>USD / MIN</span></b><p>El valor final se determina según la complejidad y los requerimientos de cada producción.</p></div></div>
+<section class="quote" id="cotizar"><div class="wrap quote-layout"><div class="quote-intro"><div class="eyebrow gold-eye">05 / CONVIRTAMOS TU IDEA EN VIDEO</div><h2>Cuéntanos qué quieres <em>lograr.</em></h2><p>¿Buscas más atención para tu marca, presentar un producto o producir una historia? Déjanos los datos esenciales y prepararemos una propuesta según tu objetivo.</p><div class="price-box"><small>INVERSIÓN BASE DE REFERENCIA</small><b>$5 <span>USD / MIN</span></b><p>El valor final se determina según la complejidad y los requerimientos de cada producción.</p></div></div>
 <form class="quote-form" id="quoteForm"><div class="form-top"><span>CONFIGURADOR DE PROYECTO</span><span>01 — 07</span></div>
-<div class="form-title"><span>01</span><b>¿Qué quieres producir?</b></div><div class="choices" id="productionChoices"><button type="button" class="choice active">Cortometraje</button><button type="button" class="choice">Película</button><button type="button" class="choice">Serie</button><button type="button" class="choice">Novela</button><button type="button" class="choice">Video publicitario</button><button type="button" class="choice">Trailer</button><button type="button" class="choice">Videoclip</button><button type="button" class="choice">Animación</button><button type="button" class="choice">Otro</button></div>
+<div class="form-title"><span>01</span><b>¿Qué quieres producir?</b></div><div class="choices" id="productionChoices"><button type="button" class="choice">Cortometraje</button><button type="button" class="choice">Película</button><button type="button" class="choice">Serie</button><button type="button" class="choice">Novela</button><button type="button" class="choice active">Video publicitario</button><button type="button" class="choice">Trailer</button><button type="button" class="choice">Videoclip</button><button type="button" class="choice">Animación</button><button type="button" class="choice">Otro</button></div>
 <div class="form-title"><span>02</span><b>Selecciona el estilo visual</b></div><select class="field" id="style"><option value="3d">Animación 3D</option><option value="25d">Animación 2.5D</option><option value="2d">Animación 2D</option><option value="anime">Anime</option><option value="real">Realismo cinematográfico</option><option value="lowpoly">Low Poly & Dioramas</option><option value="kids">Animación infantil</option><option value="motion">Motion & publicidad</option><option value="fantasy">Fantasía & ciencia ficción</option></select><div class="selected"><img id="styleImg" src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=300&q=75" alt=""><div><small>ESTILO SELECCIONADO</small><b id="styleName">Animación 3D</b></div></div>
 <div class="rows"><label>03 · Duración estimada<select class="field" id="duration"><option value="15">15 segundos</option><option value="30">30 segundos</option><option value="60" selected>1 minuto</option><option value="180">3 minutos</option><option value="300">5 minutos</option><option value="600">10 minutos</option><option value="900">15 minutos</option></select></label><label>04 · Desarrollo del guion<select class="field" id="script"><option>Tengo una idea y quiero desarrollarla</option><option>Ya tengo mi guion</option><option>Necesito un guion desde cero</option></select></label></div>
 <div class="rows"><label>05 · Narración<select class="field" id="voice"><option>Narración cinematográfica masculina</option><option>Narración cinematográfica femenina</option><option>Voz documental</option><option>Voz comercial</option><option>Voz épica / tráiler</option><option>Voz de suspenso y tráiler</option><option>Sin narración</option><option>Quiero escuchar opciones</option></select></label><label>06 · Complejidad<select class="field" id="complexity"><option>Básica</option><option selected>Intermedia</option><option>Avanzada</option><option>Cinematográfica premium</option></select></label></div>
@@ -1280,7 +1359,15 @@ const styles={
  "motion":["Motion & publicidad","https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=600&q=80","Videos comerciales, productos, logos y explicadores."],
  "fantasy":["Fantasía & ciencia ficción","https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=80","Criaturas, mundos imposibles y universos futuristas."]
 };
-let production="Cortometraje";
+let production="Video publicitario";
+function selectPromoQuote(){
+ production="Video publicitario";
+ document.querySelectorAll("#productionChoices .choice").forEach(button=>{
+  const selected=button.textContent.trim()==="Video publicitario";
+  button.classList.toggle("active",selected);
+ });
+ go("cotizar");
+}
 function go(id){document.getElementById(id).scrollIntoView({behavior:"smooth"});document.getElementById("nav").classList.remove("open")}
 function notify(msg){const t=document.getElementById("toast");t.textContent=msg;t.classList.add("show");clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.classList.remove("show"),4200)}
 document.getElementById("menu").onclick=()=>document.getElementById("nav").classList.toggle("open");
@@ -1349,10 +1436,10 @@ const workInfo={
   tags:["Novela IA","Miniserie","Producción audiovisual"]
  },
  "youtube-nueva-muestra":{
-  title:"Nueva muestra audiovisual",category:"MUESTRA DE YOUTUBE",
-  description:"Una nueva pieza audiovisual añadida al portafolio de CINEIA STUDIOS. Reprodúcela desde el reproductor integrado para conocer el contenido original.",
-  detail:"Este video se reproduce directamente desde YouTube dentro de la ficha de vista previa. El título y la descripción se mantienen neutrales para no atribuirle un tema que no se pudo verificar desde el enlace.",
-  tags:["YouTube","Video completo","Portafolio"]
+  title:"La casa que siempre fue suya",category:"MUESTRA NARRATIVA",
+  description:"Una pieza audiovisual narrativa para mostrar cómo una historia puede tomar forma en pantalla.",
+  detail:"Reproduce el video completo y observa su tratamiento visual y narrativo. Si buscas una pieza para tu marca, producto o proyecto, podemos desarrollar una propuesta con un enfoque propio.",
+  tags:["Narrativa audiovisual","YouTube","Producción"]
  }
 };
 let activePreviewName="";
