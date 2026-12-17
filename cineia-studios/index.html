@@ -1026,6 +1026,197 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
  .portfolio-show-card,.video-modal-bg.show,.video-modal{animation:none!important;transition:none!important}
  .portfolio-card-trigger:before,.portfolio-card-center,.portfolio-card-play{transition:none!important}
 }
+
+/* CINEIA editorial portfolio direction */
+.portfolio-unified{
+ background:#08090b!important;
+ color:#f4f1ea;
+ padding-top:58px!important;
+ padding-bottom:84px!important;
+}
+.portfolio-editorial-masthead{
+ display:grid;
+ grid-template-columns:1fr auto 1fr;
+ align-items:center;
+ gap:14px;
+ padding:13px 0 17px;
+ border-bottom:1px solid #ffffff36;
+ color:#d8d2c8;
+}
+.portfolio-editorial-masthead>span,
+.portfolio-editorial-masthead>small{
+ font-size:7px;
+ font-weight:700;
+ letter-spacing:.18em;
+ color:#a8a39b;
+}
+.portfolio-editorial-masthead>small{text-align:right}
+.portfolio-editorial-masthead>b{
+ font:500 clamp(23px,4.2vw,42px)/1 Georgia,"Times New Roman",serif;
+ letter-spacing:.035em;
+ color:#f2efe9;
+ text-align:center;
+ white-space:nowrap;
+}
+.portfolio-editorial-subline{
+ display:flex;
+ justify-content:space-between;
+ gap:12px;
+ padding:12px 0 31px;
+ color:#a29b8f;
+ font-size:7px;
+ font-weight:800;
+ letter-spacing:.17em;
+}
+.portfolio-unified-heading{
+ align-items:end;
+ margin-bottom:24px!important;
+}
+.portfolio-unified-heading h2{
+ color:#f5f2ec!important;
+ font:500 clamp(33px,4.5vw,49px)/1.05 Georgia,"Times New Roman",serif!important;
+ letter-spacing:-.035em!important;
+}
+.portfolio-unified-heading h2 em{
+ color:#d4b77b!important;
+ font-style:italic!important;
+}
+.portfolio-unified-heading>p{color:#b0aca5!important;max-width:380px}
+.portfolio-filter-row{margin:26px 0 20px!important}
+.portfolio-filter{
+ background:#111316!important;
+ border-color:#34363a!important;
+ color:#d3cec5!important;
+}
+.portfolio-filter span{background:#282a2e!important;color:#c7c1b6!important}
+.portfolio-filter.active{background:#e0c68f!important;border-color:#e0c68f!important;color:#171717!important}
+.portfolio-filter.active span{background:#b29862!important;color:#171717!important}
+.portfolio-unified-grid{
+ grid-template-columns:repeat(12,minmax(0,1fr))!important;
+ grid-auto-rows:minmax(100px,auto);
+ gap:12px!important;
+}
+.portfolio-show-card{
+ border:1px solid #303136!important;
+ border-radius:2px!important;
+ background:#111316!important;
+ box-shadow:none!important;
+}
+.portfolio-show-card:hover{
+ transform:translateY(-3px)!important;
+ border-color:#a88d5d!important;
+ box-shadow:0 15px 35px #0008!important;
+}
+.portfolio-show-card:nth-child(1){grid-column:span 7;grid-row:span 3}
+.portfolio-show-card:nth-child(2),
+.portfolio-show-card:nth-child(3){grid-column:span 5;grid-row:span 1}
+.portfolio-show-card:nth-child(4),
+.portfolio-show-card:nth-child(5),
+.portfolio-show-card:nth-child(6){grid-column:span 4}
+.portfolio-show-card:nth-child(n+7){grid-column:span 3}
+.portfolio-card-trigger{
+ height:100%!important;
+ min-height:172px;
+ aspect-ratio:auto!important;
+ background:#17191d!important;
+}
+.portfolio-show-card:nth-child(1) .portfolio-card-trigger{min-height:430px}
+.portfolio-show-card:nth-child(2) .portfolio-card-trigger,
+.portfolio-show-card:nth-child(3) .portfolio-card-trigger{min-height:205px}
+.portfolio-card-trigger:before{
+ z-index:0!important;
+ background-position:center!important;
+ background-size:cover!important;
+}
+.portfolio-card-trigger:after{
+ z-index:1!important;
+ background:linear-gradient(180deg,#05060720 0%,transparent 30%,#050607bd 100%)!important;
+}
+.portfolio-card-top,
+.portfolio-card-center,
+.portfolio-card-watermark,
+.portfolio-card-art-number,
+.portfolio-card-art-word{z-index:2!important}
+.portfolio-card-top b{
+ border-radius:1px!important;
+ background:#090a0cce!important;
+ color:#f0e7d4!important;
+}
+.portfolio-card-center{gap:9px}
+.portfolio-card-play{
+ border-radius:50%!important;
+ background:#e1c58b!important;
+ border-color:#e1c58b!important;
+ color:#171717!important;
+}
+.portfolio-card-info{
+ background:#111316!important;
+ min-height:76px!important;
+ padding:13px 14px!important;
+}
+.portfolio-card-info small{color:#d1b578!important}
+.portfolio-card-info h3{color:#f0eee8!important;font:500 13px/1.25 Georgia,"Times New Roman",serif!important}
+.portfolio-card-info p{color:#aaa7a0!important}
+.portfolio-card-arrow{border-color:#3b3c3e!important;color:#d7ba80!important}
+.portfolio-search-row .discovery-search{background:#111316!important;border-color:#36383c!important}
+.portfolio-search-row .discovery-search input{color:#f4f1ea!important}
+.portfolio-search-row .result-count{color:#aaa49b!important}
+.portfolio-conversion{
+ background:#151619!important;
+ border-color:#34363a!important;
+ border-radius:2px!important;
+}
+.portfolio-conversion b{color:#f4f1ea!important}
+.portfolio-conversion p{color:#aaa7a0!important}
+.portfolio-conversion small{color:#d1b578!important}
+.portfolio-empty{border-color:#424248!important;color:#c0bbb2!important}
+.video-modal-bg{z-index:200!important}
+.video-modal-bg.show{display:grid!important;animation:portfolioBackdropIn .25s ease both}
+.video-modal{animation:portfolioPreviewIn .45s cubic-bezier(.2,.8,.2,1) both}
+.video-stage iframe{display:block!important}
+.video-stage iframe[hidden]{display:none!important}
+.video-stage video[hidden]{display:none!important}
+@media(max-width:900px){
+ .portfolio-unified-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+ .portfolio-show-card:nth-child(1){grid-column:span 6;grid-row:span 2}
+ .portfolio-show-card:nth-child(2),
+ .portfolio-show-card:nth-child(3){grid-column:span 3}
+ .portfolio-show-card:nth-child(n+4){grid-column:span 2}
+ .portfolio-show-card:nth-child(1) .portfolio-card-trigger{min-height:340px}
+}
+@media(max-width:600px){
+ .portfolio-unified{padding-top:35px!important}
+ .portfolio-editorial-masthead{grid-template-columns:1fr auto;gap:8px}
+ .portfolio-editorial-masthead>b{grid-column:1/-1;grid-row:1;font-size:28px}
+ .portfolio-editorial-masthead>span{grid-column:1;grid-row:2}
+ .portfolio-editorial-masthead>small{grid-column:2;grid-row:2}
+ .portfolio-editorial-subline{padding:10px 0 23px;font-size:6px}
+ .portfolio-unified-heading h2{font-size:34px!important}
+ .portfolio-unified-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}
+ .portfolio-show-card:nth-child(1){grid-column:span 2;grid-row:span 1}
+ .portfolio-show-card:nth-child(2),
+ .portfolio-show-card:nth-child(3),
+ .portfolio-show-card:nth-child(n+4){grid-column:span 1;grid-row:span 1}
+ .portfolio-show-card:nth-child(1) .portfolio-card-trigger{min-height:230px}
+ .portfolio-show-card:nth-child(2) .portfolio-card-trigger,
+ .portfolio-show-card:nth-child(3) .portfolio-card-trigger{min-height:160px}
+ .portfolio-card-trigger{min-height:155px}
+ .portfolio-card-info{min-height:80px!important;padding:10px!important}
+ .portfolio-card-info h3{font-size:11px!important}
+ .portfolio-card-info p{font-size:8px!important}
+ .portfolio-card-top{gap:4px}
+ .portfolio-card-top b{font-size:5px;padding:5px 6px}
+ .portfolio-card-top i{font-size:5px}
+ .portfolio-card-play{width:36px;height:36px}
+ .portfolio-card-center>b{font-size:6px}
+ .portfolio-conversion{margin-top:20px!important}
+}
+
+.video-modal-bg{display:none}
+.video-modal-bg.show{display:grid!important}
+.video-stage video{position:relative;z-index:1}
+.video-stage iframe{position:relative;z-index:1}
+.video-overlay-watermark{z-index:4}
 </style>
 </head>
 <body>
@@ -1075,10 +1266,16 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 
 <section class="section portfolio portfolio-unified" id="portafolio">
  <div class="wrap">
+  <div class="portfolio-editorial-masthead">
+   <span>INDEPENDENT AUDIOVISUAL STUDIO</span>
+   <b>CINEIA STUDIOS</b>
+   <small>FILM · STORIES · MOTION · AI</small>
+  </div>
+  <div class="portfolio-editorial-subline"><span>SELECTED MOVING IMAGES</span><span>PORTFOLIO / 2026</span></div>
   <div class="portfolio-unified-heading">
    <div>
     <div class="eyebrow gold-eye">CINEIA STUDIOS · SHOWREEL</div>
-    <h2>Un solo lugar.<br><em>Todo lo que podemos crear.</em></h2>
+    <h2>Historias en movimiento.<br><em>Ideas que dejan huella.</em></h2>
    </div>
    <p>Historias, contenido vertical y piezas creadas con IA. Explora el trabajo, reproduce cada muestra y descubre cómo podemos transformar tu idea en una producción audiovisual.</p>
   </div>
@@ -1198,61 +1395,6 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
    <div><small>¿TIENES UNA IDEA EN MENTE?</small><b>Hagamos que se vea como la imaginaste.</b><p>Cuéntanos qué quieres promocionar, contar o producir. Te ayudamos a aterrizar la idea.</p></div>
    <button class="btn gold" type="button" onclick="selectPromoQuote()">Quiero crear mi video ↗</button>
   </div>
-<div class="novel-hub" id="novelas-ia">
- <div class="wrap">
-  <div class="novel-hub-head">
-   <div>
-    <div class="eyebrow">NUEVA CATEGORÍA · HISTORIAS GENERADAS CON IA</div>
-    <h2>Novelas IA: historias que <em>te atrapan.</em></h2>
-    <p>Explora universos, géneros y personajes. Desarrollamos novelas audiovisuales desde la idea inicial hasta sus capítulos, con una identidad visual propia.</p>
-   </div>
-   <div class="novel-hub-stamp"><span>✦</span><b>CINEIA</b><small>STORY UNIVERSE</small></div>
-  </div>
-  <div class="novel-showcase" id="novelShowcase">
-   <div class="novel-cover">
-    <div class="novel-cover-orbit"></div>
-    <div class="novel-cover-top"><span>CINEIA ORIGINALS</span><span>001 / DEMO</span></div>
-    <div class="novel-cover-center">
-     <small>UNA HISTORIA SOBRE LO QUE NO SE OLVIDA</small>
-     <h3>EL ÚLTIMO<br><em>RECUERDO</em></h3>
-     <span class="novel-cover-rule"></span>
-     <p>CUANDO EL PASADO VUELVE A LLAMAR</p>
-    </div>
-    <div class="novel-cover-bottom"><span>NOVELA IA</span><span>PROYECTO DE PRUEBA</span></div>
-   </div>
-   <div class="novel-story">
-    <div class="novel-story-label"><span class="live-dot"></span> PROYECTO DEMOSTRATIVO · NOVELA IA</div>
-    <h3>El último recuerdo</h3>
-    <p class="novel-logline">Al recibir una carta escrita con su propia letra, una mujer descubre que alguien ha estado reescribiendo los recuerdos de su familia.</p>
-    <div class="novel-tags">
-     <span class="genre-tag tag-romance">Romance</span>
-     <span class="genre-tag tag-drama">Drama</span>
-     <span class="genre-tag tag-suspense">Suspenso</span>
-     <span class="genre-tag tag-format">Miniserie · 6 episodios</span>
-    </div>
-    <div class="novel-tabs" role="tablist" aria-label="Detalles de la novela">
-     <button class="novel-tab active" data-novel-tab="sinopsis" role="tab" aria-selected="true">Sinopsis</button>
-     <button class="novel-tab" data-novel-tab="personajes" role="tab" aria-selected="false">Personajes</button>
-     <button class="novel-tab" data-novel-tab="episodios" role="tab" aria-selected="false">Episodios</button>
-    </div>
-    <div class="novel-tab-content" id="novelTabContent" role="tabpanel">
-     <p>Clara regresa al pueblo donde creció para vender la casa de su madre. Entre fotografías, cintas y cartas, encuentra una confesión que no debería existir. Cada pista abre una versión distinta de su infancia… y una pregunta: ¿qué pasa cuando el recuerdo más querido también es el más peligroso?</p>
-    </div>
-    <div class="novel-actions">
-     <button class="btn novel-primary" id="novelQuote">Quiero crear mi novela ↗</button>
-     <button class="btn novel-secondary" id="novelBrief">Ver ficha del proyecto</button>
-     <button class="btn novel-secondary" type="button" data-preview="novela-01">Ver preview ↗</button>
-    </div>
-    <small class="novel-demo-note">Historia ficticia creada para mostrar cómo podría presentarse una novela de CINEIA. No corresponde a una producción publicada.</small>
-   </div>
-  </div>
-  <div class="novel-empty" id="novelEmpty" hidden>
-   <span>✧</span><b>Estamos preparando historias de esta categoría.</b><p>¿Tienes una idea para este género? Podemos desarrollarla contigo.</p><button class="btn novel-primary" id="novelEmptyQuote">Proponer una historia ↗</button>
-  </div>
-  <div class="novel-bottom-note"><span>✦</span> Los cuatro avances de Novelas IA ya forman parte de la galería audiovisual superior. Explora el filtro «Novelas IA» para reproducirlos.</div>
- </div>
-</div>
-
  </div>
 </section>
 
@@ -1428,53 +1570,11 @@ document.querySelectorAll(".portfolio-filter").forEach(button=>button.addEventLi
 }));
 
 
-const novelTabContent=document.getElementById("novelTabContent");
-const novelTabData={
- sinopsis:'<p>Clara regresa al pueblo donde creció para vender la casa de su madre. Entre fotografías, cintas y cartas, encuentra una confesión que no debería existir. Cada pista abre una versión distinta de su infancia… y una pregunta: ¿qué pasa cuando el recuerdo más querido también es el más peligroso?</p>',
- personajes:'<div class="novel-character-list"><div class="novel-character"><b>Clara · Protagonista</b><span>Vuelve a casa buscando cerrar una etapa y descubre que su historia fue alterada.</span></div><div class="novel-character"><b>Mateo · El regreso</b><span>Un antiguo amor que conoce más de lo que se atreve a contar.</span></div><div class="novel-character"><b>Elena · La madre</b><span>Dejó cartas y señales que conducen al secreto familiar.</span></div><div class="novel-character"><b>Tomás · El testigo</b><span>Guarda la última pieza de una memoria compartida.</span></div></div>',
- episodios:'<div class="novel-episode-list"><div class="novel-episode"><b>01</b><span>La carta que no debía llegar</span></div><div class="novel-episode"><b>02</b><span>Fotografías de otra vida</span></div><div class="novel-episode"><b>03</b><span>El nombre borrado</span></div><div class="novel-episode"><b>04</b><span>Una promesa en silencio</span></div><div class="novel-episode"><b>05</b><span>La memoria prestada</span></div><div class="novel-episode"><b>06</b><span>El último recuerdo</span></div></div>'
-};
-document.querySelectorAll("[data-novel-tab]").forEach(tab=>tab.addEventListener("click",()=>{
- document.querySelectorAll("[data-novel-tab]").forEach(t=>{t.classList.remove("active");t.setAttribute("aria-selected","false")});
- tab.classList.add("active");tab.setAttribute("aria-selected","true");
- novelTabContent.innerHTML=novelTabData[tab.dataset.novelTab]||novelTabData.sinopsis;
-}));
-const novelDemoCard=document.getElementById("novelShowcase");
-const novelEmpty=document.getElementById("novelEmpty");
-document.querySelectorAll("[data-novel-filter]").forEach(btn=>btn.addEventListener("click",()=>{
- document.querySelectorAll("[data-novel-filter]").forEach(b=>b.classList.remove("active"));
- btn.classList.add("active");
- const genre=btn.dataset.novelFilter;
- const mainAvailable=genre==="all"||["romance","drama","suspenso"].includes(genre);
- novelDemoCard.hidden=!mainAvailable;
- let count=0;
- document.querySelectorAll("[data-novel-teaser]").forEach(card=>{
-  const show=genre==="all"||card.dataset.novelGenre.split(/\s+/).includes(genre);
-  card.hidden=!show;if(show)count++;
- });
- const any=mainAvailable||count>0;
- novelEmpty.hidden=any;
- if(!any)novelEmpty.querySelector("b").textContent="Próximamente: "+btn.textContent.trim()+".";
-}));
 function quoteNovel(){
- const novelChoice=[...document.querySelectorAll("#productionChoices .choice")].find(b=>b.textContent.trim().toLowerCase()==="novela");
+ const novelChoice=[...document.querySelectorAll("#productionChoices .choice")].find(button=>button.textContent.trim().toLowerCase()==="novela");
  if(novelChoice)novelChoice.click();
  go("cotizar");
 }
-document.getElementById("novelQuote").onclick=quoteNovel;
-document.getElementById("novelEmptyQuote").onclick=quoteNovel;
-const novelModal=document.getElementById("novelDetailModal");
-document.getElementById("novelBrief").onclick=()=>{novelModal.classList.add("show");novelModal.setAttribute("aria-hidden","false")};
-document.getElementById("novelDetailClose").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")};
-novelModal.addEventListener("click",e=>{if(e.target===novelModal){novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true")}});
-document.getElementById("novelModalQuote").onclick=()=>{novelModal.classList.remove("show");novelModal.setAttribute("aria-hidden","true");quoteNovel()};
-
-document.querySelectorAll(".novel-real-video").forEach(video=>{
- video.addEventListener("play",()=>{
-  document.querySelectorAll(".novel-real-video").forEach(other=>{if(other!==video)other.pause()});
- });
-});
-
 
 const WA_NUMBER="573017182357"; // WhatsApp oficial de CINEIA STUDIOS (Colombia, formato internacional).
 const styles={
@@ -1620,13 +1720,24 @@ const videoModal=document.getElementById("videoModal");
 const youtubePlayer=document.getElementById("workYoutubePlayer");
 const videoModalCard=videoModal.querySelector(".video-modal");
 function closeWorkPreview(){
- player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();
- youtubePlayer.src="about:blank";youtubePlayer.hidden=true;player.hidden=false;
+ player.pause();
+ player.removeAttribute("src");
+ player.removeAttribute("poster");
+ player.load();
+ youtubePlayer.src="about:blank";
+ youtubePlayer.hidden=true;
+ youtubePlayer.style.display="none";
+ player.hidden=true;
+ player.style.display="none";
  videoModalCard.dataset.orientation="landscape";
- videoModal.classList.remove("show");videoModal.setAttribute("aria-hidden","true");
+ videoModal.classList.remove("show");
+ videoModal.style.display="";
+ videoModal.setAttribute("aria-hidden","true");
+ document.body.classList.remove("preview-open");
 }
-document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("click",()=>{
- const name=btn.dataset.preview,info=workInfo[name]||{title:"Muestra audiovisual",category:"PORTAFOLIO",description:"Una muestra audiovisual de CINEIA STUDIOS.",detail:"Fragmento breve de nuestro portafolio creativo.",tags:["CINEIA STUDIOS"]};
+function openWorkPreview(name){
+ const info=workInfo[name];
+ if(!info){notify("No encontramos la información de esta muestra.");return;}
  activePreviewName=name;
  document.getElementById("videoTitle").textContent=info.title;
  document.getElementById("videoCategory").textContent=info.category;
@@ -1634,25 +1745,45 @@ document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("c
  document.getElementById("videoDetail").textContent=info.detail;
  document.getElementById("videoTags").innerHTML=info.tags.map(tag=>'<span class="video-info-tag">'+tag+'</span>').join("");
  const isExternal=Boolean(info.embedUrl);
- const previewLabel=document.getElementById("videoPreviewLabel");
  document.getElementById("videoFormat").textContent=info.format||(isExternal?"Reproductor externo":"Video local");
  document.getElementById("videoDuration").textContent=info.duration||(isExternal?"Reproducción completa":"10 segundos");
- previewLabel.textContent=info.previewLabel||(isExternal?"REPRODUCCIÓN · VIDEO EXTERNO":"AVANCE · MÁXIMO 10 SEGUNDOS");
+ document.getElementById("videoPreviewLabel").textContent=info.previewLabel||(isExternal?"REPRODUCCIÓN · VIDEO EXTERNO":"AVANCE · MÁXIMO 10 SEGUNDOS");
  videoModalCard.dataset.orientation=info.orientation||"landscape";
  youtubePlayer.title="Reproductor de "+info.title+" — CINEIA STUDIOS";
+ player.pause();
+ player.removeAttribute("src");
+ player.removeAttribute("poster");
+ player.load();
+ player.hidden=isExternal;
+ player.style.display=isExternal?"none":"block";
+ youtubePlayer.hidden=!isExternal;
+ youtubePlayer.style.display=isExternal?"block":"none";
+ videoModal.classList.add("show");
+ videoModal.style.display="grid";
+ videoModal.setAttribute("aria-hidden","false");
+ document.body.classList.add("preview-open");
  if(isExternal){
-  player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();player.hidden=true;
-  youtubePlayer.hidden=false;
   youtubePlayer.src=info.embedUrl;
  }else{
-  youtubePlayer.src="about:blank";youtubePlayer.hidden=true;player.hidden=false;
-  player.pause();player.src=MEDIA_BASE+name+".mp4";player.poster=MEDIA_BASE+name+".jpg";player.load();player.currentTime=0;
+  player.src=MEDIA_BASE+name+".mp4";
+  player.poster=MEDIA_BASE+name+".jpg";
+  player.load();
+  const playAttempt=player.play();
+  if(playAttempt&&playAttempt.catch)playAttempt.catch(()=>notify("El video no pudo iniciarse automáticamente. Pulsa reproducir dentro de la vista previa."));
  }
- videoModal.classList.add("show");videoModal.setAttribute("aria-hidden","false");
- if(!isExternal){const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});}
-}));
+}
+const galleryGrid=document.getElementById("portfolioShowcaseGrid");
+galleryGrid.addEventListener("click",event=>{
+ const trigger=event.target.closest("[data-preview]");
+ if(!trigger||!galleryGrid.contains(trigger))return;
+ event.preventDefault();
+ openWorkPreview(trigger.dataset.preview);
+});
 document.getElementById("videoClose").onclick=closeWorkPreview;
-videoModal.addEventListener("click",e=>{if(e.target===videoModal)closeWorkPreview()});
+videoModal.addEventListener("click",event=>{if(event.target===videoModal)closeWorkPreview()});
+document.addEventListener("keydown",event=>{if(event.key==="Escape"&&videoModal.classList.contains("show"))closeWorkPreview()});
+
+
 player.addEventListener("timeupdate",()=>{if(player.currentTime>=10){player.pause();player.currentTime=10}});
 player.addEventListener("error",()=>{notify("No se pudo cargar este avance. Comprueba que el archivo MP4 esté publicado en /media/cineia_previews_10s/cineia-studios/media/.");});
 player.addEventListener("contextmenu",e=>e.preventDefault());
