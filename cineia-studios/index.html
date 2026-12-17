@@ -623,8 +623,25 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
 
 
 .tiktok-section{background:#fff;border-top:1px solid #e7e5e1}
-.tiktok-frame{background:#101114}
-.tiktok-frame iframe{min-width:0}
+.tiktok-frame{background:#101114;isolation:isolate}
+.tiktok-frame iframe{min-width:0;z-index:1}
+.tiktok-frame::after{
+ content:"CINEIA STUDIOS";
+ position:absolute;
+ z-index:4;
+ right:12px;
+ bottom:12px;
+ pointer-events:none;
+ padding:7px 10px;
+ border:1px solid #ffffff55;
+ border-radius:5px;
+ background:#11131bd9;
+ color:#fff;
+ font:800 9px/1 Roboto,Arial,sans-serif;
+ letter-spacing:.18em;
+ text-shadow:0 1px 4px #0008;
+ box-shadow:0 2px 8px #0005;
+}
 
 /* Novelas IA — colorful category chips and interactive featured demo */
 .novel-hub{padding:78px 0;background:#f7f7f5;border-block:1px solid #e5e7e9}
@@ -928,15 +945,15 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <div class="shorts-grid">
    <article class="short-card">
     <div class="short-frame tiktok-frame"><iframe src="https://www.tiktok.com/player/v1/7711882751808376086?music_info=1&description=1" title="CINEIA STUDIOS — TikTok 01" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>TIKTOK · VIDEO 01</small><h3>Muestra de TikTok 01</h3></div><a href="https://www.tiktok.com/@ysipedia/video/7711882751808376086" target="_blank" rel="noopener noreferrer" aria-label="Abrir TikTok 01">↗</a></div>
+    <div class="short-card-info"><div><small>TIKTOK · VIDEO 01</small><h3>Muestra de TikTok 01</h3></div></div>
    </article>
    <article class="short-card">
     <div class="short-frame tiktok-frame"><iframe src="https://www.tiktok.com/player/v1/7712272112991358230?music_info=1&description=1" title="CINEIA STUDIOS — TikTok 02" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>TIKTOK · VIDEO 02</small><h3>Muestra de TikTok 02</h3></div><a href="https://www.tiktok.com/@ysipedia/video/7712272112991358230" target="_blank" rel="noopener noreferrer" aria-label="Abrir TikTok 02">↗</a></div>
+    <div class="short-card-info"><div><small>TIKTOK · VIDEO 02</small><h3>Muestra de TikTok 02</h3></div></div>
    </article>
    <article class="short-card">
     <div class="short-frame tiktok-frame"><iframe src="https://www.tiktok.com/player/v1/7712974276084796674?music_info=1&description=1" title="CINEIA STUDIOS — TikTok 03" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
-    <div class="short-card-info"><div><small>TIKTOK · VIDEO 03</small><h3>Muestra de TikTok 03</h3></div><a href="https://www.tiktok.com/@ysipedia/video/7712974276084796674" target="_blank" rel="noopener noreferrer" aria-label="Abrir TikTok 03">↗</a></div>
+    <div class="short-card-info"><div><small>TIKTOK · VIDEO 03</small><h3>Muestra de TikTok 03</h3></div></div>
    </article>
   </div>
   <div class="shorts-footer"><span>¿Quieres una producción con este lenguaje visual?</span><a href="#cotizar">Cuéntanos tu idea ↗</a></div>
