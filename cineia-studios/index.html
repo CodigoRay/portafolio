@@ -53,6 +53,8 @@ footer{background:#080808;border-top:1px solid var(--line)}.footer-main{padding:
 .video-modal{width:min(1050px,100%);max-height:calc(100vh - 44px);display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);background:#fff;border:1px solid #e7e8ec;border-radius:16px;position:relative;overflow:hidden;box-shadow:0 24px 100px #0008}
 .video-stage{position:relative;background:#080a10;display:grid;place-items:center;min-height:360px;max-height:calc(100vh - 44px);overflow:hidden}
 .video-stage video{display:block;width:100%;height:100%;max-height:calc(100vh - 44px);aspect-ratio:16/9;object-fit:contain;background:#080a10}
+.video-stage iframe{display:block;width:100%;height:100%;min-height:360px;max-height:calc(100vh - 44px);aspect-ratio:16/9;border:0;background:#080a10}
+.video-stage iframe[hidden]{display:none}
 .video-overlay-watermark{position:absolute;right:15px;bottom:48px;pointer-events:none;color:#ffffffa8;font-size:8px;letter-spacing:.18em;text-shadow:0 1px 5px #000;mix-blend-mode:screen}
 .video-info-panel{padding:48px 42px 34px;display:flex;flex-direction:column;justify-content:center;overflow:auto;color:#292b31}
 .video-info-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}
@@ -80,6 +82,7 @@ footer{background:#080808;border-top:1px solid var(--line)}.footer-main{padding:
  .video-modal{width:min(540px,100%);max-height:calc(100vh - 24px);grid-template-columns:1fr;grid-template-rows:minmax(180px,40vh) auto;overflow-y:auto}
  .video-stage{min-height:180px;max-height:40vh}
  .video-stage video{max-height:40vh;width:100%;height:100%}
+ .video-stage iframe{min-height:180px;max-height:40vh;width:100%;height:100%}
  .video-info-panel{padding:24px 21px 22px}
  .video-info-top{margin-bottom:11px}
  .video-info-panel h3{font-size:26px}
@@ -882,6 +885,12 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
   <article class="work-card" data-cat="real"><button class="work-poster" data-preview="relato-cinematografico" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/relato-cinematografico.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-preview-label">VER PREVIEW</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Relato cinematográfico</h3><p>Escenas narrativas con estética realista.</p></div><span>FILM</span></div></article>
   <article class="work-card" data-cat="motion"><button class="work-poster" data-preview="flujo-produccion-ia" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/flujo-produccion-ia.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-preview-label">VER PREVIEW</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Flujo de producción con IA</h3><p>Demostración de interfaz y herramientas de creación.</p></div><span>IA</span></div></article>
   <article class="work-card" data-cat="motion"><button class="work-poster" data-preview="motion-publicitario" style="--poster:url('/media/cineia_previews_10s/cineia-studios/media/motion-publicitario.jpg')"><span class="work-badge">10 S · VISTA PREVIA</span><span class="work-play">▶</span><span class="work-preview-label">VER PREVIEW</span><span class="work-watermark">CINEIA STUDIOS</span></button><div class="work-meta"><div><h3>Motion graphics publicitario</h3><p>Animación de marca y comunicación de producto.</p></div><span>MOTION</span></div></article>
+  <article class="work-card" data-cat="youtube">
+   <button class="work-poster" data-preview="youtube-nueva-muestra" style="--poster:url('https://img.youtube.com/vi/yczmLhAsrfs/hqdefault.jpg')" aria-label="Ver preview de nueva muestra audiovisual en YouTube">
+    <span class="work-badge">VIDEO · YOUTUBE</span><span class="work-play">▶</span><span class="work-preview-label">VER PREVIEW</span><span class="work-watermark">CINEIA STUDIOS</span>
+   </button>
+   <div class="work-meta"><div><h3>Nueva muestra audiovisual</h3><p>Video completo reproducible desde YouTube.</p></div><span>YOUTUBE</span></div>
+  </article>
 </div>
 <div class="work-disclaimer">Las muestras se presentan como referencias audiovisuales. Los nombres, marcas o interfaces que aparezcan dentro de los videos pertenecen a sus respectivos titulares y no implican una relación comercial o patrocinio.</div>
 <div class="discovery-tools"><div class="discovery-search"><span>⌕</span><input id="portfolioSearch" type="search" placeholder="Busca un video, una técnica o un estilo..." aria-label="Buscar en el portafolio"><kbd>⌕</kbd></div><span class="result-count" id="resultCount">6 videos</span></div></div></section>
@@ -1133,10 +1142,11 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
     <button class="video-close" id="videoClose" aria-label="Cerrar">×</button>
     <div class="video-stage">
       <video id="workPlayer" playsinline preload="none" controls controlsList="nodownload noplaybackrate" disablePictureInPicture disableRemotePlayback oncontextmenu="return false"></video>
+      <iframe id="workYoutubePlayer" title="Video de YouTube — CINEIA STUDIOS" hidden allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       <div class="video-overlay-watermark">CINEIA STUDIOS · VISTA PREVIA</div>
     </div>
     <section class="video-info-panel">
-      <div class="video-info-top"><span id="videoCategory">MUESTRA AUDIOVISUAL</span><small>AVANCE · MÁXIMO 10 SEGUNDOS</small></div>
+      <div class="video-info-top"><span id="videoCategory">MUESTRA AUDIOVISUAL</span><small id="videoPreviewLabel">AVANCE · MÁXIMO 10 SEGUNDOS</small></div>
       <h3 id="videoTitle">Muestra audiovisual</h3>
       <p class="video-info-description" id="videoDescription">Una muestra de nuestro lenguaje visual y narrativo.</p>
       <div class="video-info-tags" id="videoTags"></div>
@@ -1144,8 +1154,8 @@ button:focus-visible,a:focus-visible{outline:3px solid #d2ac52!important;outline
       <div class="video-info-kicker">SOBRE ESTA MUESTRA</div>
       <p class="video-info-detail" id="videoDetail">Un fragmento breve para conocer el estilo y el tratamiento audiovisual.</p>
       <div class="video-info-facts">
-        <div><small>FORMATO</small><b>Avance audiovisual</b></div>
-        <div><small>DURACIÓN</small><b>10 segundos</b></div>
+        <div><small>FORMATO</small><b id="videoFormat">Avance audiovisual</b></div>
+        <div><small>DURACIÓN</small><b id="videoDuration">10 segundos</b></div>
       </div>
       <div class="video-info-footer"><span>¿Tienes una idea similar?</span><button class="btn gold" id="videoQuote">Cotizar un proyecto similar ↗</button></div>
     </section>
@@ -1296,13 +1306,21 @@ const workInfo={
   description:"Un cuarto avance para mostrar otras posibilidades de puesta en escena y narración audiovisual con IA.",
   detail:"Este fragmento forma parte de la galería de muestras reales. La producción completa puede incluir desarrollo de historia, diseño de personajes, voces, música y edición.",
   tags:["Novela IA","Miniserie","Producción audiovisual"]
+ },
+ "youtube-nueva-muestra":{
+  title:"Nueva muestra audiovisual",category:"MUESTRA DE YOUTUBE",
+  description:"Una nueva pieza audiovisual añadida al portafolio de CINEIA STUDIOS. Reprodúcela desde el reproductor integrado para conocer el contenido original.",
+  detail:"Este video se reproduce directamente desde YouTube dentro de la ficha de vista previa. El título y la descripción se mantienen neutrales para no atribuirle un tema que no se pudo verificar desde el enlace.",
+  tags:["YouTube","Video completo","Portafolio"]
  }
 };
 let activePreviewName="";
 const player=document.getElementById("workPlayer");
 const videoModal=document.getElementById("videoModal");
+const youtubePlayer=document.getElementById("workYoutubePlayer");
 function closeWorkPreview(){
  player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();
+ youtubePlayer.src="about:blank";youtubePlayer.hidden=true;player.hidden=false;
  videoModal.classList.remove("show");videoModal.setAttribute("aria-hidden","true");
 }
 document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("click",()=>{
@@ -1313,9 +1331,21 @@ document.querySelectorAll("[data-preview]").forEach(btn=>btn.addEventListener("c
  document.getElementById("videoDescription").textContent=info.description;
  document.getElementById("videoDetail").textContent=info.detail;
  document.getElementById("videoTags").innerHTML=info.tags.map(tag=>'<span class="video-info-tag">'+tag+'</span>').join("");
- player.pause();player.src=MEDIA_BASE+name+".mp4";player.poster=MEDIA_BASE+name+".jpg";player.load();player.currentTime=0;
+ const isYoutube=name==="youtube-nueva-muestra";
+ const previewLabel=document.getElementById("videoPreviewLabel");
+ document.getElementById("videoFormat").textContent=isYoutube?"YouTube":"Avance audiovisual";
+ document.getElementById("videoDuration").textContent=isYoutube?"Reproducción completa":"10 segundos";
+ previewLabel.textContent=isYoutube?"VIDEO COMPLETO · YOUTUBE":"AVANCE · MÁXIMO 10 SEGUNDOS";
+ if(isYoutube){
+  player.pause();player.removeAttribute("src");player.removeAttribute("poster");player.load();player.hidden=true;
+  youtubePlayer.hidden=false;
+  youtubePlayer.src="https://www.youtube-nocookie.com/embed/yczmLhAsrfs?autoplay=1&rel=0";
+ }else{
+  youtubePlayer.src="about:blank";youtubePlayer.hidden=true;player.hidden=false;
+  player.pause();player.src=MEDIA_BASE+name+".mp4";player.poster=MEDIA_BASE+name+".jpg";player.load();player.currentTime=0;
+ }
  videoModal.classList.add("show");videoModal.setAttribute("aria-hidden","false");
- const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});
+ if(!isYoutube){const promise=player.play();if(promise&&promise.catch)promise.catch(()=>{});}
 }));
 document.getElementById("videoClose").onclick=closeWorkPreview;
 videoModal.addEventListener("click",e=>{if(e.target===videoModal)closeWorkPreview()});
